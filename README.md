@@ -18,7 +18,7 @@ Beatnik Plugin Manager は、パソコンを使った音楽制作（DTM）に用
 ご意見・ご感想など頂けますと大変励みになります。  
 現在、決まった窓口がございませんので、noteのへ頂けますと助かります。
 
-note/soundws/βリリース｜Beatnik Plugin Manager
+note/soundws/βリリース｜Beatnik Plugin Manager  
 https://note.com/soundws/n/nd129078ac206
 
 このアプリを通じ、皆様のDTMライがいっそう楽しいものとなることをお祈りしています。
@@ -54,7 +54,7 @@ https://note.com/soundws/n/nd129078ac206
 - Windows 10 / 11 (64-bit)
 
 ### インストール・起動
-1. [ダウンロードページ（最新版）](https://github.com/soundws77/beatnik-plugin-manager/releases/latest) から実行ファイル（`.exe`）をダウンロードします。
+1. [ダウンロードページ（最新版）](https://github.com/soundws77/beatnik-plugin-manager-releases/releases/latest) から実行ファイル（`.exe`）をダウンロードします。
 2. 任意のフォルダに配置し、ダブルクリックして起動します。
 
 > Windows で初回起動時に「Windows によって PC が保護されました」と表示された場合は、内容を確認のうえ **「詳細情報」→「実行」** をクリックしてください。
