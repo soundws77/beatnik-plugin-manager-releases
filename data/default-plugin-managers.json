@@ -5,7 +5,7 @@
     "name": "iLok License Manager",
     "path": "%ProgramFiles%\\iLok License Manager\\iLok License Manager.exe",
     "downloadUrl": "https://www.ilok.com/#!license-manager",
-    "note": "ライセンス管理"
+    "note": ""
   },
   {
     "id": "pm-vm-1",
