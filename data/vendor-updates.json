@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T21:37:25.067Z",
+  "generatedAt": "2026-12-29T01:45:33.944Z",
   "generator": "BeatnikPluginManager-FeedBot/0.1.0",
   "stats": {
     "totalChecked": 120,
@@ -18,8 +18,8 @@
       "method": "rss",
       "homepageUrl": "",
       "sourceUrl": "https://www.kvraudio.com/rss/kvr_latestindb.rss",
-      "checkedAt": "2026-12-28T21:37:07.459Z",
-      "fingerprint": "89347d28e0fe6fbbf1f77e44b66a8e0b6eaca93e",
+      "checkedAt": "2026-12-29T01:45:14.707Z",
+      "fingerprint": "01870e9e1a31288a813bdaa887c1943688365885",
       "items": []
     },
     {
@@ -30,7 +30,7 @@
       "method": "web",
       "homepageUrl": "https://www.ilok.com/",
       "sourceUrl": "https://www.ilok.com/",
-      "checkedAt": "2026-12-28T21:37:07.460Z",
+      "checkedAt": "2026-12-29T01:45:14.708Z",
       "fingerprint": "93da0b2eed72b087a59432bf2455de65dd57ab73",
       "items": []
     },
@@ -42,7 +42,7 @@
       "method": "web",
       "homepageUrl": "https://waves.com/",
       "sourceUrl": "https://www.waves.com/downloads/release-notes",
-      "checkedAt": "2026-12-28T21:37:07.462Z",
+      "checkedAt": "2026-12-29T01:45:14.709Z",
       "fingerprint": "cfd9d188309bc9ca55a6edca0b84e603bd8cd263",
       "items": [
         {
@@ -235,7 +235,7 @@
       "method": "web",
       "homepageUrl": "https://ikmultimedia.com/",
       "sourceUrl": "https://www.ikmultimedia.com/news/",
-      "checkedAt": "2026-12-28T21:37:07.463Z",
+      "checkedAt": "2026-12-29T01:45:14.709Z",
       "fingerprint": "6b062818e7c2628e3b3f58a9cf865e0c70a2dd3f",
       "items": [
         {
@@ -428,7 +428,7 @@
       "method": "web",
       "homepageUrl": "https://native-instruments.com/",
       "sourceUrl": "https://www.native-instruments.com/en/support/downloads/",
-      "checkedAt": "2026-12-28T21:37:07.464Z",
+      "checkedAt": "2026-12-29T01:45:14.710Z",
       "fingerprint": "75b94ceaf3cfa975c8aaf58b5ffddbae7a53d4c3",
       "items": [
         {
@@ -561,7 +561,7 @@
       "method": "web",
       "homepageUrl": "https://plugin-alliance.com/",
       "sourceUrl": "https://www.plugin-alliance.com/en/products.html",
-      "checkedAt": "2026-12-28T21:37:07.657Z",
+      "checkedAt": "2026-12-29T01:45:14.942Z",
       "fingerprint": "6eb44d64ca0931d4dafd04cb4fcce99a052106fe",
       "items": [
         {
@@ -754,7 +754,7 @@
       "method": "web",
       "homepageUrl": "https://uvi.net/",
       "sourceUrl": "https://www.uvi.net/",
-      "checkedAt": "2026-12-28T21:37:07.672Z",
+      "checkedAt": "2026-12-29T01:45:14.994Z",
       "fingerprint": "a523a262fd8d9641255e956b5e4c24dd662f7f22",
       "items": [
         {
@@ -917,7 +917,7 @@
       "method": "web",
       "homepageUrl": "https://spitfireaudio.com/",
       "sourceUrl": "https://www.spitfireaudio.com/",
-      "checkedAt": "2026-12-28T21:37:07.936Z",
+      "checkedAt": "2026-12-29T01:45:15.455Z",
       "fingerprint": "991e4df3f5ad2521061f8a4c25e4f5b8bf443bb9",
       "items": [
         {
@@ -1110,7 +1110,7 @@
       "method": "web",
       "homepageUrl": "https://softube.com/",
       "sourceUrl": "https://www.softube.com/release-notes",
-      "checkedAt": "2026-12-28T21:37:07.998Z",
+      "checkedAt": "2026-12-29T01:45:15.480Z",
       "fingerprint": "65c2313ed7a6ff01881c5bc4a3fef5d01db07ec0",
       "items": [
         {
@@ -1303,7 +1303,7 @@
       "method": "web",
       "homepageUrl": "https://xlnaudio.com/",
       "sourceUrl": "https://xlnaudio.com/",
-      "checkedAt": "2026-12-28T21:37:08.127Z",
+      "checkedAt": "2026-12-29T01:45:15.528Z",
       "fingerprint": "27dbccee8bad8e5be4be6b459b41392e67762a34",
       "items": [
         {
@@ -1496,7 +1496,7 @@
       "method": "web",
       "homepageUrl": "https://bfddrums.com/",
       "sourceUrl": "https://www.bfddrums.com/",
-      "checkedAt": "2026-12-28T21:37:08.148Z",
+      "checkedAt": "2026-12-29T01:45:15.575Z",
       "fingerprint": "eaab7cd9c3ff0ab2033b67093fa9f7430590a188",
       "items": [
         {
@@ -1605,7 +1605,7 @@
       "method": "web",
       "homepageUrl": "https://sonisto.com/",
       "sourceUrl": "https://sonisto.com/",
-      "checkedAt": "2026-12-28T21:37:08.279Z",
+      "checkedAt": "2026-12-29T01:45:15.760Z",
       "fingerprint": "6b416cb4c91d4336ba27591d596074b8482f7dd3",
       "items": [
         {
@@ -1798,7 +1798,7 @@
       "method": "web",
       "homepageUrl": "https://arturia.com/",
       "sourceUrl": "https://arturia.com/",
-      "checkedAt": "2026-12-28T21:37:08.493Z",
+      "checkedAt": "2026-12-29T01:45:15.848Z",
       "fingerprint": "caf8d1c75089438d6132cb6cd323fb7db4f927b3",
       "items": [
         {
@@ -1907,7 +1907,7 @@
       "method": "web",
       "homepageUrl": "https://presonus.com/",
       "sourceUrl": "https://www.presonus.com/",
-      "checkedAt": "2026-12-28T21:37:08.538Z",
+      "checkedAt": "2026-12-29T01:45:16.108Z",
       "fingerprint": "d1e41fd911639c174f96a78753b156de7988abf2",
       "items": [
         {
@@ -2034,7 +2034,7 @@
       "method": "web",
       "homepageUrl": "https://izotope.com/",
       "sourceUrl": "https://www.izotope.com/en/support/product-downloads.html",
-      "checkedAt": "2026-12-28T21:37:08.682Z",
+      "checkedAt": "2026-12-29T01:45:16.247Z",
       "fingerprint": "c55c268681a84a33541a941e080a9093ae93aedb",
       "items": [
         {
@@ -2227,7 +2227,7 @@
       "method": "web",
       "homepageUrl": "https://riverfluxaudio.com/",
       "sourceUrl": "https://www.riverfluxaudio.com/",
-      "checkedAt": "2026-12-28T21:37:08.703Z",
+      "checkedAt": "2026-12-29T01:45:16.257Z",
       "fingerprint": "dd53c483eac3b2137f0908118e72a615bf3cb409",
       "items": [
         {
@@ -2342,7 +2342,7 @@
       "method": "web",
       "homepageUrl": "https://scalermusic.com/",
       "sourceUrl": "https://www.scalermusic.com/",
-      "checkedAt": "2026-12-28T21:37:08.751Z",
+      "checkedAt": "2026-12-29T01:45:16.413Z",
       "fingerprint": "5bbc7af5d184cb267521b5b5d13ed064f8acfde8",
       "items": [
         {
@@ -2535,7 +2535,7 @@
       "method": "web",
       "homepageUrl": "https://pluginboutique.com/",
       "sourceUrl": "https://pluginboutique.com/",
-      "checkedAt": "2026-12-28T21:37:08.761Z",
+      "checkedAt": "2026-12-29T01:45:16.482Z",
       "fingerprint": "785a119b3890405c50f7786ee04bc48d2c12ca13",
       "items": [
         {
@@ -2728,7 +2728,7 @@
       "method": "web",
       "homepageUrl": "https://cherryaudio.com/",
       "sourceUrl": "https://cherryaudio.com/news",
-      "checkedAt": "2026-12-28T21:37:08.834Z",
+      "checkedAt": "2026-12-29T01:45:16.537Z",
       "fingerprint": "434e92a54ba0e40885884ff4789fe0fecea9c88f",
       "items": [
         {
@@ -2921,7 +2921,7 @@
       "method": "web",
       "homepageUrl": "https://dreamtonics.com/",
       "sourceUrl": "https://dreamtonics.com/",
-      "checkedAt": "2026-12-28T21:37:09.150Z",
+      "checkedAt": "2026-12-29T01:45:16.871Z",
       "fingerprint": "189d5c72f3e930a80344b228f49dd3f365359fe4",
       "items": [
         {
@@ -3114,7 +3114,7 @@
       "method": "web",
       "homepageUrl": "https://acondigital.com/",
       "sourceUrl": "https://acondigital.com/",
-      "checkedAt": "2026-12-28T21:37:09.238Z",
+      "checkedAt": "2026-12-29T01:45:17.318Z",
       "fingerprint": "0e8acc1a72dd2d9f199715d8b9229623a1c99607",
       "items": [
         {
@@ -3259,7 +3259,7 @@
       "method": "web",
       "homepageUrl": "https://meldaproduction.com/",
       "sourceUrl": "https://www.meldaproduction.com/changes/",
-      "checkedAt": "2026-12-28T21:37:09.373Z",
+      "checkedAt": "2026-12-29T01:45:17.382Z",
       "fingerprint": "6e52af13bb40eced63acf5b9dac274cf0f10ae15",
       "items": [
         {
@@ -3452,7 +3452,7 @@
       "method": "web",
       "homepageUrl": "https://klanghelm.com/",
       "sourceUrl": "https://klanghelm.com/",
-      "checkedAt": "2026-12-28T21:37:09.570Z",
+      "checkedAt": "2026-12-29T01:45:17.436Z",
       "fingerprint": "3c264599adec7863275caa26e8647aef12917b0a",
       "items": [
         {
@@ -3603,7 +3603,7 @@
       "method": "web",
       "homepageUrl": "https://vital.audio/",
       "sourceUrl": "https://vital.audio/",
-      "checkedAt": "2026-12-28T21:37:09.581Z",
+      "checkedAt": "2026-12-29T01:45:17.500Z",
       "fingerprint": "9bfa689c797d94bb459b8381c37a916ed69e5e8f",
       "items": [
         {
@@ -3730,7 +3730,7 @@
       "method": "web",
       "homepageUrl": "https://voosteq.com/",
       "sourceUrl": "https://voosteq.com/",
-      "checkedAt": "2026-12-28T21:37:09.767Z",
+      "checkedAt": "2026-12-29T01:45:17.802Z",
       "fingerprint": "8d116d2919c82afa9f9d3c7c3b171fa157993c1c",
       "items": [
         {
@@ -3773,7 +3773,7 @@
       "method": "web",
       "homepageUrl": "https://dotec-audio.com/",
       "sourceUrl": "https://dotec-audio.com/",
-      "checkedAt": "2026-12-28T21:37:09.880Z",
+      "checkedAt": "2026-12-29T01:45:17.827Z",
       "fingerprint": "31ab47a719d56c37e857be73f521defc5a8c925f",
       "items": [
         {
@@ -3966,7 +3966,7 @@
       "method": "web",
       "homepageUrl": "https://www.toontrack.com/",
       "sourceUrl": "https://www.toontrack.com/news/",
-      "checkedAt": "2026-12-28T21:37:09.991Z",
+      "checkedAt": "2026-12-29T01:45:17.963Z",
       "fingerprint": "d816788b289c020253af42e2d751d0ec05f7f23a",
       "items": [
         {
@@ -4159,7 +4159,7 @@
       "method": "web",
       "homepageUrl": "https://solidstatelogic.com/",
       "sourceUrl": "https://solidstatelogic.com/media",
-      "checkedAt": "2026-12-28T21:37:10.480Z",
+      "checkedAt": "2026-12-29T01:45:18.367Z",
       "fingerprint": "ac0e069402cb0d355b40de6f34f7f39d4efaea7b",
       "items": [
         {
@@ -4352,7 +4352,7 @@
       "method": "web",
       "homepageUrl": "https://www.korg.com/",
       "sourceUrl": "https://www.korg.com/us/news/",
-      "checkedAt": "2026-12-28T21:37:10.538Z",
+      "checkedAt": "2026-12-29T01:45:18.671Z",
       "fingerprint": "1954b990ff51a861b8dabfda4da62ffe3024da8e",
       "items": [
         {
@@ -4545,7 +4545,7 @@
       "method": "web",
       "homepageUrl": "https://www.soundsonline.com/",
       "sourceUrl": "https://www.soundsonline.com/support/updates",
-      "checkedAt": "2026-12-28T21:37:10.597Z",
+      "checkedAt": "2026-12-29T01:45:18.722Z",
       "fingerprint": "4c85966b033f13ba2b90020f997d9d080a612481",
       "items": [
         {
@@ -4738,7 +4738,7 @@
       "method": "web",
       "homepageUrl": "https://www.spectrasonics.net/",
       "sourceUrl": "https://www.spectrasonics.net/news/",
-      "checkedAt": "2026-12-28T21:37:10.988Z",
+      "checkedAt": "2026-12-29T01:45:18.974Z",
       "fingerprint": "dc2fc37de7fce45a06a2c3108b1872cbb9769774",
       "items": [
         {
@@ -4919,7 +4919,7 @@
       "method": "web",
       "homepageUrl": "https://slatedigital.com/",
       "sourceUrl": "https://slatedigital.com/blog/",
-      "checkedAt": "2026-12-28T21:37:11.032Z",
+      "checkedAt": "2026-12-29T01:45:19.139Z",
       "fingerprint": "e70f00287d104d23be80be3b21d0cb3853f475a3",
       "items": [
         {
@@ -5112,7 +5112,7 @@
       "method": "web",
       "homepageUrl": "https://output.com/",
       "sourceUrl": "https://output.com/blog",
-      "checkedAt": "2026-12-28T21:37:11.118Z",
+      "checkedAt": "2026-12-29T01:45:19.321Z",
       "fingerprint": "84fdf5425f16f77f5230222048205bf494f09d95",
       "items": [
         {
@@ -5305,7 +5305,7 @@
       "method": "web",
       "homepageUrl": "https://www.antarestech.com/",
       "sourceUrl": "https://www.antarestech.com/",
-      "checkedAt": "2026-12-28T21:37:11.171Z",
+      "checkedAt": "2026-12-29T01:45:19.330Z",
       "fingerprint": "1b5c6a7040fd5f2d73eb4663e68d9df51b5bc0b6",
       "items": [
         {
@@ -5498,7 +5498,7 @@
       "method": "web",
       "homepageUrl": "https://neuraldsp.com/",
       "sourceUrl": "https://neuraldsp.com/news",
-      "checkedAt": "2026-12-28T21:37:11.223Z",
+      "checkedAt": "2026-12-29T01:45:19.455Z",
       "fingerprint": "70cd2e748fd8d867b9e8c7a55f97c1f3930136f7",
       "items": [
         {
@@ -5517,7 +5517,7 @@
       "method": "web",
       "homepageUrl": "https://www.positivegrid.com/",
       "sourceUrl": "https://www.positivegrid.com/",
-      "checkedAt": "2026-12-28T21:37:11.511Z",
+      "checkedAt": "2026-12-29T01:45:19.586Z",
       "fingerprint": "5e6c4eef13474250ad3c2b36b17f62dfc8875735",
       "items": [
         {
@@ -5710,7 +5710,7 @@
       "method": "web",
       "homepageUrl": "https://line6.com/",
       "sourceUrl": "https://line6.com/software/",
-      "checkedAt": "2026-12-28T21:37:11.575Z",
+      "checkedAt": "2026-12-29T01:45:19.683Z",
       "fingerprint": "7148b86c8ededc4388704cfce094c63bf77523fa",
       "items": [
         {
@@ -5903,7 +5903,7 @@
       "method": "web",
       "homepageUrl": "https://www.mcdsp.com/",
       "sourceUrl": "https://www.mcdsp.com/",
-      "checkedAt": "2026-12-28T21:37:11.766Z",
+      "checkedAt": "2026-12-29T01:45:19.878Z",
       "fingerprint": "3bf68d05ebdb18c61e55e4ef31779eeb451c2e24",
       "items": [
         {
@@ -6096,7 +6096,7 @@
       "method": "web",
       "homepageUrl": "https://kilohearts.com/",
       "sourceUrl": "https://kilohearts.com/blog",
-      "checkedAt": "2026-12-28T21:37:11.830Z",
+      "checkedAt": "2026-12-29T01:45:20.001Z",
       "fingerprint": "40b7802b348875f42479bff25ea7a35f11943b1f",
       "items": [
         {
@@ -6289,7 +6289,7 @@
       "method": "web",
       "homepageUrl": "https://www.orchestraltools.com/",
       "sourceUrl": "https://www.orchestraltools.com/",
-      "checkedAt": "2026-12-28T21:37:12.357Z",
+      "checkedAt": "2026-12-29T01:45:20.592Z",
       "fingerprint": "411d038d510359070ee1ffd6441105de5825d508",
       "items": [
         {
@@ -6482,7 +6482,7 @@
       "method": "web",
       "homepageUrl": "https://www.vsl.co.at/",
       "sourceUrl": "https://www.vsl.co.at/",
-      "checkedAt": "2026-12-28T21:37:12.605Z",
+      "checkedAt": "2026-12-29T01:45:20.676Z",
       "fingerprint": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
       "items": []
     },
@@ -6494,7 +6494,7 @@
       "method": "web",
       "homepageUrl": "https://heavyocity.com/",
       "sourceUrl": "https://heavyocity.com/",
-      "checkedAt": "2026-12-28T21:37:12.648Z",
+      "checkedAt": "2026-12-29T01:45:20.947Z",
       "fingerprint": "d7df965ca1bcb25d96188e1777bafba362d872e0",
       "items": [
         {
@@ -6687,7 +6687,7 @@
       "method": "web",
       "homepageUrl": "https://www.sonnox.com/",
       "sourceUrl": "https://www.sonnox.com/",
-      "checkedAt": "2026-12-28T21:37:12.695Z",
+      "checkedAt": "2026-12-29T01:45:20.990Z",
       "fingerprint": "2955905081c549a6e1cad0e92ecdc0a8e3ddd1ef",
       "items": [
         {
@@ -6880,7 +6880,7 @@
       "method": "web",
       "homepageUrl": "https://www.acustica-audio.com/",
       "sourceUrl": "https://www.acustica-audio.com/",
-      "checkedAt": "2026-12-28T21:37:12.968Z",
+      "checkedAt": "2026-12-29T01:45:21.236Z",
       "fingerprint": "686a049fc3e60233b88ede93a8975cdc537a8b8c",
       "items": [
         {
@@ -7037,7 +7037,7 @@
       "method": "web",
       "homepageUrl": "https://www.overloud.com/",
       "sourceUrl": "https://www.overloud.com/",
-      "checkedAt": "2026-12-28T21:37:13.080Z",
+      "checkedAt": "2026-12-29T01:45:21.374Z",
       "fingerprint": "9f7dc4a1e8434da434457c287ca167ca743e50d3",
       "items": [
         {
@@ -7230,7 +7230,7 @@
       "method": "web",
       "homepageUrl": "https://www.reasonstudios.com/",
       "sourceUrl": "https://www.reasonstudios.com/",
-      "checkedAt": "2026-12-28T21:37:13.140Z",
+      "checkedAt": "2026-12-29T01:45:21.505Z",
       "fingerprint": "50451f14d652ed60041d3a2ebfa9742ee6eb6090",
       "items": [
         {
@@ -7423,7 +7423,7 @@
       "method": "web",
       "homepageUrl": "https://www.avid.com/",
       "sourceUrl": "https://www.avid.com/",
-      "checkedAt": "2026-12-28T21:37:13.284Z",
+      "checkedAt": "2026-12-29T01:45:21.527Z",
       "fingerprint": "9b8ed0d157df321c617b520813312cacc62ec0e5",
       "items": [
         {
@@ -7616,7 +7616,7 @@
       "method": "web",
       "homepageUrl": "https://www.amplesound.net/",
       "sourceUrl": "https://www.amplesound.net/en/index.asp",
-      "checkedAt": "2026-12-28T21:37:13.327Z",
+      "checkedAt": "2026-12-29T01:45:21.683Z",
       "fingerprint": "d92ada0789d732a65cb59d9af8ddd223a4f87adf",
       "items": [
         {
@@ -7809,7 +7809,7 @@
       "method": "web",
       "homepageUrl": "https://impactsoundworks.com/",
       "sourceUrl": "https://impactsoundworks.com/",
-      "checkedAt": "2026-12-28T21:37:13.340Z",
+      "checkedAt": "2026-12-29T01:45:21.692Z",
       "fingerprint": "faa39364ae0809495fa95b6537315e49a7f47c28",
       "items": [
         {
@@ -8002,7 +8002,7 @@
       "method": "web",
       "homepageUrl": "https://www.gforcesoftware.com/",
       "sourceUrl": "https://www.gforcesoftware.com/",
-      "checkedAt": "2026-12-28T21:37:13.418Z",
+      "checkedAt": "2026-12-29T01:45:21.794Z",
       "fingerprint": "bf6903b18ef0712e1df59c1c4eb48abe55bfe711",
       "items": [
         {
@@ -8195,7 +8195,7 @@
       "method": "web",
       "homepageUrl": "https://www.fabfilter.com/",
       "sourceUrl": "https://www.fabfilter.com/news",
-      "checkedAt": "2026-12-28T21:37:13.471Z",
+      "checkedAt": "2026-12-29T01:45:22.100Z",
       "fingerprint": "ed6a62a8e851b1c519c1e67b86c791c9e25023e1",
       "items": [
         {
@@ -8388,7 +8388,7 @@
       "method": "web",
       "homepageUrl": "https://valhalladsp.com/",
       "sourceUrl": "https://valhalladsp.com/blog/",
-      "checkedAt": "2026-12-28T21:37:13.481Z",
+      "checkedAt": "2026-12-29T01:45:22.148Z",
       "fingerprint": "786d0e02bb130baebc20d526ec19acf29d6e1e41",
       "items": [
         {
@@ -8581,7 +8581,7 @@
       "method": "web",
       "homepageUrl": "https://www.soundtoys.com/",
       "sourceUrl": "https://www.soundtoys.com/",
-      "checkedAt": "2026-12-28T21:37:13.686Z",
+      "checkedAt": "2026-12-29T01:45:22.481Z",
       "fingerprint": "9924479cc8bb4fa1efbb9af5cfede6664fe021a8",
       "items": [
         {
@@ -8666,7 +8666,7 @@
       "method": "web",
       "homepageUrl": "https://u-he.com/",
       "sourceUrl": "https://u-he.com/news/",
-      "checkedAt": "2026-12-28T21:37:13.701Z",
+      "checkedAt": "2026-12-29T01:45:22.502Z",
       "fingerprint": "ec4a04710d525cf61a26aa15986ce041e6984c32",
       "items": [
         {
@@ -8859,7 +8859,7 @@
       "method": "web",
       "homepageUrl": "https://xferrecords.com/",
       "sourceUrl": "https://xferrecords.com/",
-      "checkedAt": "2026-12-28T21:37:13.880Z",
+      "checkedAt": "2026-12-29T01:45:22.628Z",
       "fingerprint": "c015bd11a0493b94e758c3d22176da22422787c2",
       "items": [
         {
@@ -8884,7 +8884,7 @@
       "method": "web",
       "homepageUrl": "https://oeksound.com/",
       "sourceUrl": "https://oeksound.com/",
-      "checkedAt": "2026-12-28T21:37:13.892Z",
+      "checkedAt": "2026-12-29T01:45:22.741Z",
       "fingerprint": "64450656bd4ff7403547d82b91fc0812fd53866a",
       "items": [
         {
@@ -8969,7 +8969,7 @@
       "method": "web",
       "homepageUrl": "https://www.tokyodawn.net/",
       "sourceUrl": "https://www.tokyodawn.net/",
-      "checkedAt": "2026-12-28T21:37:14.002Z",
+      "checkedAt": "2026-12-29T01:45:22.752Z",
       "fingerprint": "31e16cb719fafd0dea4048199de6d10bc5cd87bc",
       "items": [
         {
@@ -9156,7 +9156,7 @@
       "method": "web",
       "homepageUrl": "https://youlean.co/",
       "sourceUrl": "https://youlean.co/",
-      "checkedAt": "2026-12-28T21:37:14.212Z",
+      "checkedAt": "2026-12-29T01:45:22.804Z",
       "fingerprint": "b88a90d55cb9df4c059878e3992845ac834b710b",
       "items": [
         {
@@ -9349,7 +9349,7 @@
       "method": "web",
       "homepageUrl": "https://www.cableguys.com/",
       "sourceUrl": "https://www.cableguys.com/",
-      "checkedAt": "2026-12-28T21:37:14.343Z",
+      "checkedAt": "2026-12-29T01:45:22.828Z",
       "fingerprint": "50825f775f71b69942b7a1efbd1177a39c6001eb",
       "items": [
         {
@@ -9542,7 +9542,7 @@
       "method": "web",
       "homepageUrl": "https://babyaud.io/",
       "sourceUrl": "https://babyaud.io/",
-      "checkedAt": "2026-12-28T21:37:14.386Z",
+      "checkedAt": "2026-12-29T01:45:22.993Z",
       "fingerprint": "4184f82af722fb667a270e5764abc2cd26e7c159",
       "items": [
         {
@@ -9735,7 +9735,7 @@
       "method": "web",
       "homepageUrl": "https://d16.pl/",
       "sourceUrl": "https://d16.pl/",
-      "checkedAt": "2026-12-28T21:37:14.388Z",
+      "checkedAt": "2026-12-29T01:45:23.107Z",
       "fingerprint": "f049bf85cbb37c7e6a4e96c8ae9501807a98f7fd",
       "items": [
         {
@@ -9838,12 +9838,12 @@
       "method": "web",
       "homepageUrl": "https://klevgrand.com/",
       "sourceUrl": "https://klevgrand.com/",
-      "checkedAt": "2026-12-28T21:37:14.511Z",
+      "checkedAt": "2026-12-29T01:45:23.182Z",
       "fingerprint": "29b55b26a1e32fa61a7af7584db3e224069ff596",
       "items": [
         {
           "title": "Klevgrand — Music Software & Creative Tools Latest",
-          "link": "https://klevgrand.com/assets/sale-IEP0Z42_.svg",
+          "link": "https://klevgrand.com/assets/sale-snow-BlZ24p9c.svg",
           "publishedAt": "",
           "version": ""
         },
@@ -10031,12 +10031,12 @@
       "method": "web",
       "homepageUrl": "https://www.liquidsonics.com/",
       "sourceUrl": "https://www.liquidsonics.com/",
-      "checkedAt": "2026-12-28T21:37:14.870Z",
+      "checkedAt": "2026-12-29T01:45:23.211Z",
       "fingerprint": "28c082f4ad0307ce4e16fca5a03694b1ca41ed6b",
       "items": [
         {
           "title": "');content:\"\";display:block;height:22px;width:22px}.woocommerce form .show-password-input.display-password::before{background-image:url('data:image/svg+xml, ')}:root{--woocommerce:",
-          "link": "https://fonts.googleapis.com/css?family=Open%20Sans%3A300%2C400%2C600%2C700%7CLato%3A400&#038;subset=latin%2Clatin-ext&#038;display=swap",
+          "link": "https://www.googletagmanager.com/",
           "publishedAt": "",
           "version": ""
         },
@@ -10224,7 +10224,7 @@
       "method": "web",
       "homepageUrl": "https://www.sonible.com/",
       "sourceUrl": "https://www.sonible.com/",
-      "checkedAt": "2026-12-28T21:37:14.878Z",
+      "checkedAt": "2026-12-29T01:45:23.621Z",
       "fingerprint": "4ffd45ccf581c88f837e68beca98c9ee92e76cab",
       "items": [
         {
@@ -10417,7 +10417,7 @@
       "method": "web",
       "homepageUrl": "https://dmgaudio.com/",
       "sourceUrl": "https://dmgaudio.com/",
-      "checkedAt": "2026-12-28T21:37:14.953Z",
+      "checkedAt": "2026-12-29T01:45:23.665Z",
       "fingerprint": "0ef181a14dda69a932982c394d2fbd9e324ef724",
       "items": [
         {
@@ -10610,7 +10610,7 @@
       "method": "web",
       "homepageUrl": "https://www.minimal.audio/",
       "sourceUrl": "https://www.minimal.audio/",
-      "checkedAt": "2026-12-28T21:37:14.978Z",
+      "checkedAt": "2026-12-29T01:45:23.716Z",
       "fingerprint": "51754bd6887d4ea2accf7275a630e5372d23b988",
       "items": [
         {
@@ -10803,7 +10803,7 @@
       "method": "web",
       "homepageUrl": "https://goodhertz.com/",
       "sourceUrl": "https://goodhertz.com/",
-      "checkedAt": "2026-12-28T21:37:15.079Z",
+      "checkedAt": "2026-12-29T01:45:23.966Z",
       "fingerprint": "39f719f2514ed5ff34eb96fa6bb8c1dc90498202",
       "items": [
         {
@@ -10996,7 +10996,7 @@
       "method": "web",
       "homepageUrl": "https://www.newfangledaudio.com/",
       "sourceUrl": "https://www.newfangledaudio.com/",
-      "checkedAt": "2026-12-28T21:37:15.338Z",
+      "checkedAt": "2026-12-29T01:45:24.084Z",
       "fingerprint": "cadc7080d14b71b7d659c4a7eadd5355fef0fe69",
       "items": [
         {
@@ -11129,7 +11129,7 @@
       "method": "web",
       "homepageUrl": "https://www.audiothing.net/",
       "sourceUrl": "https://www.audiothing.net/",
-      "checkedAt": "2026-12-28T21:37:15.433Z",
+      "checkedAt": "2026-12-29T01:45:24.214Z",
       "fingerprint": "deb42247547274c3ecf413218d92172252815b58",
       "items": [
         {
@@ -11322,7 +11322,7 @@
       "method": "web",
       "homepageUrl": "https://www.nembriniaudio.com/",
       "sourceUrl": "https://www.nembriniaudio.com/",
-      "checkedAt": "2026-12-28T21:37:15.477Z",
+      "checkedAt": "2026-12-29T01:45:24.222Z",
       "fingerprint": "a4745f89fd478fbcfb031b3d1e3661cc0a2c6ebf",
       "items": [
         {
@@ -11503,7 +11503,7 @@
       "method": "web",
       "homepageUrl": "https://www.bluecataudio.com/",
       "sourceUrl": "https://www.bluecataudio.com/",
-      "checkedAt": "2026-12-28T21:37:15.501Z",
+      "checkedAt": "2026-12-29T01:45:24.337Z",
       "fingerprint": "578c2a7af717047e011277e49d92ef65ffef8f5f",
       "items": [
         {
@@ -11696,7 +11696,7 @@
       "method": "web",
       "homepageUrl": "https://www.synapse-audio.com/",
       "sourceUrl": "https://www.synapse-audio.com/",
-      "checkedAt": "2026-12-28T21:37:15.587Z",
+      "checkedAt": "2026-12-29T01:45:24.350Z",
       "fingerprint": "a76953e1b29781830dc86c3b5c8ecdd908b3ba71",
       "items": [
         {
@@ -11787,7 +11787,7 @@
       "method": "web",
       "homepageUrl": "https://www.lennardigital.com/",
       "sourceUrl": "https://www.lennardigital.com/",
-      "checkedAt": "2026-12-28T21:37:15.688Z",
+      "checkedAt": "2026-12-29T01:45:24.407Z",
       "fingerprint": "b9c934f29d5585aabb00ef4dcff480352983e095",
       "items": [
         {
@@ -11980,7 +11980,7 @@
       "method": "web",
       "homepageUrl": "https://www.reveal-sound.com/",
       "sourceUrl": "https://www.reveal-sound.com/",
-      "checkedAt": "2026-12-28T21:37:15.796Z",
+      "checkedAt": "2026-12-29T01:45:24.485Z",
       "fingerprint": "c2782f1d0cf16f55ec15d7978f3f6886e94990f4",
       "items": [
         {
@@ -12167,7 +12167,7 @@
       "method": "web",
       "homepageUrl": "https://sugar-bytes.de/",
       "sourceUrl": "https://sugar-bytes.de/",
-      "checkedAt": "2026-12-28T21:37:15.808Z",
+      "checkedAt": "2026-12-29T01:45:24.816Z",
       "fingerprint": "881e9f52a8653c83a978d8745bcc90b70abf64df",
       "items": [
         {
@@ -12360,7 +12360,7 @@
       "method": "web",
       "homepageUrl": "https://www.wavesfactory.com/",
       "sourceUrl": "https://www.wavesfactory.com/",
-      "checkedAt": "2026-12-28T21:37:15.943Z",
+      "checkedAt": "2026-12-29T01:45:24.823Z",
       "fingerprint": "0e85a538a81d83f7c441942a5e27e61fdf8cf08c",
       "items": [
         {
@@ -12553,8 +12553,8 @@
       "method": "web",
       "homepageUrl": "https://pulsar.audio/",
       "sourceUrl": "https://pulsar.audio/",
-      "checkedAt": "2026-12-28T21:37:16.008Z",
-      "fingerprint": "dfccd1efe7d7b2b65ef6830e57da43faacce433d",
+      "checkedAt": "2026-12-29T01:45:24.885Z",
+      "fingerprint": "d92c1f78331d3507bed6eb53d8e8f973f8b7be59",
       "items": [
         {
           "title": "🎄Holiday Sale: up to 60% off + Buy 2 get 1 FREE",
@@ -12641,13 +12641,13 @@
           "version": ""
         },
         {
-          "title": "A perfectly emulated and enhanced FET compressor. Fast, characterful and versatile, it is the ultimate control for modern mixes. Learn more",
+          "title": "The most faithful emulation of a modern yet legendary tube compressor/limiter – perfect glue for mixing and mastering. Learn more",
           "link": "https://pulsar.audio/",
           "publishedAt": "",
           "version": ""
         },
         {
-          "title": "The most faithful emulation of a modern yet legendary tube compressor/limiter – perfect glue for mixing and mastering. Learn more",
+          "title": "A perfectly emulated and enhanced FET compressor. Fast, characterful and versatile, it is the ultimate control for modern mixes. Learn more",
           "link": "https://pulsar.audio/",
           "publishedAt": "",
           "version": ""
@@ -12746,7 +12746,7 @@
       "method": "web",
       "homepageUrl": "https://fuseaudiolabs.com/",
       "sourceUrl": "https://fuseaudiolabs.com/",
-      "checkedAt": "2026-12-28T21:37:16.180Z",
+      "checkedAt": "2026-12-29T01:45:25.155Z",
       "fingerprint": "047c19efabba056f7b9237c714ac8650e0771f3d",
       "items": [
         {
@@ -12807,7 +12807,7 @@
       "method": "web",
       "homepageUrl": "https://blackroosteraudio.com/",
       "sourceUrl": "https://blackroosteraudio.com/",
-      "checkedAt": "2026-12-28T21:37:16.455Z",
+      "checkedAt": "2026-12-29T01:45:25.182Z",
       "fingerprint": "102fd46c5a3940fb210f6c30e888d42018d59533",
       "items": [
         {
@@ -13000,7 +13000,7 @@
       "method": "web",
       "homepageUrl": "https://kazrog.com/",
       "sourceUrl": "https://kazrog.com/",
-      "checkedAt": "2026-12-28T21:37:16.518Z",
+      "checkedAt": "2026-12-29T01:45:25.618Z",
       "fingerprint": "076a21276bf3554d3d3ba17b051d2b7ceff53eb5",
       "items": [
         {
@@ -13193,7 +13193,7 @@
       "method": "web",
       "homepageUrl": "https://www.toneboosters.com/",
       "sourceUrl": "https://www.toneboosters.com/changelog.html",
-      "checkedAt": "2026-12-28T21:37:16.580Z",
+      "checkedAt": "2026-12-29T01:45:25.620Z",
       "fingerprint": "5a931873e4783050db6321473f3bba760006278d",
       "items": [
         {
@@ -13266,7 +13266,7 @@
       "method": "web",
       "homepageUrl": "https://deviousmachines.com/",
       "sourceUrl": "https://deviousmachines.com/",
-      "checkedAt": "2026-12-28T21:37:16.582Z",
+      "checkedAt": "2026-12-29T01:45:25.628Z",
       "fingerprint": "91f596c345545309ce6ec08413c664d2af8b2cee",
       "items": [
         {
@@ -13459,7 +13459,7 @@
       "method": "web",
       "homepageUrl": "https://noiseash.com/",
       "sourceUrl": "https://noiseash.com/",
-      "checkedAt": "2026-12-28T21:37:16.752Z",
+      "checkedAt": "2026-12-29T01:45:25.676Z",
       "fingerprint": "feabe62e39d00a8cd895151fc1340a086cfa59b8",
       "items": [
         {
@@ -13652,7 +13652,7 @@
       "method": "web",
       "homepageUrl": "https://relabdevelopment.com/",
       "sourceUrl": "https://relabdevelopment.com/",
-      "checkedAt": "2026-12-28T21:37:16.974Z",
+      "checkedAt": "2026-12-29T01:45:25.967Z",
       "fingerprint": "83aebf0a310014a0428f1ae9541c719df2c6a69f",
       "items": [
         {
@@ -13845,7 +13845,7 @@
       "method": "web",
       "homepageUrl": "https://www.leapwingaudio.com/",
       "sourceUrl": "https://www.leapwingaudio.com/",
-      "checkedAt": "2026-12-28T21:37:17.019Z",
+      "checkedAt": "2026-12-29T01:45:26.190Z",
       "fingerprint": "63b10b944bca75b290fc3792fcb0b68d7f26f86a",
       "items": [
         {
@@ -14038,7 +14038,7 @@
       "method": "web",
       "homepageUrl": "https://surge-synthesizer.github.io/",
       "sourceUrl": "https://surge-synthesizer.github.io/",
-      "checkedAt": "2026-12-28T21:37:17.144Z",
+      "checkedAt": "2026-12-29T01:45:26.200Z",
       "fingerprint": "59e49f809349ebca16487038d020cf53fbccf059",
       "items": [
         {
@@ -14057,8 +14057,8 @@
       "method": "web",
       "homepageUrl": "https://www.decentsamples.com/",
       "sourceUrl": "https://www.decentsamples.com/",
-      "checkedAt": "2026-12-28T21:37:17.229Z",
-      "fingerprint": "e3aa1907c3d9e2109171f1c2e697e355b0585e19",
+      "checkedAt": "2026-12-29T01:45:26.266Z",
+      "fingerprint": "b2f6a542d45de8f8712719b236f59763cd2c5f84",
       "items": [
         {
           "title": "Showing 1&ndash;12 of 303 results",
@@ -14139,7 +14139,7 @@
           "version": ""
         },
         {
-          "title": "Exquis – Dualo Legacy by Intuitive Instruments [Decent Sampler]",
+          "title": "Indie Drums by Tom Wagner [Decent Sampler]",
           "link": "https://www.decentsamples.com/",
           "publishedAt": "",
           "version": ""
@@ -14178,8 +14178,8 @@
       "method": "web",
       "homepageUrl": "https://mntra.io/",
       "sourceUrl": "https://mntra.io/",
-      "checkedAt": "2026-12-28T21:37:17.506Z",
-      "fingerprint": "3ac6fe2cb431cf3073557d6cf49b5335a4b9592e",
+      "checkedAt": "2026-12-29T01:45:26.624Z",
+      "fingerprint": "5d99fa762d2a92020eaef30d7bc3e3c735907b9f",
       "items": [
         {
           "title": "Mexico Nagual",
@@ -14236,7 +14236,7 @@
           "version": ""
         },
         {
-          "title": "Ends January 7 · 10d 07h 23m left",
+          "title": "Ends January 7 · 10d 03h 15m left",
           "link": "https://mntra.io/",
           "publishedAt": "",
           "version": ""
@@ -14371,7 +14371,7 @@
       "method": "web",
       "homepageUrl": "https://www.ableton.com/",
       "sourceUrl": "https://www.ableton.com/en/release-notes/",
-      "checkedAt": "2026-12-28T21:37:17.647Z",
+      "checkedAt": "2026-12-29T01:45:26.732Z",
       "fingerprint": "364aa89129d863d765defe31b394e34a88ab84a7",
       "items": [
         {
@@ -14564,7 +14564,7 @@
       "method": "web",
       "homepageUrl": "https://www.image-line.com/",
       "sourceUrl": "https://www.image-line.com/fl-studio-news/",
-      "checkedAt": "2026-12-28T21:37:17.732Z",
+      "checkedAt": "2026-12-29T01:45:26.748Z",
       "fingerprint": "b5503acd578d628deb4b7c163d13ee0314ae8d73",
       "items": [
         {
@@ -14757,7 +14757,7 @@
       "method": "web",
       "homepageUrl": "https://www.reaper.fm/",
       "sourceUrl": "https://www.reaper.fm/whatsnew.txt",
-      "checkedAt": "2026-12-28T21:37:17.898Z",
+      "checkedAt": "2026-12-29T01:45:26.923Z",
       "fingerprint": "571274a01983273bc1d98811e4b4a0306fb222a4",
       "items": []
     },
@@ -14769,7 +14769,7 @@
       "method": "web",
       "homepageUrl": "https://www.bitwig.com/",
       "sourceUrl": "https://www.bitwig.com/whats-new/",
-      "checkedAt": "2026-12-28T21:37:17.937Z",
+      "checkedAt": "2026-12-29T01:45:27.027Z",
       "fingerprint": "39a02ea39d304face3b6ccb240eb2c1d4c9168e7",
       "items": [
         {
@@ -14962,7 +14962,7 @@
       "method": "web",
       "homepageUrl": "https://www.apple.com/logic-pro/",
       "sourceUrl": "https://www.apple.com/logic-pro/",
-      "checkedAt": "2026-12-28T21:37:18.072Z",
+      "checkedAt": "2026-12-29T01:45:27.261Z",
       "fingerprint": "69f3c79a9d10b2862526fa3bf19c7848ca5143b2",
       "items": [
         {
@@ -15155,7 +15155,7 @@
       "method": "web",
       "homepageUrl": "https://www.audiority.com/",
       "sourceUrl": "https://www.audiority.com/",
-      "checkedAt": "2026-12-28T21:37:18.176Z",
+      "checkedAt": "2026-12-29T01:45:27.393Z",
       "fingerprint": "57432b4e66bce31b537f4d64e9a6b08fb992ed96",
       "items": [
         {
@@ -15304,7 +15304,7 @@
         },
         {
           "title": "[email protected]",
-          "link": "https://www.audiority.com/cdn-cgi/l/email-protection#42313732322d3036022337262b2d302b363b6c212d2f",
+          "link": "https://www.audiority.com/cdn-cgi/l/email-protection#1f6c6a6f6f706d6b5f7e6a7b76706d766b66317c7072",
           "publishedAt": "",
           "version": ""
         }
@@ -15318,7 +15318,7 @@
       "method": "web",
       "homepageUrl": "https://www.airmusictech.com/",
       "sourceUrl": "https://www.airmusictech.com/",
-      "checkedAt": "2026-12-28T21:37:18.237Z",
+      "checkedAt": "2026-12-29T01:45:27.466Z",
       "fingerprint": "277149100605d570de87c72184b9b9b0be3854a5",
       "items": [
         {
@@ -15487,7 +15487,7 @@
       "method": "web",
       "homepageUrl": "https://www.masteringthemix.com/",
       "sourceUrl": "https://www.masteringthemix.com/",
-      "checkedAt": "2026-12-28T21:37:18.367Z",
+      "checkedAt": "2026-12-29T01:45:27.486Z",
       "fingerprint": "eed6cfe8bb6cf5209a6740591667b0f88714c99e",
       "items": [
         {
@@ -15680,7 +15680,7 @@
       "method": "web",
       "homepageUrl": "https://www.bozdigitallabs.com/",
       "sourceUrl": "https://www.bozdigitallabs.com/",
-      "checkedAt": "2026-12-28T21:37:18.487Z",
+      "checkedAt": "2026-12-29T01:45:27.635Z",
       "fingerprint": "d2b0105ff3f5348648cbd67ca1e6754679f907b0",
       "items": [
         {
@@ -15873,7 +15873,7 @@
       "method": "web",
       "homepageUrl": "https://www.excite-audio.com/",
       "sourceUrl": "https://www.excite-audio.com/",
-      "checkedAt": "2026-12-28T21:37:18.514Z",
+      "checkedAt": "2026-12-29T01:45:27.923Z",
       "fingerprint": "ccf3a5cff8de9a14c0f37c192597c18b7cfbf2b9",
       "items": [
         {
@@ -15892,7 +15892,7 @@
       "method": "web",
       "homepageUrl": "https://techivation.com/",
       "sourceUrl": "https://techivation.com/",
-      "checkedAt": "2026-12-28T21:37:18.620Z",
+      "checkedAt": "2026-12-29T01:45:28.092Z",
       "fingerprint": "3646f9bfeef5dea04a6a92d061a828efaa245ba1",
       "items": [
         {
@@ -16085,7 +16085,7 @@
       "method": "web",
       "homepageUrl": "https://soundfingers.com/",
       "sourceUrl": "https://soundfingers.com/",
-      "checkedAt": "2026-12-28T21:37:18.625Z",
+      "checkedAt": "2026-12-29T01:45:28.111Z",
       "fingerprint": "fc2621ab4645cd769f91158df762661252946638",
       "items": [
         {
@@ -16278,7 +16278,7 @@
       "method": "web",
       "homepageUrl": "https://www.maizesoft.com/",
       "sourceUrl": "https://www.maizesoft.com/",
-      "checkedAt": "2026-12-28T21:37:18.788Z",
+      "checkedAt": "2026-12-29T01:45:28.207Z",
       "fingerprint": "7eaee7a5efb3d030d10d5c23995230373c74b6ec",
       "items": []
     },
@@ -16290,7 +16290,7 @@
       "method": "web",
       "homepageUrl": "https://www.powerdrumkit.com/",
       "sourceUrl": "https://www.powerdrumkit.com/",
-      "checkedAt": "2026-12-28T21:37:18.796Z",
+      "checkedAt": "2026-12-29T01:45:28.211Z",
       "fingerprint": "0911fb853f88f73f97e15e19b758980835064411",
       "items": [
         {
@@ -16483,7 +16483,7 @@
       "method": "web",
       "homepageUrl": "https://busyworksbeats.com/",
       "sourceUrl": "https://busyworksbeats.com/",
-      "checkedAt": "2026-12-28T21:37:18.870Z",
+      "checkedAt": "2026-12-29T01:45:28.307Z",
       "fingerprint": "e14431e7ff74a98f3759236c37ef86395f6e0b12",
       "items": [
         {
@@ -16676,7 +16676,7 @@
       "method": "web",
       "homepageUrl": "https://evertone.jp/",
       "sourceUrl": "https://evertone.jp/plugins.html",
-      "checkedAt": "2026-12-28T21:37:19.102Z",
+      "checkedAt": "2026-12-29T01:45:28.545Z",
       "fingerprint": "14dfd5fde0f03765862832662641d8c47efa23a3",
       "items": [
         {
@@ -16869,7 +16869,7 @@
       "method": "web",
       "homepageUrl": "https://www.turntplugins.com/",
       "sourceUrl": "https://www.turntplugins.com/",
-      "checkedAt": "2026-12-28T21:37:19.149Z",
+      "checkedAt": "2026-12-29T01:45:28.612Z",
       "fingerprint": "39e2d528402b3ea860a2b31d058560b98c7c67c3",
       "items": [
         {
@@ -17062,7 +17062,7 @@
       "method": "web",
       "homepageUrl": "https://jeesonic.de/",
       "sourceUrl": "https://jeesonic.de/",
-      "checkedAt": "2026-12-28T21:37:19.240Z",
+      "checkedAt": "2026-12-29T01:45:28.648Z",
       "fingerprint": "cbe6ce64a271f2f38056b7de65dc8bd866122df5",
       "items": [
         {
@@ -17213,7 +17213,7 @@
       "method": "web",
       "homepageUrl": "https://quagliardiaudio.com/",
       "sourceUrl": "https://quagliardiaudio.com/",
-      "checkedAt": "2026-12-28T21:37:19.306Z",
+      "checkedAt": "2026-12-29T01:45:28.796Z",
       "fingerprint": "921fe05f44d15bb3d426e7bd50b26075efed90b5",
       "items": [
         {
@@ -17406,7 +17406,7 @@
       "method": "web",
       "homepageUrl": "https://github.com/Sonic-Anomaly/Sonic-Anomaly-JSFX",
       "sourceUrl": "https://github.com/Sonic-Anomaly/Sonic-Anomaly-JSFX",
-      "checkedAt": "2026-12-28T21:37:19.363Z",
+      "checkedAt": "2026-12-29T01:45:28.915Z",
       "fingerprint": "060a1b1aaba4aab8a189caaf103a2dbf03e52d91",
       "items": [
         {
@@ -17639,7 +17639,7 @@
       "releaseNotesUrl": "https://github.com/asb2m10/dexed/releases/tag/v1.1.1",
       "source": "github-release",
       "matchedTitle": "Release v1.1.1",
-      "checkedAt": "2026-12-28T21:37:24.679Z"
+      "checkedAt": "2026-12-29T01:45:33.477Z"
     },
     {
       "productKey": "dragonflyreverb",
@@ -17651,7 +17651,7 @@
       "releaseNotesUrl": "https://github.com/michaelwillis/dragonfly-reverb/releases/tag/3.2.10",
       "source": "github-release",
       "matchedTitle": "3.2.10",
-      "checkedAt": "2026-12-28T21:37:24.835Z"
+      "checkedAt": "2026-12-29T01:45:33.717Z"
     },
     {
       "productKey": "dune3",
@@ -17759,7 +17759,7 @@
       "releaseNotesUrl": "https://github.com/surge-synthesizer/releases-xt/releases/tag/1.3.4",
       "source": "github-release",
       "matchedTitle": "1.3.4",
-      "checkedAt": "2026-12-28T21:37:24.455Z"
+      "checkedAt": "2026-12-29T01:45:33.191Z"
     },
     {
       "productKey": "taichi",
