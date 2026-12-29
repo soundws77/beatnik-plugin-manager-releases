@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T01:45:33.944Z",
-  "generator": "BeatnikPluginManager-FeedBot/0.1.0",
+  "generatedAt": "2026-12-29T21:38:19.064Z",
+  "generator": "BeatnikPluginManager-FeedBot/0.2.0",
   "stats": {
-    "totalChecked": 120,
-    "succeeded": 108,
-    "excluded403": 3,
-    "failedOther": 9,
+    "totalChecked": 146,
+    "succeeded": 131,
+    "excluded403": 5,
+    "failedOther": 10,
     "productsExtracted": 19
   },
   "vendors": [
     {
       "vendorId": "vnd-kvr-db",
-      "vendorName": "KVR Audio DB (横断RSS)",
+      "vendorName": "KVR Audio DB (Global RSS)",
       "vendorMatch": "*",
       "isGlobalFeed": true,
       "method": "rss",
       "homepageUrl": "",
       "sourceUrl": "https://www.kvraudio.com/rss/kvr_latestindb.rss",
-      "checkedAt": "2026-12-29T01:45:14.707Z",
-      "fingerprint": "01870e9e1a31288a813bdaa887c1943688365885",
+      "checkedAt": "2026-12-29T21:37:58.176Z",
+      "fingerprint": "ca1b67afd0c5ef7abc4db205521fe7a378860df8",
       "items": []
     },
     {
@@ -30,202 +30,9 @@
       "method": "web",
       "homepageUrl": "https://www.ilok.com/",
       "sourceUrl": "https://www.ilok.com/",
-      "checkedAt": "2026-12-29T01:45:14.708Z",
+      "checkedAt": "2026-12-29T21:37:58.177Z",
       "fingerprint": "93da0b2eed72b087a59432bf2455de65dd57ab73",
       "items": []
-    },
-    {
-      "vendorId": "vm-1",
-      "vendorName": "Waves",
-      "vendorMatch": "waves",
-      "isGlobalFeed": false,
-      "method": "web",
-      "homepageUrl": "https://waves.com/",
-      "sourceUrl": "https://www.waves.com/downloads/release-notes",
-      "checkedAt": "2026-12-29T01:45:14.709Z",
-      "fingerprint": "cfd9d188309bc9ca55a6edca0b84e603bd8cd263",
-      "items": [
-        {
-          "title": "Year End Sale: 3 Plugins for $49.99 | 6 Plugins for $99.98 | Shop Now",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": "49.99"
-        },
-        {
-          "title": "Release Notes Release Notes",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "See what’s new in the latest versions of Waves plugins and applications {\"carouselTabRoot\":[{\"tabGroupID\":\"tab-main\",\"tabs\":[{\"tabName\":\"Version 17\",\"tabID\":\"v17\", \"tabContentID\":\"",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "December 15, 2026 All Waves Plugins: Across-the-board software update to V17.9 New Features & Improvements in Waves V17.9 New: Redesigned plugin toolbar with an updated, unified lo",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": "17.9"
-        },
-        {
-          "title": "New in VU Meter",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "New in InTrigger Live",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Bug Fixes in Waves V17.9 Fixed in All Waves plugins",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": "17.9"
-        },
-        {
-          "title": "Plugin interfaces no longer appear blank when Cubase launches. Plugin interfaces open without a delay when the computer is offline. The Preset Menu opens without a white flicker on",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in CLA MixHub",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Channel tab controls show the correct options in LV1 (Ducker, Bluey/SSL compressor types, Int/Ext sidechain, EQ types). Sidechain input remains connected after the plugin is deacti",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in Clarix LB",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in COSMOS",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in CR8 Sampler",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Pro Tools no longer hangs when opening the CR8 interface in sessions with corrupted sample data. Locating one missing sample now relocates all samples from the same folder. Fixed i",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in Curves Resolve",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in Flow Motion",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Exporting audio no longer distorts the sound when using presets created in V15. In Cubase, the snapshot sequencer in Key mode switches snapshots according to the selected rate. Fix",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in H-Delay",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in MultiMod Rack",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in OVox",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in PSE",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in REQ",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in S360 Imager",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in Scheps Omni Channel",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in Silk Vocal",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in SSL E-Channel",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "SSL G-Channel",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in SSL EV2",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Fixed in StudioVerse Audio Effects",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "Macro automation keeps working when switching between Macro pages. Inserted plugins open correctly in REAPER. SSL EV2 opens with its full interface after a Full Reset. Parallel Spl",
-          "link": "https://www.waves.com/downloads/release-notes",
-          "publishedAt": "",
-          "version": ""
-        }
-      ]
     },
     {
       "vendorId": "vm-2",
@@ -235,7 +42,7 @@
       "method": "web",
       "homepageUrl": "https://ikmultimedia.com/",
       "sourceUrl": "https://www.ikmultimedia.com/news/",
-      "checkedAt": "2026-12-29T01:45:14.709Z",
+      "checkedAt": "2026-12-29T21:37:58.180Z",
       "fingerprint": "6b062818e7c2628e3b3f58a9cf865e0c70a2dd3f",
       "items": [
         {
@@ -428,8 +235,8 @@
       "method": "web",
       "homepageUrl": "https://native-instruments.com/",
       "sourceUrl": "https://www.native-instruments.com/en/support/downloads/",
-      "checkedAt": "2026-12-29T01:45:14.710Z",
-      "fingerprint": "75b94ceaf3cfa975c8aaf58b5ffddbae7a53d4c3",
+      "checkedAt": "2026-12-29T21:37:58.182Z",
+      "fingerprint": "20057fa5fa3dcf4ef159e7f3713d04cd44e8e63d",
       "items": [
         {
           "title": "Music creation",
@@ -504,14 +311,14 @@
           "version": ""
         },
         {
-          "title": "My serial is already registered to another User Account",
-          "link": "https://www.native-instruments.com/support/solutions/articles/69000879151-my-serial-is-already-registered-to-another-user-account",
+          "title": "Native Access Legacy Installers for Older Operating Systems",
+          "link": "https://www.native-instruments.com/support/solutions/articles/69000879257-native-access-legacy-installers-for-older-operating-systems",
           "publishedAt": "",
           "version": ""
         },
         {
-          "title": "Native Access Legacy Installers for Older Operating Systems",
-          "link": "https://www.native-instruments.com/support/solutions/articles/69000879257-native-access-legacy-installers-for-older-operating-systems",
+          "title": "My serial is already registered to another User Account",
+          "link": "https://www.native-instruments.com/support/solutions/articles/69000879151-my-serial-is-already-registered-to-another-user-account",
           "publishedAt": "",
           "version": ""
         },
@@ -561,7 +368,7 @@
       "method": "web",
       "homepageUrl": "https://plugin-alliance.com/",
       "sourceUrl": "https://www.plugin-alliance.com/en/products.html",
-      "checkedAt": "2026-12-29T01:45:14.942Z",
+      "checkedAt": "2026-12-29T21:37:58.370Z",
       "fingerprint": "6eb44d64ca0931d4dafd04cb4fcce99a052106fe",
       "items": [
         {
@@ -754,7 +561,7 @@
       "method": "web",
       "homepageUrl": "https://uvi.net/",
       "sourceUrl": "https://www.uvi.net/",
-      "checkedAt": "2026-12-29T01:45:14.994Z",
+      "checkedAt": "2026-12-29T21:37:58.406Z",
       "fingerprint": "a523a262fd8d9641255e956b5e4c24dd662f7f22",
       "items": [
         {
@@ -848,14 +655,14 @@
           "version": ""
         },
         {
-          "title": "discover more",
-          "link": "https://www.uvi.net/falcon",
+          "title": "Discover more",
+          "link": "https://www.uvi.net/toy-suite-2",
           "publishedAt": "",
           "version": ""
         },
         {
-          "title": "Discover more",
-          "link": "https://www.uvi.net/synth-anthology-5",
+          "title": "discover more",
+          "link": "https://www.uvi.net/falcon",
           "publishedAt": "",
           "version": ""
         },
@@ -917,7 +724,7 @@
       "method": "web",
       "homepageUrl": "https://spitfireaudio.com/",
       "sourceUrl": "https://www.spitfireaudio.com/",
-      "checkedAt": "2026-12-29T01:45:15.455Z",
+      "checkedAt": "2026-12-29T21:37:58.651Z",
       "fingerprint": "991e4df3f5ad2521061f8a4c25e4f5b8bf443bb9",
       "items": [
         {
@@ -1110,7 +917,7 @@
       "method": "web",
       "homepageUrl": "https://softube.com/",
       "sourceUrl": "https://www.softube.com/release-notes",
-      "checkedAt": "2026-12-29T01:45:15.480Z",
+      "checkedAt": "2026-12-29T21:37:58.727Z",
       "fingerprint": "65c2313ed7a6ff01881c5bc4a3fef5d01db07ec0",
       "items": [
         {
@@ -1303,7 +1110,7 @@
       "method": "web",
       "homepageUrl": "https://xlnaudio.com/",
       "sourceUrl": "https://xlnaudio.com/",
-      "checkedAt": "2026-12-29T01:45:15.528Z",
+      "checkedAt": "2026-12-29T21:37:58.849Z",
       "fingerprint": "27dbccee8bad8e5be4be6b459b41392e67762a34",
       "items": [
         {
@@ -1469,7 +1276,7 @@
           "version": ""
         },
         {
-          "title": "Get infinite inspiration with Chiptune and Synthwave",
+          "title": "Get infinite inspiration with French House and Dancehall",
           "link": "https://xlnaudio.com/",
           "publishedAt": "",
           "version": ""
@@ -1496,7 +1303,7 @@
       "method": "web",
       "homepageUrl": "https://bfddrums.com/",
       "sourceUrl": "https://www.bfddrums.com/",
-      "checkedAt": "2026-12-29T01:45:15.575Z",
+      "checkedAt": "2026-12-29T21:37:58.907Z",
       "fingerprint": "eaab7cd9c3ff0ab2033b67093fa9f7430590a188",
       "items": [
         {
@@ -1605,7 +1412,7 @@
       "method": "web",
       "homepageUrl": "https://sonisto.com/",
       "sourceUrl": "https://sonisto.com/",
-      "checkedAt": "2026-12-29T01:45:15.760Z",
+      "checkedAt": "2026-12-29T21:37:59.124Z",
       "fingerprint": "6b416cb4c91d4336ba27591d596074b8482f7dd3",
       "items": [
         {
@@ -1798,8 +1605,8 @@
       "method": "web",
       "homepageUrl": "https://arturia.com/",
       "sourceUrl": "https://arturia.com/",
-      "checkedAt": "2026-12-29T01:45:15.848Z",
-      "fingerprint": "caf8d1c75089438d6132cb6cd323fb7db4f927b3",
+      "checkedAt": "2026-12-29T21:37:59.294Z",
+      "fingerprint": "926257d2846f56778775809059a67a0cd32a755c",
       "items": [
         {
           "title": "Mix VOCALS All-in-one vocal processor",
@@ -1850,6 +1657,24 @@
           "version": ""
         },
         {
+          "title": "Yoad & Ruti | Seamless Mixing Precision",
+          "link": "https://arturia.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Yoad is a mixing engineer and product designer whose career spans decades in the studio, from growing up in classic rooms of the analog era to building the software tools used to m",
+          "link": "https://arturia.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "12/29/2026",
+          "link": "https://arturia.com/",
+          "publishedAt": "2026-12-29",
+          "version": ""
+        },
+        {
           "title": "Your year in music",
           "link": "https://arturia.com/",
           "publishedAt": "",
@@ -1865,24 +1690,6 @@
           "title": "12/20/2026",
           "link": "https://arturia.com/",
           "publishedAt": "2026-12-20",
-          "version": ""
-        },
-        {
-          "title": "Philippe Brodu: Bringing classic sounds to the stage with AstroLab",
-          "link": "https://arturia.com/",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "We joined musician and sound designer Philippe Brodu in his Nantes studio to explore his relationship with synthesizers and the work of recreating classic sounds for live performan",
-          "link": "https://arturia.com/",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
-          "title": "10/15/2026",
-          "link": "https://arturia.com/",
-          "publishedAt": "2026-10-15",
           "version": ""
         },
         {
@@ -1907,7 +1714,7 @@
       "method": "web",
       "homepageUrl": "https://presonus.com/",
       "sourceUrl": "https://www.presonus.com/",
-      "checkedAt": "2026-12-29T01:45:16.108Z",
+      "checkedAt": "2026-12-29T21:37:59.449Z",
       "fingerprint": "d1e41fd911639c174f96a78753b156de7988abf2",
       "items": [
         {
@@ -2034,7 +1841,7 @@
       "method": "web",
       "homepageUrl": "https://izotope.com/",
       "sourceUrl": "https://www.izotope.com/en/support/product-downloads.html",
-      "checkedAt": "2026-12-29T01:45:16.247Z",
+      "checkedAt": "2026-12-29T21:37:59.572Z",
       "fingerprint": "c55c268681a84a33541a941e080a9093ae93aedb",
       "items": [
         {
@@ -2227,7 +2034,7 @@
       "method": "web",
       "homepageUrl": "https://riverfluxaudio.com/",
       "sourceUrl": "https://www.riverfluxaudio.com/",
-      "checkedAt": "2026-12-29T01:45:16.257Z",
+      "checkedAt": "2026-12-29T21:37:59.580Z",
       "fingerprint": "dd53c483eac3b2137f0908118e72a615bf3cb409",
       "items": [
         {
@@ -2342,7 +2149,7 @@
       "method": "web",
       "homepageUrl": "https://scalermusic.com/",
       "sourceUrl": "https://www.scalermusic.com/",
-      "checkedAt": "2026-12-29T01:45:16.413Z",
+      "checkedAt": "2026-12-29T21:37:59.704Z",
       "fingerprint": "5bbc7af5d184cb267521b5b5d13ed064f8acfde8",
       "items": [
         {
@@ -2535,7 +2342,7 @@
       "method": "web",
       "homepageUrl": "https://pluginboutique.com/",
       "sourceUrl": "https://pluginboutique.com/",
-      "checkedAt": "2026-12-29T01:45:16.482Z",
+      "checkedAt": "2026-12-29T21:37:59.739Z",
       "fingerprint": "785a119b3890405c50f7786ee04bc48d2c12ca13",
       "items": [
         {
@@ -2728,7 +2535,7 @@
       "method": "web",
       "homepageUrl": "https://cherryaudio.com/",
       "sourceUrl": "https://cherryaudio.com/news",
-      "checkedAt": "2026-12-29T01:45:16.537Z",
+      "checkedAt": "2026-12-29T21:37:59.997Z",
       "fingerprint": "434e92a54ba0e40885884ff4789fe0fecea9c88f",
       "items": [
         {
@@ -2921,7 +2728,7 @@
       "method": "web",
       "homepageUrl": "https://dreamtonics.com/",
       "sourceUrl": "https://dreamtonics.com/",
-      "checkedAt": "2026-12-29T01:45:16.871Z",
+      "checkedAt": "2026-12-29T21:38:00.207Z",
       "fingerprint": "189d5c72f3e930a80344b228f49dd3f365359fe4",
       "items": [
         {
@@ -3114,7 +2921,7 @@
       "method": "web",
       "homepageUrl": "https://acondigital.com/",
       "sourceUrl": "https://acondigital.com/",
-      "checkedAt": "2026-12-29T01:45:17.318Z",
+      "checkedAt": "2026-12-29T21:38:00.393Z",
       "fingerprint": "0e8acc1a72dd2d9f199715d8b9229623a1c99607",
       "items": [
         {
@@ -3259,7 +3066,7 @@
       "method": "web",
       "homepageUrl": "https://meldaproduction.com/",
       "sourceUrl": "https://www.meldaproduction.com/changes/",
-      "checkedAt": "2026-12-29T01:45:17.382Z",
+      "checkedAt": "2026-12-29T21:38:00.532Z",
       "fingerprint": "6e52af13bb40eced63acf5b9dac274cf0f10ae15",
       "items": [
         {
@@ -3452,7 +3259,7 @@
       "method": "web",
       "homepageUrl": "https://klanghelm.com/",
       "sourceUrl": "https://klanghelm.com/",
-      "checkedAt": "2026-12-29T01:45:17.436Z",
+      "checkedAt": "2026-12-29T21:38:00.568Z",
       "fingerprint": "3c264599adec7863275caa26e8647aef12917b0a",
       "items": [
         {
@@ -3603,7 +3410,7 @@
       "method": "web",
       "homepageUrl": "https://vital.audio/",
       "sourceUrl": "https://vital.audio/",
-      "checkedAt": "2026-12-29T01:45:17.500Z",
+      "checkedAt": "2026-12-29T21:38:00.648Z",
       "fingerprint": "9bfa689c797d94bb459b8381c37a916ed69e5e8f",
       "items": [
         {
@@ -3730,7 +3537,7 @@
       "method": "web",
       "homepageUrl": "https://voosteq.com/",
       "sourceUrl": "https://voosteq.com/",
-      "checkedAt": "2026-12-29T01:45:17.802Z",
+      "checkedAt": "2026-12-29T21:38:01.074Z",
       "fingerprint": "8d116d2919c82afa9f9d3c7c3b171fa157993c1c",
       "items": [
         {
@@ -3773,7 +3580,7 @@
       "method": "web",
       "homepageUrl": "https://dotec-audio.com/",
       "sourceUrl": "https://dotec-audio.com/",
-      "checkedAt": "2026-12-29T01:45:17.827Z",
+      "checkedAt": "2026-12-29T21:38:01.097Z",
       "fingerprint": "31ab47a719d56c37e857be73f521defc5a8c925f",
       "items": [
         {
@@ -3966,7 +3773,7 @@
       "method": "web",
       "homepageUrl": "https://www.toontrack.com/",
       "sourceUrl": "https://www.toontrack.com/news/",
-      "checkedAt": "2026-12-29T01:45:17.963Z",
+      "checkedAt": "2026-12-29T21:38:01.439Z",
       "fingerprint": "d816788b289c020253af42e2d751d0ec05f7f23a",
       "items": [
         {
@@ -4159,7 +3966,7 @@
       "method": "web",
       "homepageUrl": "https://solidstatelogic.com/",
       "sourceUrl": "https://solidstatelogic.com/media",
-      "checkedAt": "2026-12-29T01:45:18.367Z",
+      "checkedAt": "2026-12-29T21:38:01.761Z",
       "fingerprint": "ac0e069402cb0d355b40de6f34f7f39d4efaea7b",
       "items": [
         {
@@ -4352,7 +4159,7 @@
       "method": "web",
       "homepageUrl": "https://www.korg.com/",
       "sourceUrl": "https://www.korg.com/us/news/",
-      "checkedAt": "2026-12-29T01:45:18.671Z",
+      "checkedAt": "2026-12-29T21:38:02.363Z",
       "fingerprint": "1954b990ff51a861b8dabfda4da62ffe3024da8e",
       "items": [
         {
@@ -4545,7 +4352,7 @@
       "method": "web",
       "homepageUrl": "https://www.soundsonline.com/",
       "sourceUrl": "https://www.soundsonline.com/support/updates",
-      "checkedAt": "2026-12-29T01:45:18.722Z",
+      "checkedAt": "2026-12-29T21:38:02.519Z",
       "fingerprint": "4c85966b033f13ba2b90020f997d9d080a612481",
       "items": [
         {
@@ -4738,7 +4545,7 @@
       "method": "web",
       "homepageUrl": "https://www.spectrasonics.net/",
       "sourceUrl": "https://www.spectrasonics.net/news/",
-      "checkedAt": "2026-12-29T01:45:18.974Z",
+      "checkedAt": "2026-12-29T21:38:02.559Z",
       "fingerprint": "dc2fc37de7fce45a06a2c3108b1872cbb9769774",
       "items": [
         {
@@ -4919,7 +4726,7 @@
       "method": "web",
       "homepageUrl": "https://slatedigital.com/",
       "sourceUrl": "https://slatedigital.com/blog/",
-      "checkedAt": "2026-12-29T01:45:19.139Z",
+      "checkedAt": "2026-12-29T21:38:02.897Z",
       "fingerprint": "e70f00287d104d23be80be3b21d0cb3853f475a3",
       "items": [
         {
@@ -5112,7 +4919,7 @@
       "method": "web",
       "homepageUrl": "https://output.com/",
       "sourceUrl": "https://output.com/blog",
-      "checkedAt": "2026-12-29T01:45:19.321Z",
+      "checkedAt": "2026-12-29T21:38:03.269Z",
       "fingerprint": "84fdf5425f16f77f5230222048205bf494f09d95",
       "items": [
         {
@@ -5305,7 +5112,7 @@
       "method": "web",
       "homepageUrl": "https://www.antarestech.com/",
       "sourceUrl": "https://www.antarestech.com/",
-      "checkedAt": "2026-12-29T01:45:19.330Z",
+      "checkedAt": "2026-12-29T21:38:03.326Z",
       "fingerprint": "1b5c6a7040fd5f2d73eb4663e68d9df51b5bc0b6",
       "items": [
         {
@@ -5498,7 +5305,7 @@
       "method": "web",
       "homepageUrl": "https://neuraldsp.com/",
       "sourceUrl": "https://neuraldsp.com/news",
-      "checkedAt": "2026-12-29T01:45:19.455Z",
+      "checkedAt": "2026-12-29T21:38:03.358Z",
       "fingerprint": "70cd2e748fd8d867b9e8c7a55f97c1f3930136f7",
       "items": [
         {
@@ -5517,7 +5324,7 @@
       "method": "web",
       "homepageUrl": "https://www.positivegrid.com/",
       "sourceUrl": "https://www.positivegrid.com/",
-      "checkedAt": "2026-12-29T01:45:19.586Z",
+      "checkedAt": "2026-12-29T21:38:03.417Z",
       "fingerprint": "5e6c4eef13474250ad3c2b36b17f62dfc8875735",
       "items": [
         {
@@ -5710,12 +5517,12 @@
       "method": "web",
       "homepageUrl": "https://line6.com/",
       "sourceUrl": "https://line6.com/software/",
-      "checkedAt": "2026-12-29T01:45:19.683Z",
+      "checkedAt": "2026-12-29T21:38:03.499Z",
       "fingerprint": "7148b86c8ededc4388704cfce094c63bf77523fa",
       "items": [
         {
           "title": "We use cookies to make sure your experience is optimized by personalizing content and ads. We work with our social media, advertising, and analytics partners to meet your interests",
-          "link": "https://line6.com/favicon.ico",
+          "link": "https://line6.com/software/",
           "publishedAt": "",
           "version": ""
         },
@@ -5903,7 +5710,7 @@
       "method": "web",
       "homepageUrl": "https://www.mcdsp.com/",
       "sourceUrl": "https://www.mcdsp.com/",
-      "checkedAt": "2026-12-29T01:45:19.878Z",
+      "checkedAt": "2026-12-29T21:38:04.002Z",
       "fingerprint": "3bf68d05ebdb18c61e55e4ef31779eeb451c2e24",
       "items": [
         {
@@ -6096,7 +5903,7 @@
       "method": "web",
       "homepageUrl": "https://kilohearts.com/",
       "sourceUrl": "https://kilohearts.com/blog",
-      "checkedAt": "2026-12-29T01:45:20.001Z",
+      "checkedAt": "2026-12-29T21:38:04.342Z",
       "fingerprint": "40b7802b348875f42479bff25ea7a35f11943b1f",
       "items": [
         {
@@ -6289,7 +6096,7 @@
       "method": "web",
       "homepageUrl": "https://www.orchestraltools.com/",
       "sourceUrl": "https://www.orchestraltools.com/",
-      "checkedAt": "2026-12-29T01:45:20.592Z",
+      "checkedAt": "2026-12-29T21:38:04.382Z",
       "fingerprint": "411d038d510359070ee1ffd6441105de5825d508",
       "items": [
         {
@@ -6482,7 +6289,7 @@
       "method": "web",
       "homepageUrl": "https://www.vsl.co.at/",
       "sourceUrl": "https://www.vsl.co.at/",
-      "checkedAt": "2026-12-29T01:45:20.676Z",
+      "checkedAt": "2026-12-29T21:38:04.805Z",
       "fingerprint": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
       "items": []
     },
@@ -6494,7 +6301,7 @@
       "method": "web",
       "homepageUrl": "https://heavyocity.com/",
       "sourceUrl": "https://heavyocity.com/",
-      "checkedAt": "2026-12-29T01:45:20.947Z",
+      "checkedAt": "2026-12-29T21:38:05.146Z",
       "fingerprint": "d7df965ca1bcb25d96188e1777bafba362d872e0",
       "items": [
         {
@@ -6687,7 +6494,7 @@
       "method": "web",
       "homepageUrl": "https://www.sonnox.com/",
       "sourceUrl": "https://www.sonnox.com/",
-      "checkedAt": "2026-12-29T01:45:20.990Z",
+      "checkedAt": "2026-12-29T21:38:05.245Z",
       "fingerprint": "2955905081c549a6e1cad0e92ecdc0a8e3ddd1ef",
       "items": [
         {
@@ -6880,7 +6687,7 @@
       "method": "web",
       "homepageUrl": "https://www.acustica-audio.com/",
       "sourceUrl": "https://www.acustica-audio.com/",
-      "checkedAt": "2026-12-29T01:45:21.236Z",
+      "checkedAt": "2026-12-29T21:38:05.346Z",
       "fingerprint": "686a049fc3e60233b88ede93a8975cdc537a8b8c",
       "items": [
         {
@@ -7037,7 +6844,7 @@
       "method": "web",
       "homepageUrl": "https://www.overloud.com/",
       "sourceUrl": "https://www.overloud.com/",
-      "checkedAt": "2026-12-29T01:45:21.374Z",
+      "checkedAt": "2026-12-29T21:38:05.426Z",
       "fingerprint": "9f7dc4a1e8434da434457c287ca167ca743e50d3",
       "items": [
         {
@@ -7230,7 +7037,7 @@
       "method": "web",
       "homepageUrl": "https://www.reasonstudios.com/",
       "sourceUrl": "https://www.reasonstudios.com/",
-      "checkedAt": "2026-12-29T01:45:21.505Z",
+      "checkedAt": "2026-12-29T21:38:05.435Z",
       "fingerprint": "50451f14d652ed60041d3a2ebfa9742ee6eb6090",
       "items": [
         {
@@ -7423,7 +7230,7 @@
       "method": "web",
       "homepageUrl": "https://www.avid.com/",
       "sourceUrl": "https://www.avid.com/",
-      "checkedAt": "2026-12-29T01:45:21.527Z",
+      "checkedAt": "2026-12-29T21:38:05.644Z",
       "fingerprint": "9b8ed0d157df321c617b520813312cacc62ec0e5",
       "items": [
         {
@@ -7616,7 +7423,7 @@
       "method": "web",
       "homepageUrl": "https://www.amplesound.net/",
       "sourceUrl": "https://www.amplesound.net/en/index.asp",
-      "checkedAt": "2026-12-29T01:45:21.683Z",
+      "checkedAt": "2026-12-29T21:38:05.656Z",
       "fingerprint": "d92ada0789d732a65cb59d9af8ddd223a4f87adf",
       "items": [
         {
@@ -7809,7 +7616,7 @@
       "method": "web",
       "homepageUrl": "https://impactsoundworks.com/",
       "sourceUrl": "https://impactsoundworks.com/",
-      "checkedAt": "2026-12-29T01:45:21.692Z",
+      "checkedAt": "2026-12-29T21:38:05.777Z",
       "fingerprint": "faa39364ae0809495fa95b6537315e49a7f47c28",
       "items": [
         {
@@ -8002,7 +7809,7 @@
       "method": "web",
       "homepageUrl": "https://www.gforcesoftware.com/",
       "sourceUrl": "https://www.gforcesoftware.com/",
-      "checkedAt": "2026-12-29T01:45:21.794Z",
+      "checkedAt": "2026-12-29T21:38:06.067Z",
       "fingerprint": "bf6903b18ef0712e1df59c1c4eb48abe55bfe711",
       "items": [
         {
@@ -8195,7 +8002,7 @@
       "method": "web",
       "homepageUrl": "https://www.fabfilter.com/",
       "sourceUrl": "https://www.fabfilter.com/news",
-      "checkedAt": "2026-12-29T01:45:22.100Z",
+      "checkedAt": "2026-12-29T21:38:06.098Z",
       "fingerprint": "ed6a62a8e851b1c519c1e67b86c791c9e25023e1",
       "items": [
         {
@@ -8388,7 +8195,7 @@
       "method": "web",
       "homepageUrl": "https://valhalladsp.com/",
       "sourceUrl": "https://valhalladsp.com/blog/",
-      "checkedAt": "2026-12-29T01:45:22.148Z",
+      "checkedAt": "2026-12-29T21:38:06.436Z",
       "fingerprint": "786d0e02bb130baebc20d526ec19acf29d6e1e41",
       "items": [
         {
@@ -8581,7 +8388,7 @@
       "method": "web",
       "homepageUrl": "https://www.soundtoys.com/",
       "sourceUrl": "https://www.soundtoys.com/",
-      "checkedAt": "2026-12-29T01:45:22.481Z",
+      "checkedAt": "2026-12-29T21:38:06.619Z",
       "fingerprint": "9924479cc8bb4fa1efbb9af5cfede6664fe021a8",
       "items": [
         {
@@ -8666,7 +8473,7 @@
       "method": "web",
       "homepageUrl": "https://u-he.com/",
       "sourceUrl": "https://u-he.com/news/",
-      "checkedAt": "2026-12-29T01:45:22.502Z",
+      "checkedAt": "2026-12-29T21:38:06.766Z",
       "fingerprint": "ec4a04710d525cf61a26aa15986ce041e6984c32",
       "items": [
         {
@@ -8859,7 +8666,7 @@
       "method": "web",
       "homepageUrl": "https://xferrecords.com/",
       "sourceUrl": "https://xferrecords.com/",
-      "checkedAt": "2026-12-29T01:45:22.628Z",
+      "checkedAt": "2026-12-29T21:38:06.831Z",
       "fingerprint": "c015bd11a0493b94e758c3d22176da22422787c2",
       "items": [
         {
@@ -8884,7 +8691,7 @@
       "method": "web",
       "homepageUrl": "https://oeksound.com/",
       "sourceUrl": "https://oeksound.com/",
-      "checkedAt": "2026-12-29T01:45:22.741Z",
+      "checkedAt": "2026-12-29T21:38:06.915Z",
       "fingerprint": "64450656bd4ff7403547d82b91fc0812fd53866a",
       "items": [
         {
@@ -8969,7 +8776,7 @@
       "method": "web",
       "homepageUrl": "https://www.tokyodawn.net/",
       "sourceUrl": "https://www.tokyodawn.net/",
-      "checkedAt": "2026-12-29T01:45:22.752Z",
+      "checkedAt": "2026-12-29T21:38:06.937Z",
       "fingerprint": "31e16cb719fafd0dea4048199de6d10bc5cd87bc",
       "items": [
         {
@@ -9149,6 +8956,31 @@
       ]
     },
     {
+      "vendorId": "ve-voxengo",
+      "vendorName": "Voxengo",
+      "vendorMatch": "voxengo",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.voxengo.com/",
+      "sourceUrl": "https://www.voxengo.com/press/",
+      "checkedAt": "2026-12-29T21:38:07.146Z",
+      "fingerprint": "1ccf2888c43e1ecf8809938ade7dcda5bb963336",
+      "items": [
+        {
+          "title": "Black Friday, Cyber Monday, End-Of-Year 2026 Sale - 25% OFF",
+          "link": "https://www.voxengo.com/cdn/css/f/f8595c2c949b55ed0af5c6121b2e3f89.css",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Visitors Who Viewed This Page Also Viewed",
+          "link": "https://www.voxengo.com/press/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
       "vendorId": "ve-youlean",
       "vendorName": "Youlean",
       "vendorMatch": "youlean",
@@ -9156,7 +8988,7 @@
       "method": "web",
       "homepageUrl": "https://youlean.co/",
       "sourceUrl": "https://youlean.co/",
-      "checkedAt": "2026-12-29T01:45:22.804Z",
+      "checkedAt": "2026-12-29T21:38:07.254Z",
       "fingerprint": "b88a90d55cb9df4c059878e3992845ac834b710b",
       "items": [
         {
@@ -9349,7 +9181,7 @@
       "method": "web",
       "homepageUrl": "https://www.cableguys.com/",
       "sourceUrl": "https://www.cableguys.com/",
-      "checkedAt": "2026-12-29T01:45:22.828Z",
+      "checkedAt": "2026-12-29T21:38:07.427Z",
       "fingerprint": "50825f775f71b69942b7a1efbd1177a39c6001eb",
       "items": [
         {
@@ -9542,7 +9374,7 @@
       "method": "web",
       "homepageUrl": "https://babyaud.io/",
       "sourceUrl": "https://babyaud.io/",
-      "checkedAt": "2026-12-29T01:45:22.993Z",
+      "checkedAt": "2026-12-29T21:38:07.437Z",
       "fingerprint": "4184f82af722fb667a270e5764abc2cd26e7c159",
       "items": [
         {
@@ -9735,7 +9567,7 @@
       "method": "web",
       "homepageUrl": "https://d16.pl/",
       "sourceUrl": "https://d16.pl/",
-      "checkedAt": "2026-12-29T01:45:23.107Z",
+      "checkedAt": "2026-12-29T21:38:07.490Z",
       "fingerprint": "f049bf85cbb37c7e6a4e96c8ae9501807a98f7fd",
       "items": [
         {
@@ -9838,7 +9670,7 @@
       "method": "web",
       "homepageUrl": "https://klevgrand.com/",
       "sourceUrl": "https://klevgrand.com/",
-      "checkedAt": "2026-12-29T01:45:23.182Z",
+      "checkedAt": "2026-12-29T21:38:07.562Z",
       "fingerprint": "29b55b26a1e32fa61a7af7584db3e224069ff596",
       "items": [
         {
@@ -10031,7 +9863,7 @@
       "method": "web",
       "homepageUrl": "https://www.liquidsonics.com/",
       "sourceUrl": "https://www.liquidsonics.com/",
-      "checkedAt": "2026-12-29T01:45:23.211Z",
+      "checkedAt": "2026-12-29T21:38:07.933Z",
       "fingerprint": "28c082f4ad0307ce4e16fca5a03694b1ca41ed6b",
       "items": [
         {
@@ -10224,7 +10056,7 @@
       "method": "web",
       "homepageUrl": "https://www.sonible.com/",
       "sourceUrl": "https://www.sonible.com/",
-      "checkedAt": "2026-12-29T01:45:23.621Z",
+      "checkedAt": "2026-12-29T21:38:07.957Z",
       "fingerprint": "4ffd45ccf581c88f837e68beca98c9ee92e76cab",
       "items": [
         {
@@ -10417,7 +10249,7 @@
       "method": "web",
       "homepageUrl": "https://dmgaudio.com/",
       "sourceUrl": "https://dmgaudio.com/",
-      "checkedAt": "2026-12-29T01:45:23.665Z",
+      "checkedAt": "2026-12-29T21:38:07.959Z",
       "fingerprint": "0ef181a14dda69a932982c394d2fbd9e324ef724",
       "items": [
         {
@@ -10610,7 +10442,7 @@
       "method": "web",
       "homepageUrl": "https://www.minimal.audio/",
       "sourceUrl": "https://www.minimal.audio/",
-      "checkedAt": "2026-12-29T01:45:23.716Z",
+      "checkedAt": "2026-12-29T21:38:08.021Z",
       "fingerprint": "51754bd6887d4ea2accf7275a630e5372d23b988",
       "items": [
         {
@@ -10803,7 +10635,7 @@
       "method": "web",
       "homepageUrl": "https://goodhertz.com/",
       "sourceUrl": "https://goodhertz.com/",
-      "checkedAt": "2026-12-29T01:45:23.966Z",
+      "checkedAt": "2026-12-29T21:38:08.162Z",
       "fingerprint": "39f719f2514ed5ff34eb96fa6bb8c1dc90498202",
       "items": [
         {
@@ -10921,8 +10753,8 @@
           "version": ""
         },
         {
-          "title": "Featured collection Oli Jacobs →",
-          "link": "https://goodhertz.com/collection/oli-jacobs/",
+          "title": "Featured collection Meg Duffy →",
+          "link": "https://goodhertz.com/collection/meg-duffy/",
           "publishedAt": "",
           "version": ""
         },
@@ -10996,8 +10828,8 @@
       "method": "web",
       "homepageUrl": "https://www.newfangledaudio.com/",
       "sourceUrl": "https://www.newfangledaudio.com/",
-      "checkedAt": "2026-12-29T01:45:24.084Z",
-      "fingerprint": "cadc7080d14b71b7d659c4a7eadd5355fef0fe69",
+      "checkedAt": "2026-12-29T21:38:08.269Z",
+      "fingerprint": "882b5e3d0c9caf745f8e02dc35baa962892825c0",
       "items": [
         {
           "title": "Mixing & Mastering Plugins | Newfangled Audio top of page FixateMidrange",
@@ -11006,7 +10838,7 @@
           "version": ""
         },
         {
-          "title": "Articulate",
+          "title": "Ultimate Bundle",
           "link": "https://www.newfangledaudio.com/",
           "publishedAt": "",
           "version": ""
@@ -11018,13 +10850,13 @@
           "version": ""
         },
         {
-          "title": "Ultimate Bundle",
+          "title": "Generate",
           "link": "https://www.newfangledaudio.com/",
           "publishedAt": "",
           "version": ""
         },
         {
-          "title": "Generate",
+          "title": "Articulate",
           "link": "https://www.newfangledaudio.com/",
           "publishedAt": "",
           "version": ""
@@ -11129,7 +10961,7 @@
       "method": "web",
       "homepageUrl": "https://www.audiothing.net/",
       "sourceUrl": "https://www.audiothing.net/",
-      "checkedAt": "2026-12-29T01:45:24.214Z",
+      "checkedAt": "2026-12-29T21:38:08.441Z",
       "fingerprint": "deb42247547274c3ecf413218d92172252815b58",
       "items": [
         {
@@ -11322,7 +11154,7 @@
       "method": "web",
       "homepageUrl": "https://www.nembriniaudio.com/",
       "sourceUrl": "https://www.nembriniaudio.com/",
-      "checkedAt": "2026-12-29T01:45:24.222Z",
+      "checkedAt": "2026-12-29T21:38:08.511Z",
       "fingerprint": "a4745f89fd478fbcfb031b3d1e3661cc0a2c6ebf",
       "items": [
         {
@@ -11503,7 +11335,7 @@
       "method": "web",
       "homepageUrl": "https://www.bluecataudio.com/",
       "sourceUrl": "https://www.bluecataudio.com/",
-      "checkedAt": "2026-12-29T01:45:24.337Z",
+      "checkedAt": "2026-12-29T21:38:08.535Z",
       "fingerprint": "578c2a7af717047e011277e49d92ef65ffef8f5f",
       "items": [
         {
@@ -11696,7 +11528,7 @@
       "method": "web",
       "homepageUrl": "https://www.synapse-audio.com/",
       "sourceUrl": "https://www.synapse-audio.com/",
-      "checkedAt": "2026-12-29T01:45:24.350Z",
+      "checkedAt": "2026-12-29T21:38:08.600Z",
       "fingerprint": "a76953e1b29781830dc86c3b5c8ecdd908b3ba71",
       "items": [
         {
@@ -11787,7 +11619,7 @@
       "method": "web",
       "homepageUrl": "https://www.lennardigital.com/",
       "sourceUrl": "https://www.lennardigital.com/",
-      "checkedAt": "2026-12-29T01:45:24.407Z",
+      "checkedAt": "2026-12-29T21:38:08.653Z",
       "fingerprint": "b9c934f29d5585aabb00ef4dcff480352983e095",
       "items": [
         {
@@ -11980,7 +11812,7 @@
       "method": "web",
       "homepageUrl": "https://www.reveal-sound.com/",
       "sourceUrl": "https://www.reveal-sound.com/",
-      "checkedAt": "2026-12-29T01:45:24.485Z",
+      "checkedAt": "2026-12-29T21:38:08.868Z",
       "fingerprint": "c2782f1d0cf16f55ec15d7978f3f6886e94990f4",
       "items": [
         {
@@ -12167,7 +11999,7 @@
       "method": "web",
       "homepageUrl": "https://sugar-bytes.de/",
       "sourceUrl": "https://sugar-bytes.de/",
-      "checkedAt": "2026-12-29T01:45:24.816Z",
+      "checkedAt": "2026-12-29T21:38:09.138Z",
       "fingerprint": "881e9f52a8653c83a978d8745bcc90b70abf64df",
       "items": [
         {
@@ -12360,7 +12192,7 @@
       "method": "web",
       "homepageUrl": "https://www.wavesfactory.com/",
       "sourceUrl": "https://www.wavesfactory.com/",
-      "checkedAt": "2026-12-29T01:45:24.823Z",
+      "checkedAt": "2026-12-29T21:38:09.264Z",
       "fingerprint": "0e85a538a81d83f7c441942a5e27e61fdf8cf08c",
       "items": [
         {
@@ -12553,8 +12385,8 @@
       "method": "web",
       "homepageUrl": "https://pulsar.audio/",
       "sourceUrl": "https://pulsar.audio/",
-      "checkedAt": "2026-12-29T01:45:24.885Z",
-      "fingerprint": "d92c1f78331d3507bed6eb53d8e8f973f8b7be59",
+      "checkedAt": "2026-12-29T21:38:09.322Z",
+      "fingerprint": "dfccd1efe7d7b2b65ef6830e57da43faacce433d",
       "items": [
         {
           "title": "🎄Holiday Sale: up to 60% off + Buy 2 get 1 FREE",
@@ -12641,13 +12473,13 @@
           "version": ""
         },
         {
-          "title": "The most faithful emulation of a modern yet legendary tube compressor/limiter – perfect glue for mixing and mastering. Learn more",
+          "title": "A perfectly emulated and enhanced FET compressor. Fast, characterful and versatile, it is the ultimate control for modern mixes. Learn more",
           "link": "https://pulsar.audio/",
           "publishedAt": "",
           "version": ""
         },
         {
-          "title": "A perfectly emulated and enhanced FET compressor. Fast, characterful and versatile, it is the ultimate control for modern mixes. Learn more",
+          "title": "The most faithful emulation of a modern yet legendary tube compressor/limiter – perfect glue for mixing and mastering. Learn more",
           "link": "https://pulsar.audio/",
           "publishedAt": "",
           "version": ""
@@ -12746,7 +12578,7 @@
       "method": "web",
       "homepageUrl": "https://fuseaudiolabs.com/",
       "sourceUrl": "https://fuseaudiolabs.com/",
-      "checkedAt": "2026-12-29T01:45:25.155Z",
+      "checkedAt": "2026-12-29T21:38:09.768Z",
       "fingerprint": "047c19efabba056f7b9237c714ac8650e0771f3d",
       "items": [
         {
@@ -12807,7 +12639,7 @@
       "method": "web",
       "homepageUrl": "https://blackroosteraudio.com/",
       "sourceUrl": "https://blackroosteraudio.com/",
-      "checkedAt": "2026-12-29T01:45:25.182Z",
+      "checkedAt": "2026-12-29T21:38:09.863Z",
       "fingerprint": "102fd46c5a3940fb210f6c30e888d42018d59533",
       "items": [
         {
@@ -13000,7 +12832,7 @@
       "method": "web",
       "homepageUrl": "https://kazrog.com/",
       "sourceUrl": "https://kazrog.com/",
-      "checkedAt": "2026-12-29T01:45:25.618Z",
+      "checkedAt": "2026-12-29T21:38:09.890Z",
       "fingerprint": "076a21276bf3554d3d3ba17b051d2b7ceff53eb5",
       "items": [
         {
@@ -13193,7 +13025,7 @@
       "method": "web",
       "homepageUrl": "https://www.toneboosters.com/",
       "sourceUrl": "https://www.toneboosters.com/changelog.html",
-      "checkedAt": "2026-12-29T01:45:25.620Z",
+      "checkedAt": "2026-12-29T21:38:09.897Z",
       "fingerprint": "5a931873e4783050db6321473f3bba760006278d",
       "items": [
         {
@@ -13266,7 +13098,7 @@
       "method": "web",
       "homepageUrl": "https://deviousmachines.com/",
       "sourceUrl": "https://deviousmachines.com/",
-      "checkedAt": "2026-12-29T01:45:25.628Z",
+      "checkedAt": "2026-12-29T21:38:10.092Z",
       "fingerprint": "91f596c345545309ce6ec08413c664d2af8b2cee",
       "items": [
         {
@@ -13459,7 +13291,7 @@
       "method": "web",
       "homepageUrl": "https://noiseash.com/",
       "sourceUrl": "https://noiseash.com/",
-      "checkedAt": "2026-12-29T01:45:25.676Z",
+      "checkedAt": "2026-12-29T21:38:10.164Z",
       "fingerprint": "feabe62e39d00a8cd895151fc1340a086cfa59b8",
       "items": [
         {
@@ -13652,7 +13484,7 @@
       "method": "web",
       "homepageUrl": "https://relabdevelopment.com/",
       "sourceUrl": "https://relabdevelopment.com/",
-      "checkedAt": "2026-12-29T01:45:25.967Z",
+      "checkedAt": "2026-12-29T21:38:10.181Z",
       "fingerprint": "83aebf0a310014a0428f1ae9541c719df2c6a69f",
       "items": [
         {
@@ -13845,7 +13677,7 @@
       "method": "web",
       "homepageUrl": "https://www.leapwingaudio.com/",
       "sourceUrl": "https://www.leapwingaudio.com/",
-      "checkedAt": "2026-12-29T01:45:26.190Z",
+      "checkedAt": "2026-12-29T21:38:10.383Z",
       "fingerprint": "63b10b944bca75b290fc3792fcb0b68d7f26f86a",
       "items": [
         {
@@ -14038,7 +13870,7 @@
       "method": "web",
       "homepageUrl": "https://surge-synthesizer.github.io/",
       "sourceUrl": "https://surge-synthesizer.github.io/",
-      "checkedAt": "2026-12-29T01:45:26.200Z",
+      "checkedAt": "2026-12-29T21:38:10.437Z",
       "fingerprint": "59e49f809349ebca16487038d020cf53fbccf059",
       "items": [
         {
@@ -14057,11 +13889,17 @@
       "method": "web",
       "homepageUrl": "https://www.decentsamples.com/",
       "sourceUrl": "https://www.decentsamples.com/",
-      "checkedAt": "2026-12-29T01:45:26.266Z",
-      "fingerprint": "b2f6a542d45de8f8712719b236f59763cd2c5f84",
+      "checkedAt": "2026-12-29T21:38:10.456Z",
+      "fingerprint": "895f8da20f996e8eed78375a6fd83e4b874b7a93",
       "items": [
         {
-          "title": "Showing 1&ndash;12 of 303 results",
+          "title": "Showing 1&ndash;12 of 304 results",
+          "link": "https://www.decentsamples.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "EXOSIGNAL First Contact by The Numatik Lab [Decent Sampler]",
           "link": "https://www.decentsamples.com/",
           "publishedAt": "",
           "version": ""
@@ -14139,12 +13977,6 @@
           "version": ""
         },
         {
-          "title": "Indie Drums by Tom Wagner [Decent Sampler]",
-          "link": "https://www.decentsamples.com/",
-          "publishedAt": "",
-          "version": ""
-        },
-        {
           "title": "Manage options",
           "link": "https://www.decentsamples.com/",
           "publishedAt": "",
@@ -14178,8 +14010,8 @@
       "method": "web",
       "homepageUrl": "https://mntra.io/",
       "sourceUrl": "https://mntra.io/",
-      "checkedAt": "2026-12-29T01:45:26.624Z",
-      "fingerprint": "5d99fa762d2a92020eaef30d7bc3e3c735907b9f",
+      "checkedAt": "2026-12-29T21:38:10.475Z",
+      "fingerprint": "faeb54f0868dbb8b14d304eabfa16d048fbfaa74",
       "items": [
         {
           "title": "Mexico Nagual",
@@ -14236,7 +14068,7 @@
           "version": ""
         },
         {
-          "title": "Ends January 7 · 10d 03h 15m left",
+          "title": "Ends January 7 · 9d 07h 22m left",
           "link": "https://mntra.io/",
           "publishedAt": "",
           "version": ""
@@ -14371,7 +14203,7 @@
       "method": "web",
       "homepageUrl": "https://www.ableton.com/",
       "sourceUrl": "https://www.ableton.com/en/release-notes/",
-      "checkedAt": "2026-12-29T01:45:26.732Z",
+      "checkedAt": "2026-12-29T21:38:10.713Z",
       "fingerprint": "364aa89129d863d765defe31b394e34a88ab84a7",
       "items": [
         {
@@ -14564,7 +14396,7 @@
       "method": "web",
       "homepageUrl": "https://www.image-line.com/",
       "sourceUrl": "https://www.image-line.com/fl-studio-news/",
-      "checkedAt": "2026-12-29T01:45:26.748Z",
+      "checkedAt": "2026-12-29T21:38:11.061Z",
       "fingerprint": "b5503acd578d628deb4b7c163d13ee0314ae8d73",
       "items": [
         {
@@ -14757,7 +14589,7 @@
       "method": "web",
       "homepageUrl": "https://www.reaper.fm/",
       "sourceUrl": "https://www.reaper.fm/whatsnew.txt",
-      "checkedAt": "2026-12-29T01:45:26.923Z",
+      "checkedAt": "2026-12-29T21:38:11.177Z",
       "fingerprint": "571274a01983273bc1d98811e4b4a0306fb222a4",
       "items": []
     },
@@ -14769,7 +14601,7 @@
       "method": "web",
       "homepageUrl": "https://www.bitwig.com/",
       "sourceUrl": "https://www.bitwig.com/whats-new/",
-      "checkedAt": "2026-12-29T01:45:27.027Z",
+      "checkedAt": "2026-12-29T21:38:11.195Z",
       "fingerprint": "39a02ea39d304face3b6ccb240eb2c1d4c9168e7",
       "items": [
         {
@@ -14962,7 +14794,7 @@
       "method": "web",
       "homepageUrl": "https://www.apple.com/logic-pro/",
       "sourceUrl": "https://www.apple.com/logic-pro/",
-      "checkedAt": "2026-12-29T01:45:27.261Z",
+      "checkedAt": "2026-12-29T21:38:11.335Z",
       "fingerprint": "69f3c79a9d10b2862526fa3bf19c7848ca5143b2",
       "items": [
         {
@@ -15155,7 +14987,7 @@
       "method": "web",
       "homepageUrl": "https://www.audiority.com/",
       "sourceUrl": "https://www.audiority.com/",
-      "checkedAt": "2026-12-29T01:45:27.393Z",
+      "checkedAt": "2026-12-29T21:38:11.353Z",
       "fingerprint": "57432b4e66bce31b537f4d64e9a6b08fb992ed96",
       "items": [
         {
@@ -15304,7 +15136,7 @@
         },
         {
           "title": "[email protected]",
-          "link": "https://www.audiority.com/cdn-cgi/l/email-protection#1f6c6a6f6f706d6b5f7e6a7b76706d766b66317c7072",
+          "link": "https://www.audiority.com/cdn-cgi/l/email-protection#f784828787988583b79682939e98859e838ed994989a",
           "publishedAt": "",
           "version": ""
         }
@@ -15318,7 +15150,7 @@
       "method": "web",
       "homepageUrl": "https://www.airmusictech.com/",
       "sourceUrl": "https://www.airmusictech.com/",
-      "checkedAt": "2026-12-29T01:45:27.466Z",
+      "checkedAt": "2026-12-29T21:38:11.412Z",
       "fingerprint": "277149100605d570de87c72184b9b9b0be3854a5",
       "items": [
         {
@@ -15487,8 +15319,8 @@
       "method": "web",
       "homepageUrl": "https://www.masteringthemix.com/",
       "sourceUrl": "https://www.masteringthemix.com/",
-      "checkedAt": "2026-12-29T01:45:27.486Z",
-      "fingerprint": "eed6cfe8bb6cf5209a6740591667b0f88714c99e",
+      "checkedAt": "2026-12-29T21:38:11.484Z",
+      "fingerprint": "b053eae418a2dfe81a7da5a6f9edf46dec40905e",
       "items": [
         {
           "title": "CARBON Q",
@@ -15545,7 +15377,7 @@
           "version": ""
         },
         {
-          "title": "Free Resources EQ Academy",
+          "title": "Free Resources Producer Academy",
           "link": "https://www.masteringthemix.com/",
           "publishedAt": "",
           "version": ""
@@ -15617,7 +15449,7 @@
           "version": ""
         },
         {
-          "title": "EQ Academy",
+          "title": "Producer Academy",
           "link": "https://www.masteringthemix.com/",
           "publishedAt": "",
           "version": ""
@@ -15680,7 +15512,7 @@
       "method": "web",
       "homepageUrl": "https://www.bozdigitallabs.com/",
       "sourceUrl": "https://www.bozdigitallabs.com/",
-      "checkedAt": "2026-12-29T01:45:27.635Z",
+      "checkedAt": "2026-12-29T21:38:11.500Z",
       "fingerprint": "d2b0105ff3f5348648cbd67ca1e6754679f907b0",
       "items": [
         {
@@ -15873,7 +15705,7 @@
       "method": "web",
       "homepageUrl": "https://www.excite-audio.com/",
       "sourceUrl": "https://www.excite-audio.com/",
-      "checkedAt": "2026-12-29T01:45:27.923Z",
+      "checkedAt": "2026-12-29T21:38:11.556Z",
       "fingerprint": "ccf3a5cff8de9a14c0f37c192597c18b7cfbf2b9",
       "items": [
         {
@@ -15892,7 +15724,7 @@
       "method": "web",
       "homepageUrl": "https://techivation.com/",
       "sourceUrl": "https://techivation.com/",
-      "checkedAt": "2026-12-29T01:45:28.092Z",
+      "checkedAt": "2026-12-29T21:38:11.660Z",
       "fingerprint": "3646f9bfeef5dea04a6a92d061a828efaa245ba1",
       "items": [
         {
@@ -16085,7 +15917,7 @@
       "method": "web",
       "homepageUrl": "https://soundfingers.com/",
       "sourceUrl": "https://soundfingers.com/",
-      "checkedAt": "2026-12-29T01:45:28.111Z",
+      "checkedAt": "2026-12-29T21:38:11.710Z",
       "fingerprint": "fc2621ab4645cd769f91158df762661252946638",
       "items": [
         {
@@ -16278,7 +16110,7 @@
       "method": "web",
       "homepageUrl": "https://www.maizesoft.com/",
       "sourceUrl": "https://www.maizesoft.com/",
-      "checkedAt": "2026-12-29T01:45:28.207Z",
+      "checkedAt": "2026-12-29T21:38:11.714Z",
       "fingerprint": "7eaee7a5efb3d030d10d5c23995230373c74b6ec",
       "items": []
     },
@@ -16290,7 +16122,7 @@
       "method": "web",
       "homepageUrl": "https://www.powerdrumkit.com/",
       "sourceUrl": "https://www.powerdrumkit.com/",
-      "checkedAt": "2026-12-29T01:45:28.211Z",
+      "checkedAt": "2026-12-29T21:38:11.806Z",
       "fingerprint": "0911fb853f88f73f97e15e19b758980835064411",
       "items": [
         {
@@ -16483,7 +16315,7 @@
       "method": "web",
       "homepageUrl": "https://busyworksbeats.com/",
       "sourceUrl": "https://busyworksbeats.com/",
-      "checkedAt": "2026-12-29T01:45:28.307Z",
+      "checkedAt": "2026-12-29T21:38:11.866Z",
       "fingerprint": "e14431e7ff74a98f3759236c37ef86395f6e0b12",
       "items": [
         {
@@ -16676,7 +16508,7 @@
       "method": "web",
       "homepageUrl": "https://evertone.jp/",
       "sourceUrl": "https://evertone.jp/plugins.html",
-      "checkedAt": "2026-12-29T01:45:28.545Z",
+      "checkedAt": "2026-12-29T21:38:12.094Z",
       "fingerprint": "14dfd5fde0f03765862832662641d8c47efa23a3",
       "items": [
         {
@@ -16869,7 +16701,7 @@
       "method": "web",
       "homepageUrl": "https://www.turntplugins.com/",
       "sourceUrl": "https://www.turntplugins.com/",
-      "checkedAt": "2026-12-29T01:45:28.612Z",
+      "checkedAt": "2026-12-29T21:38:12.124Z",
       "fingerprint": "39e2d528402b3ea860a2b31d058560b98c7c67c3",
       "items": [
         {
@@ -17062,7 +16894,7 @@
       "method": "web",
       "homepageUrl": "https://jeesonic.de/",
       "sourceUrl": "https://jeesonic.de/",
-      "checkedAt": "2026-12-29T01:45:28.648Z",
+      "checkedAt": "2026-12-29T21:38:12.234Z",
       "fingerprint": "cbe6ce64a271f2f38056b7de65dc8bd866122df5",
       "items": [
         {
@@ -17213,7 +17045,7 @@
       "method": "web",
       "homepageUrl": "https://quagliardiaudio.com/",
       "sourceUrl": "https://quagliardiaudio.com/",
-      "checkedAt": "2026-12-29T01:45:28.796Z",
+      "checkedAt": "2026-12-29T21:38:12.261Z",
       "fingerprint": "921fe05f44d15bb3d426e7bd50b26075efed90b5",
       "items": [
         {
@@ -17406,7 +17238,7 @@
       "method": "web",
       "homepageUrl": "https://github.com/Sonic-Anomaly/Sonic-Anomaly-JSFX",
       "sourceUrl": "https://github.com/Sonic-Anomaly/Sonic-Anomaly-JSFX",
-      "checkedAt": "2026-12-29T01:45:28.915Z",
+      "checkedAt": "2026-12-29T21:38:12.265Z",
       "fingerprint": "060a1b1aaba4aab8a189caaf103a2dbf03e52d91",
       "items": [
         {
@@ -17590,6 +17422,3477 @@
           "version": ""
         }
       ]
+    },
+    {
+      "vendorId": "ve-yamaha",
+      "vendorName": "Yamaha",
+      "vendorMatch": "yamaha",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://jp.yamaha.com/",
+      "sourceUrl": "https://jp.yamaha.com/support/updates/index.html",
+      "checkedAt": "2026-12-29T21:38:12.300Z",
+      "fingerprint": "9d092a09b73721964ec232aebc23b3ea08dec025",
+      "items": [
+        {
+          "title": "サポート・お問い合わせ",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Microsoft 365（Outlook等）の障害に伴うお問い合わせ対応について",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "平素よりヤマハ製品にご愛顧を賜り、誠にありがとうございます。 現在発生しているMicrosoft 365の障害により、弊社へのお問い合わせに対するメールの送受信や、過去に受信したメールの確認ができない場合がございます。 お客様にはご不便・ご迷惑をおかけいたしますが、何卒ご理解賜りますようお願い申し上げます。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "お問い合わせフォームメンテナンスのお知らせ",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "以下の日程でお問い合わせフォームからの受付を停止いたします。 お客様にはご迷惑をおかけいたしますが、メンテナンス時間外のご利用をお願いいたします。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "■日程 2024年12月11日（水）9:00 ～17:30 ※作業の状況により終了時間が前後することがございますのでご了承ください。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "システム障害による、お問い合わせの受信不具合について",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "平素よりヤマハ製品にご愛顧を賜り、誠にありがとうございます。 11月15日15:00-11月16日0:22に発生したシステム障害により、その時間帯にウェブフォームにご入力いただいたお問い合わせの一部が受信できていないことが判明いたしました。 既にシステムの復旧を確認しており、通常通りご利用いただけます。 該当時間帯に弊社からの返信が届いていない場合は、大変お",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "修理料金の目安、修理に関するご相談はこちらをご覧ください。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "付属品/アクセサリパーツの購入",
+          "link": "https://www.rakuten.co.jp/yamahamusic-accparts/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "リモコンや電源アダプター、イヤホン等の付属品/アクセサリパーツを楽天アクセサリーパーツ店でご用意しています。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "サポートLINE公式アカウント",
+          "link": "https://jp.yamaha.com/support/repair/line/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ご質問に24時間自動でお答えするチャットボット機能をはじめ、各種サポートに⼿軽にアクセスいただけます。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "よくあるお問い合わせ(Q&A)",
+          "link": "https://faq.yamaha.com/jp/s/?language=ja",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "お客様からのよくあるお問い合わせをご用意しています。お問い合わせの前にぜひご覧ください。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "購入前のご相談、購入後の製品の使い方など、お電話・Webフォームよりお問い合わせください。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "製品の取扱説明書をPDFファイルでご用意しています。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "製品のアップデータやパソコンと製品をつなぐ場合に必要なドライバーなどをご用意しています。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "製品のカタログをPDFファイルでご用意しています。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "製品に対応するUSBデバイス機器の情報やMIDIデータなどをご用意しています。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "年末年始休業のお知らせ",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "誠に勝手ながら、下記の期間は休業とさせていただきます。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "電話 / LINEチャット2026年12月30日（水）～2027年1月5日（火） メール 2026年12月30日（水）～2027年1月4日（月）",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "お客様から休業期間中にいただきましたメール/LINEチャットでのお問い合わせにつきましては、営業再開日より順次ご回答申し上げます。 お問い合わせ窓口の休業期間につきましては、サービスや窓口により異なる場合がありますので、該当のページにてご確認ください。 ご不便をお掛けいたしますが、何とぞよろしくお願い申し上げます。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "被災したヤマハ製品の特別修理サービス対応のご案内",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "この度の災害により被災された皆さまに心よりお見舞い申し上げます。",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "令和8年台風第18号に伴う災害より被災した製品の特別対応について（対象地域：鹿児島県）",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "令和8年台風第25号に伴う災害より被災した製品の特別対応について（対象地域：千葉県、東京都、神奈川県）",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "令和8年台風第24号及び前線による大雨に伴う災害より被災した製品の特別対応について（対象地域：鹿児島県、愛知県）",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "令和8年8月27日からの大雨に伴う災害より被災した製品の特別対応について（対象地域：富山県、石川県、福井県）",
+          "link": "https://jp.yamaha.com/support/updates/index.html",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-casio",
+      "vendorName": "CASIO",
+      "vendorMatch": "casio",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.casio.com/jp/electronic-musical-instruments/",
+      "sourceUrl": "https://support.casio.jp/download.php?cid=008",
+      "checkedAt": "2026-12-29T21:38:12.509Z",
+      "fingerprint": "56ccd0cf2dd469bb4642ab6f9dec63c0f8b44795",
+      "items": [
+        {
+          "title": "ページがみつかりません",
+          "link": "https://casio.jp/theme/icons/casio-152.png",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "大変申し訳ございません。 ご指定いただいたページまたはファイルが見つかりませんでした。",
+          "link": "https://support.casio.jp/download.php?cid=008",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ブックマークを登録されている場合は、お手数ですが設定の変更をお願いいたします。",
+          "link": "https://support.casio.jp/download.php?cid=008",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "プライバシーポリシー",
+          "link": "https://www.casio.co.jp/privacy/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Select Country or Region",
+          "link": "https://world.casio.com/country/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-boss",
+      "vendorName": "BOSS",
+      "vendorMatch": "\bboss\b",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.boss.info/",
+      "sourceUrl": "https://www.boss.info/global/support/updates_drivers/",
+      "checkedAt": "2026-12-29T21:38:12.542Z",
+      "fingerprint": "c28f82bc3a2e2e76fb9364a1725652c4b1d1695e",
+      "items": [
+        {
+          "title": "Community",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Articles",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Backstage",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Updates & Drivers",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "AC-22LX Acoustic Amplifier",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Acoustic Singer Live Acoustic Amplifier",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Acoustic Singer Live LT Acoustic Amplifier",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Acoustic Singer Pro Acoustic Amplifier",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "AD-10 Acoustic Preamp",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "BR-1180/1180CD Digital Recording Studio",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "BR-1600CD Digital Recorder",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "BR-532 Digital Studio",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "BR-600 Digital Recorder",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "BR-8 Digital Recording Studio",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "BR-800 Digital Recorder",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "BR-864 8-Track Digital Studio",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "BR-900CD Digital Recorder",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "CUBE Street II Multi-Instrument Battery Amplifier",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "DD-200 Digital Delay",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "DD-500 Digital Delay",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "DM-101 Delay Machine",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "DR-880 Dr. Rhythm",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "DUAL CUBE BASS LX Bass Amplifier",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "DUAL CUBE LX Guitar Amplifier",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "eBand JS-10 Audio Player with Guitar Effects",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "eBand JS-8 Audio Player with Guitar Effects",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "EQ-200 Graphic Equalizer",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ES-5 Effects Switching System",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ES-8 Effects Switching System",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "EV-1-WL Wireless MIDI Expression Pedal",
+          "link": "https://www.boss.info/global/support/updates_drivers/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-zoom",
+      "vendorName": "ZOOM",
+      "vendorMatch": "\bzoom\b",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://zoomcorp.com/",
+      "sourceUrl": "https://zoomcorp.com/ja/jp/software-product-page/",
+      "checkedAt": "2026-12-29T21:38:12.697Z",
+      "fingerprint": "678851520b341f662ca3c9e403f326ef17f89e19",
+      "items": [
+        {
+          "title": "Change language",
+          "link": "https://zoomcorp.com/en/?selector=true",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "企業・IRサイト",
+          "link": "https://ir.zoom.co.jp/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ZOOM STORE",
+          "link": "https://ec.zoom.co.jp/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "映像クリエイター",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ポッドキャスター",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ハンディレコーダー",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "フィールドレコーダー",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "マイクトラックレコーダー",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ポッドキャストレコーダー",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ハンディビデオレコーダー",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "スマートフォン用マイク",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "オーディオインターフェース",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "デジタルミキサー／MTR",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "マルチエフェクター",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ボーカルプロセッサ",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Instamic",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "３年延長保証（ユーザー登録）",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "We auto-detected you might have a different region/language",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Click Here to change Region/Language",
+          "link": "https://zoomcorp.com/en/?selector=true",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F2 Control",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F2-BT用コントロールアプリ",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F2 Editor",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F2 / F2BT用エディターソフト",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F3 Control",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F3用コントロールアプリ",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F6 Control",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F6用コントロールアプリ",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F8 Control",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "F8n / F8n Pro用コントロールアプリ",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Guitar Lab",
+          "link": "https://zoomcorp.com/ja/jp/software-product-page/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-kawai",
+      "vendorName": "KAWAI",
+      "vendorMatch": "kawai",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.kawai.jp/",
+      "sourceUrl": "https://www.kawai.jp/support/download/",
+      "checkedAt": "2026-12-29T21:38:12.825Z",
+      "fingerprint": "d85a3cb50631a73dbbc398a00835998b18cc4a69",
+      "items": [
+        {
+          "title": "河合楽器製作所 製品サービスサイト PICK UP",
+          "link": "https://www.kawai.jp/favicon.ico",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "カワイグレードテストのご案内 レベル毎に技術と表現を検定するカワイ音楽教育システムの認定制度です。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "卓球台 競技用から家庭での娯楽用まで各種用途でご使用いただけるように機種を取り揃えています。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "健康器具 本格的なフィットネスマシンから、気軽な健康づくりに最適なグッズを提供。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "スポーツ用品のご案内 学校体育器具から競技スポーツまで、各種スポーツ用品をラインナップ。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ピアノアクセサリー 大切なピアノを末永くお使いいただくための商品を多数ご紹介。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "地震転倒防止器具 万一の地震に備えて、ピアノにも対策を施しましょう。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "空き部屋の有効活用 音楽教室のオーナーになってみませんか？ 空き部屋をお貸しください。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "タッチノーテーション まるで紙の五線譜にメモしていく感覚で使える手書き楽譜アプリです。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "カワイ健康増進プログラム 未就園児から高齢者までの健康づくりを、ソフト・ハード・マンパワーとトータルにサポートします。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "音大・音高を目指す方へ 入学後のアパート・マンションや練習室の紹介、特別レッスンのご案内等。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "各種ダウンロード カタログや説明書、プログラム更新等の各種データはこちら",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ピアノ教室ネット カワイ音楽教育研究会会員のピアノ教室を紹介するポータルサイト。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "カワイ体育教室LINEスタンプ発売 カワイ体育教室のイメージキャラクター「たいちゃん、いくちゃん」とスポーツの妖精「ハモニン」がLINEスタンプになりました。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "コーポレート情報 河合楽器製作所の企業情報はこちらをご覧ください。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "カワイカップ 日頃の体育教室活動で培った成果を競う「カワイカップ」は、頂点をめざす全国大会です。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "アップライト型ミニピアノ 新発売 ミニピアノ発売30周年。ミニピアノにアップライト（たて型）が新登場。2015年6月30日発売。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ピアノ購入サポート ピアノの選び方や各製品の特長やその違いなど、ピアノを購入するための情報を各種ご案内いたします。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "アコースティックピアノとデジタルピアノの違い 楽器の構造から違いを解説します。ピアノ購入をご検討中の方は是非ご覧ください。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "グランドピアノとアップライトピアノの違い 楽器の構造から違いを解説します。グランドピアノ購入をご検討中の方は是非ご覧ください。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Shigeru Kawai オーナーズクラブ 情報提供に加え、ユーザーの方々の演奏活動やレッスン活動の支援、会員相互の交流をサポートします。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "グランドピアノ ブラック より弾きやすく、よりグランドピアノらしく、より壊れにくい。2016年7月22日 発売。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "グランドピアノ ナチュラル 新発売 より弾きやすく、よりグランドピアノらしく、より壊れにくい。2016年7月22日 発売。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "法人の方へ 法人でのピアノご購入・貸出についてのお問い合せ窓口です",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "音楽教育を守る会",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ミニピアノP-32（ナチュラル） 新発売 屋根の開かないミニピアノP-32 リニューアルして2017年7月28日 新発売。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ミニピアノP-32（ホワイト/レッド） 新発売 屋根の開かないミニピアノP-32 リニューアルして2017年7月28日 新発売。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "カワイ体育教室社員インストラクター(契約社員)及び委任インストラクター募集 全年齢を対象とした健康事業を目指し、社員インストラクター(契約社員)及び委任インストラクター募集要項を公開中です。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "チャーチオルガンスタッフブログ チャーチオルガンのスタッフブログを開設しました。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "シロホンピアノ U 新発売 木の鍵盤を指で叩くと、キツツキのようなハンマーが木琴を打鍵するシロホンピアノです。",
+          "link": "https://www.kawai.jp/support/download/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-nord",
+      "vendorName": "Nord (Clavia)",
+      "vendorMatch": "nord|clavia",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.nordkeyboards.com/",
+      "sourceUrl": "https://www.nordkeyboards.com/downloads/",
+      "checkedAt": "2026-12-29T21:38:12.840Z",
+      "fingerprint": "40ca1f02fe767d59a835ed3824d67f5c9058ebfa",
+      "items": [
+        {
+          "title": "Accessories",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Software",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Nord Electro 7",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "2001-07-01",
+          "version": ""
+        },
+        {
+          "title": "Nord Stage 4",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "2001-04-01",
+          "version": ""
+        },
+        {
+          "title": "Nord Piano 6",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "2001-06-01",
+          "version": ""
+        },
+        {
+          "title": "Nord Organ 3",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "2001-03-01",
+          "version": ""
+        },
+        {
+          "title": "Nord Grand 2",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "2001-02-01",
+          "version": ""
+        },
+        {
+          "title": "Nord Wave 2",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "2001-02-01",
+          "version": ""
+        },
+        {
+          "title": "Nord Lead A1",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Nord Drum 3P",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Legacy products",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Compare Products",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Distributors",
+          "link": "https://www.nordkeyboards.com/distributors/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Choose your product below to see available downloads, latest OS updates, user manuals, restore files and Windows USB driver.",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Current products",
+          "link": "https://www.nordkeyboards.com/downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The Nord Electro 7 elevates the Electro series with a powerful new Synth Section, dedicated per-section effects and a refined panel design with a high-resolution color display. Com",
+          "link": "https://www.nordkeyboards.com/products/nord-electro-7/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The acclaimed Nord Organ is back - reborn and reimagined as the all-new Nord Organ 3. The latest generation of our Organ series featuring massive improvements to sound, design and ",
+          "link": "https://www.nordkeyboards.com/products/nord-organ-3/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The latest generation of the Nord Piano series features a new panel design with LED faders, dual layers for Piano and Synth with independent effects and a premium Triple Sensor key",
+          "link": "https://www.nordkeyboards.com/products/nord-piano-6/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The Nord Grand 2 features the latest generation premium Hammer Action keyboard from Kawai. Combining the responsive feel of an acoustic grand piano with our world renowned Sound Li",
+          "link": "https://www.nordkeyboards.com/products/nord-grand-2/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The Nord Stage 4 features a new intuitive panel design, a premium triple sensor keybed, and complete effect sections for each layer. With significant upgrades to our award-winning ",
+          "link": "https://www.nordkeyboards.com/products/nord-stage-4/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The Nord Wave 2 is a powerful 4-part performance synthesizer combining Virtual Analog synthesis, Samples, FM and Wavetable with an intuitive layer-focused interface. With 48 voice ",
+          "link": "https://www.nordkeyboards.com/products/nord-wave-2/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The Nord Lead A1 is a 4-part multitimbral synth with a classic layout, extensive filter options and effects. With its powerful panel interface and pre-programmed modulation matrix,",
+          "link": "https://www.nordkeyboards.com/products/nord-lead-a1/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The super compact Nord Drum 3P combines stunning playability with unlimited sound design possibilities. New features include integrated multi-pad, Reverb and Delay effects, a simpl",
+          "link": "https://www.nordkeyboards.com/products/nord-drum-3p/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The Nord Electro 6 combines our award-winning emulations of vintage electro mechanical and acoustic instruments in an ultra-portable package. With 3 independent sound sections, a n",
+          "link": "https://www.nordkeyboards.com/legacy-products/nord-electro-6/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "(2021-2025) The Nord Piano 5 is equipped with dual piano engines, dual sample synths and twice the memory of the previous generation. With the combination of a premium Triple Senso",
+          "link": "https://www.nordkeyboards.com/legacy-products/nord-piano-5/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "(2019-2024) The Nord Grand features a premium weighted keybed with advanced triple sensors that capture the movements of the hammers with exceptional precision, delivering the smoo",
+          "link": "https://www.nordkeyboards.com/legacy-products/nord-grand/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "(2017-2023) The Nord Stage 3 features our award-winning technologies including the Nord Lead A1 Synth Engine with sample playback, the renowned Nord C2D organ, a Piano Section, and",
+          "link": "https://www.nordkeyboards.com/legacy-products/nord-stage-3/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "(2017-2021) The fourth generation of our Piano series combines expanded voice polyphony, a premium Triple Sensor keybed and our Virtual Hammer Action Technology.",
+          "link": "https://www.nordkeyboards.com/legacy-products/nord-piano-4/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "(2015-2018) With expanded memory, the added ability to split and layer, and a live-focused program section, the new Nord Electro 5 is a highly refined, focused yet flexible stage k",
+          "link": "https://www.nordkeyboards.com/legacy-products/nord-electro-5/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "(2015-2017) The Nord Piano 3 comes with a new keybed technology, improved grand weighted action and expanded memory for the exclusive Nord Piano Library.",
+          "link": "https://www.nordkeyboards.com/legacy-products/nord-piano-3/downloads?scrollToTabs=1",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-akai",
+      "vendorName": "Akai Professional",
+      "vendorMatch": "akai",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.akaipro.com/",
+      "sourceUrl": "https://www.akaipro.com/downloads",
+      "checkedAt": "2026-12-29T21:38:13.085Z",
+      "fingerprint": "3c4e825033f8b5e3b88950e92aa7294b6bd3aa73",
+      "items": [
+        {
+          "title": "MPC Series",
+          "link": "https://www.akaipro.com/products/collections/mpc/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Keyboards",
+          "link": "https://www.akaipro.com/products/controllers/midi-keyboard/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Controllers",
+          "link": "https://www.akaipro.com/products/controllers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Software",
+          "link": "https://www.akaipro.com/sounds-and-software/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Looking for Software ? Find Effects, Expansions, Instruments and Presets at thempcstore.com",
+          "link": "https://www.akaipro.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Part of the inMusic family of brands",
+          "link": "https://www.akaipro.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-novation",
+      "vendorName": "Novation",
+      "vendorMatch": "novation",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://novationmusic.com/",
+      "sourceUrl": "https://downloads.novationmusic.com/",
+      "checkedAt": "2026-12-29T21:38:13.094Z",
+      "fingerprint": "330f440638cd2ea1a6abbdc7f51ef17dc7aa04da",
+      "items": [
+        {
+          "title": "Novation | Novation Downloads Skip to main content",
+          "link": "https://downloads.novationmusic.com/novation",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Launch Control",
+          "link": "https://downloads.novationmusic.com/novation/launch-control",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Launchkey MK4",
+          "link": "https://downloads.novationmusic.com/novation/launchkey-mk4",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "This takes you to the Downloads page for the Novation FLkey range of MIDI keyboards for FL Studio.",
+          "link": "https://downloads.novationmusic.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Launchkey [MK3]",
+          "link": "https://downloads.novationmusic.com/novation/launchkey-mk3",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "This is the launchkey mk3 range",
+          "link": "https://downloads.novationmusic.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Launchpad [MK3]",
+          "link": "https://downloads.novationmusic.com/novation/launchpad-mk3",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "This is the Launchpad Mk3 range",
+          "link": "https://downloads.novationmusic.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "SL MkIII",
+          "link": "https://downloads.novationmusic.com/novation/sl-mkiii",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Synthesisers",
+          "link": "https://downloads.novationmusic.com/novation/synthesisers",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Launchpad [MK2]",
+          "link": "https://downloads.novationmusic.com/novation/launchpad-mk2",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Launchkey [MK2]",
+          "link": "https://downloads.novationmusic.com/novation/launchkey-mk2",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Get Focusrite downloads",
+          "link": "https://downloads.focusrite.com/focusrite",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Get ADAM Audio downloads",
+          "link": "https://downloads.adam-audio.com/adam",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Our family of brands",
+          "link": "https://downloads.novationmusic.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Why am I seeing a selection of brands?",
+          "link": "https://downloads.novationmusic.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "We are a family of brands, all committed to removing barriers to creativity.",
+          "link": "https://downloads.novationmusic.com/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-elektron",
+      "vendorName": "Elektron",
+      "vendorMatch": "elektron",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.elektron.se/",
+      "sourceUrl": "https://www.elektron.se/support-downloads/",
+      "checkedAt": "2026-12-29T21:38:13.096Z",
+      "fingerprint": "f604438d306031956c0a3ae91c4c43ed062c4f14",
+      "items": [
+        {
+          "title": "No products in the cart.",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Music Machines Extra Goods Kulture Overbridge",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Elektronauts",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Explore Outbox 8",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "2001-08-01",
+          "version": ""
+        },
+        {
+          "title": "Read the Talk with The Cure’s Roger O’Donnell",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Work with us",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Withdraw purchases",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Create New Account",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Machines",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Analog Four MKII",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Analog Heat +FX",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Analog Rytm MKII",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Digitakt II",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Digitone II",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Urskog Edition",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Model:Cycles",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Model:Samples",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Octatrack MKII",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Outbox 8",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "2001-08-01",
+          "version": ""
+        },
+        {
+          "title": "Extra Goods",
+          "link": "https://www.elektron.se/explore",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Sound Packs",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Bags & Protection",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Merch & Music",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Overbridge",
+          "link": "https://www.elektron.se/overbridge",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Featured OS",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "OS Upgrade : Tonverk 1.5.0",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "2000-01-05",
+          "version": "1.5.0"
+        },
+        {
+          "title": "Tonverk 1.5.0 is a special upgrade. Very much a Tonverk and a half. It&rsquo;s one of the biggest OS updates we&rsquo;ve ever delivered, adding two new Machines, four new FX, deepe",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": "1.5.0"
+        },
+        {
+          "title": "New Stretcher Machine",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Stretcher brings time-stretching to Tonverk, combining it with pitch-shifting and letting you pull samples and loops to fit the tempo of your project or pattern. Or use free-form s",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "To accompany Stretcher&rsquo;s arrival, we have put together a free pack of loops to download with the OS to get stretchy with – available in the very near future.",
+          "link": "https://www.elektron.se/support-downloads/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-kemper",
+      "vendorName": "KEMPER",
+      "vendorMatch": "kemper",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.kemper-amps.com/",
+      "sourceUrl": "https://www.kemper-amps.com/downloads",
+      "checkedAt": "2026-12-29T21:38:13.326Z",
+      "fingerprint": "0c1afb1fffd88ce0dc603860064f636857e7badc",
+      "items": [
+        {
+          "title": "Profiler",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Overview",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The Profiler",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Profiling",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Applications",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Remote apps",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Signal Chain",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Remote control",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Free updates",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Did you know?",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Rig Reference List",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Technical Specifications",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Speaker Imprints",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Head & Rack",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The PROFILER",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The PROFILER floorboard",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The compact PROFILER",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The PROFILER Plugin",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Kabinet & Kone",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Light weight cabinet and exclusive speaker",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Rig Manager",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "On all screens",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Distortion",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Equalizer",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Compressor",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Noise Gate",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Phaser & Flanger",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Pitch Shifter",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Tutorials & Demos",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Vodcasts",
+          "link": "https://www.kemper-amps.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-moog",
+      "vendorName": "Moog Music",
+      "vendorMatch": "moog",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.moogmusic.com/",
+      "sourceUrl": "https://www.moogmusic.com/downloads",
+      "checkedAt": "2026-12-29T21:38:13.686Z",
+      "fingerprint": "a046ab116a4401a3fe79c85cc5dd3f778f4ba5af",
+      "items": [
+        {
+          "title": "Knowledge base",
+          "link": "https://moogmusic-help.freshdesk.com/en/support/solutions",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "All Product Downloads",
+          "link": "https://www.moogmusic.com/downloads/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "User Manuals",
+          "link": "https://www.moogmusic.com/downloads/?type=User%20Manual",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Firmware Updates",
+          "link": "https://www.moogmusic.com/downloads/?type=Firmware%20Update",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "RSS Feed",
+          "link": "https://www.moogmusic.com/rss.xml",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Find A Dealer",
+          "link": "https://www.moogmusic.com/dealers/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "This site is protected by reCAPTCHA and the Google Privacy Policy",
+          "link": "https://www.moogmusic.com/downloads",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-focusrite",
+      "vendorName": "Focusrite",
+      "vendorMatch": "focusrite",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://focusrite.com/",
+      "sourceUrl": "https://downloads.focusrite.com/",
+      "checkedAt": "2026-12-29T21:38:13.696Z",
+      "fingerprint": "df153335ca003bbfb8c0ed4ac253730597e6935a",
+      "items": [
+        {
+          "title": "Focusrite | Focusrite Downloads Skip to main content",
+          "link": "https://downloads.focusrite.com/focusrite",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Scarlett 4th Gen",
+          "link": "https://downloads.focusrite.com/focusrite/scarlett-4th-gen",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Scarlett 3rd Gen",
+          "link": "https://downloads.focusrite.com/focusrite/scarlett-3rd-gen",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Scarlett 3rd generation interfaces have:",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "A shiny front panel",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "A silver Focusrite logo",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Black Monitor and headphone dials",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Serial numbers beginning with D8",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "P5, P7, P9",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Scarlett 2nd Gen",
+          "link": "https://downloads.focusrite.com/focusrite/scarlett-2nd-gen",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Scarlett 2nd generation interfaces have:",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "A matte front panel",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Silver, metallic,&nbsp;Monitor and headphone dials",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Serial numbers beginning with V",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Scarlett 1st Gen",
+          "link": "https://downloads.focusrite.com/focusrite/scarlett-1st-generation",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Scarlett 1st generation interfaces have:",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "A black Focusrite logo",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Grey, plastic, monitor and headphone dials",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Serial numbers beginning with S",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Vocaster",
+          "link": "https://downloads.focusrite.com/focusrite/vocaster",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Clarett⁺",
+          "link": "https://downloads.focusrite.com/focusrite/clarett",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "This link is for the Clarett+ interface range and&nbsp; Clarett+ OctoPre . The serial numbers for the Clarett+ range begin with a C.",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Clarett USB",
+          "link": "https://downloads.focusrite.com/focusrite/clarett-usb",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "This link is for the Clarett USB interface range.",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The serial numbers for the Clarett USB range begin with an X.",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "This link is for the Clarett interfaces with a Thunderbolt connection and the Clarett OctoPre . The serial numbers for the Clarett range begin with a U.",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The serial number for a Clarett OctoPre begins with a W.",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "This link is for the Saffire &nbsp;interface range.",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Focusrite Plugins",
+          "link": "https://downloads.focusrite.com/focusrite/focusrite-plug-ins-0",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "This link is for legacy Focusrite products and software.",
+          "link": "https://downloads.focusrite.com/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-rme",
+      "vendorName": "RME",
+      "vendorMatch": "\brme\b",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.rme-audio.de/",
+      "sourceUrl": "https://www.rme-audio.de/downloads.html",
+      "checkedAt": "2026-12-29T21:38:13.822Z",
+      "fingerprint": "679182aeffcb8ee7e8dbc47adc34d7cff0e80568",
+      "items": [
+        {
+          "title": "All up-to-date drivers and software for the current RME product line.",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Select product or software",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Select operating system",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Driver, flash update or compatible software",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Flash Update",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Compatible Software",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "FireWire, USB or Thunderbolt (PCIe)",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "FireWire",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Thunderbolt (PCIe)",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Driver / Firmware Update / Software Release date Download",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "x64 / Arm 64 bit driver for Windows 10 and up, MADIface USB series 2026-12-11 driver_madiface_win_1041.zip",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "2026-12-11",
+          "version": ""
+        },
+        {
+          "title": "Driver for Windows 10 / 11, Intel x64 and Arm, version 1.0.41 . Supports Intel Windows 10 or up 64 bit, and Windows 11 Arm systems, with both WDM and ASIO. Updated installer. See r",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": "1.0.41"
+        },
+        {
+          "title": "x64 / Arm 64 bit driver for Windows 10 and up, HDSPe Series 2026-12-09 driver_hdsp_win_464.zip",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "2026-12-09",
+          "version": ""
+        },
+        {
+          "title": "Driver for Windows 10 / 11, Intel x64 and Arm, version 4 .64 . Supports Intel Windows 10 or up 64 bit and Windows 11 Arm systems, with both WDM and ASIO. Updated installer. See rea",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Windows 10 / 11 FireWire driver for Fireface 400, 800, 802, UCX, UFX 2026-12-07 driver_fw_win_3161.zip",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "2026-12-07",
+          "version": ""
+        },
+        {
+          "title": "Driver for Windows 10 / 11, Intel x64 and Arm, version 3.161 . Supports Intel Windows 10 or up 64 bit, and Windows 11 Arm systems, with both WDM and ASIO. Updated installer. See re",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": "3.161"
+        },
+        {
+          "title": "RME AVB Package for Digiface AVB, macOS Sierra and up 2026-12-04 rme_avb_package_mac.zip",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "2026-12-04",
+          "version": ""
+        },
+        {
+          "title": "Mac AVB Controller installer, version 09930 netifc no longer included, use firmware 268 or up for Digiface AVB.",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "x64 / Arm 64 bit driver for Windows 10 and up, Fireface USB series 2026-12-04 driver_usb_win_1284.zip",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "2026-12-04",
+          "version": ""
+        },
+        {
+          "title": "Driver for Windows 10 / 11, Intel x64 and Arm, version 1.284 . Supports Intel Windows 10 or up 64 bit and Windows 11 Arm systems, with both WDM and ASIO. Updated installer. See rea",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": "1.284"
+        },
+        {
+          "title": "Windows Flash Update Tool for Fireface UFX, 802, UCX, UCX II, UC, Babyface Pro 2026-11-26 fut_usb_win.zip",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "2026-11-26",
+          "version": ""
+        },
+        {
+          "title": "Update to firmware revision UFX: 361/163/344/29, 802: 20/9/9/12 (A), 112/9/101/101 (E), 802 FS: 227/31/215, UCX: 49/260/27/14, UCX II (6): 43/36/21, UCX II (7): 106/36/104, UC: 127",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Mac Firmware Update for Digiface AVB 2026-11-24 fut_df_avb_mac_274.zip",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "2026-11-24",
+          "version": ""
+        },
+        {
+          "title": "Mac Firmware Update Tool for Digiface AVB , v 274 .",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Windows Flash Update Tool for MADIface XT/XT II/USB/Pro, OctaMic XTC, ADI-2 Pro series & DAC, UFX II/III, UFX+, Digiface USB/Dante/Ravenna/AVB, USB.IO, USB.MADI 2026-11-23 fut_madi",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "2026-11-23",
+          "version": ""
+        },
+        {
+          "title": "Update to firmware: (* latest change)",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MADIface XT: USB 191 PCIe 56 DSP 42 MADIface XT II: USB 3/2 323, DSP 61, CC 17",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MADIface USB: 25 CC4 (6), 102 CC 103 (7)",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MADIface Pro: 73",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "OctaMic XTC: 47/26",
+          "link": "https://www.rme-audio.de/downloads.html",
+          "publishedAt": "2047-10-26",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-motu",
+      "vendorName": "MOTU",
+      "vendorMatch": "\bmotu\b",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://motu.com/",
+      "sourceUrl": "https://motu.com/en-us/download/",
+      "checkedAt": "2026-12-29T21:38:13.824Z",
+      "fingerprint": "0af457f7e521dfd8a9b7e659e6664d3592191468",
+      "items": [
+        {
+          "title": "Audio Interfaces",
+          "link": "https://motu.com/en-us/products/audio-products/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "M-Series",
+          "link": "https://motu.com/en-us/products/m-series/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Compact/Mobile",
+          "link": "https://motu.com/en-us/products/audio-products/compact-mobile/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Installation/Utility",
+          "link": "https://motu.com/en-us/products/audio-products/installation-utility/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "FireWire/USB Hybrid",
+          "link": "https://motu.com/en-us/products/audio-products/fw-usb/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MIDI Interfaces",
+          "link": "https://motu.com/en-us/products/midi-products/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MIDI Express XT",
+          "link": "https://motu.com/products/midi/xpressxt_usb",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MIDI Express 128",
+          "link": "https://motu.com/products/midi/128",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "micro express",
+          "link": "https://motu.com/products/midi/micro_usb",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "micro lite",
+          "link": "https://motu.com/products/midi/lite",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Audio Software",
+          "link": "https://motu.com/en-us/products/software/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Digital Performer",
+          "link": "https://motu.com/products/software/dp/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Performer Lite",
+          "link": "https://motu.com/en-us/performer-lite-download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "AVB Networking",
+          "link": "https://motu.com/en-us/products/audio-products/pro-audio-interfaces/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Pro Audio Interfaces",
+          "link": "https://motu.com/en-us/products/audio-products/pro-audio-interfaces/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MOTU AVB Switch",
+          "link": "https://motu.com/products/avb/avb-switch",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Accessories",
+          "link": "https://motu.com/en-us/products/accessories/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Cables/Adapters/Power Supplies",
+          "link": "https://motu.com/store/catalogue/category/accessoriesupgrades_7/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Rack Mounting Kit",
+          "link": "https://motu.com/store/catalogue/half-rack-mounting-kit_169/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Printed Manuals",
+          "link": "https://motu.com/store/catalogue/replacement-manual_372/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ZBox guitar impedence adapter",
+          "link": "https://motu.com/products/guitar/zbox/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Track16 Breakout Box",
+          "link": "https://motu.com/store/catalogue/track16-breakout_320/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Upgrades",
+          "link": "https://motu.com/store/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Digital Performer Upgrades",
+          "link": "https://motu.com/store/catalogue/digital-performer-12_643/#879",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Upgrades from Performer Lite",
+          "link": "https://motu.com/store/catalogue/digital-performer-12_643/#877",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Distributors",
+          "link": "https://motu.com/other/distributors.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Find a dealer",
+          "link": "https://motu.com/other/distributors.html",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Back MIDI Interfaces",
+          "link": "https://motu.com/en-us/download/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "View Downloads",
+          "link": "https://motu.com/en-us/download/product/408/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Find downloads for your product:",
+          "link": "https://motu.com/en-us/download/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-tascam",
+      "vendorName": "TASCAM",
+      "vendorMatch": "tascam",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://tascam.jp/",
+      "sourceUrl": "https://tascam.jp/jp/support/downloads",
+      "checkedAt": "2026-12-29T21:38:13.912Z",
+      "fingerprint": "c8f44ec40545e8f3c4d6a60becee8088f51c32e5",
+      "items": [
+        {
+          "title": "Errors | TASCAM - JP (日本) --> --> --> --> -->",
+          "link": "https://tascam.com/us/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "国・地域+言語を選択してください",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "United States",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "North American Countries (English)",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "North American Countries (Español)",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "South American Countries (Español)",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Deutschland",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "United Kingdom",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Other European Countries & Regions",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Other Asian / Oceanian Countires & Regions",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "African / Middle Eastern Countries",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "File not found",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Thank You For Using Our Site Sorry for the inconvinient but something went wrong.",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The requested URL could not be found",
+          "link": "https://tascam.jp/jp/support/downloads",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-soundtheory",
+      "vendorName": "Soundtheory",
+      "vendorMatch": "soundtheory",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.soundtheory.com/",
+      "sourceUrl": "https://www.soundtheory.com/gullfoss",
+      "checkedAt": "2026-12-29T21:38:14.405Z",
+      "fingerprint": "7eca3c726f46da612d2a94eda3cccec7b653ed40",
+      "items": []
+    },
+    {
+      "vendorId": "ve-karanyi-sounds",
+      "vendorName": "Karanyi Sounds",
+      "vendorMatch": "karanyi",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://karanyisounds.com/",
+      "sourceUrl": "https://karanyisounds.com/",
+      "checkedAt": "2026-12-29T21:38:14.593Z",
+      "fingerprint": "7508b054b1ff065127e65a046d498024e0bff09a",
+      "items": [
+        {
+          "title": "Karanyi Sounds",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MK2 Plugins",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Your cart is empty",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Continue shopping",
+          "link": "https://karanyisounds.com/collections/all",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ENDS&nbsp; JAN 4 HOLIDAY SALE",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Up to 75% off until January 4",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ENDS JAN 4 &middot;",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "One door a day. Until Christmas Eve.",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Every morning until Dec 24 we open a door on one plugin from the Holiday Sale. Every pick stays on sale until Jan 4.",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 14 NEXT DOOR IN Wavesurfer MK2",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 15 NEXT DOOR IN Cloudmax 3",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 16 NEXT DOOR IN Polyscape Nova MK2: Vice",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 17 NEXT DOOR IN Lofi Keys MK2",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 18 NEXT DOOR IN Voicemax",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 19 NEXT DOOR IN Midnite MK2",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 20 NEXT DOOR IN Complete Suite MK2",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 21 NEXT DOOR IN Matra MK2",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 22 NEXT DOOR IN Breeze Black MK2",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 23 NEXT DOOR IN Poly Space MK2",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "TODAY'S PICK &middot; DEC 24 NEXT DOOR IN MAX: Collectors' Edition MK2",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "GIFT PACKS",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Under the tree Our two best-selling bundles",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "★ BEST SELLER",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MAX: Collectors' Edition MK2",
+          "link": "https://karanyisounds.com/products/max-collectors-edition-mk2",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "More info",
+          "link": "https://karanyisounds.com/products/max-collectors-edition-mk2",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Complete Suite MK2",
+          "link": "https://karanyisounds.com/products/complete-suite-mk2",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "More holiday deals",
+          "link": "https://karanyisounds.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Cloudmax 3",
+          "link": "https://karanyisounds.com/products/cloudmax-3",
+          "publishedAt": "2001-03-01",
+          "version": ""
+        },
+        {
+          "title": "Voicemax",
+          "link": "https://karanyisounds.com/products/voicemax",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Polyscape Nova MK2: Vice",
+          "link": "https://karanyisounds.com/products/polyscape-nova-mk2",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-lexicon",
+      "vendorName": "Lexicon",
+      "vendorMatch": "lexicon",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://lexiconpro.com/",
+      "sourceUrl": "https://lexiconpro.com/en/softwares",
+      "checkedAt": "2026-12-29T21:38:14.685Z",
+      "fingerprint": "5adf32f811c571320248133e6114e1f020e9600e",
+      "items": [
+        {
+          "title": "Software Solutions and Support | Lexicon Pro - Legendary Reverb and Effects",
+          "link": "https://lexiconpro.com/en-US/softwares",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Lexicon software",
+          "link": "https://lexiconpro.com/en/softwares",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "HiQnet System Architect v3.4 (Windows)",
+          "link": "https://lexiconpro.com/en-US/softwares/hiqnet-system-architect-v3-4-windows",
+          "publishedAt": "",
+          "version": "3.4"
+        },
+        {
+          "title": "PCM96 Surround",
+          "link": "https://lexiconpro.com/en-US/products/pcm96-surround",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "PCM96 Surround (digital)",
+          "link": "https://lexiconpro.com/en-US/products/pcm96-surround-digital",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "LXP Native Reverb Plug-in Bundle v1.0.0 Legacy (Mac OS X (Power PC))",
+          "link": "https://lexiconpro.com/en-US/softwares/lxp-native-reverb-plug-in-bundle-v1-0-0-legacy-mac-os-x-power-pc",
+          "publishedAt": "",
+          "version": "1.0.0"
+        },
+        {
+          "title": "LXP Native Reverb Plug-in Bundle",
+          "link": "https://lexiconpro.com/en-US/products/lxp-native-reverb-plug-in-bundle",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "You are leaving the Lexicon / HARMAN International website to download the required software from a third party. HARMAN is not responsible for the accuracy of information on the th",
+          "link": "https://lexiconpro.com/en/softwares",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Continue to download LXP Native Reverb Plug-in Bundle (in FLUX::Center app) vLatest",
+          "link": "https://www.flux.audio/download",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "LXP Native Reverb Plug-in Bundle (in FLUX::Center app) vLatest",
+          "link": "https://lexiconpro.com/en/softwares#",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "LXP Native Reverb Plug-in Bundle AAX, VST, AU, RTAS v1.2.4 Legacy (Mac OS X (Intel))",
+          "link": "https://lexiconpro.com/en-US/softwares/lxp-native-reverb-plug-in-bundle-aax-vst-au-rtas-v1-2-4-legacy-mac-os-x-intel",
+          "publishedAt": "",
+          "version": "1.2.4"
+        },
+        {
+          "title": "LXP Native Reverb Plug-in Bundle AAX, VST, RTAS v1.2.2 Legacy (Windows (32-bit))",
+          "link": "https://lexiconpro.com/en-US/softwares/lxp-native-reverb-plug-in-bundle-aax-vst-rtas-v1-2-2-legacy-windows-32-bit",
+          "publishedAt": "",
+          "version": "1.2.2"
+        },
+        {
+          "title": "LXP Native Reverb Plug-in Bundle AAX, VST, RTAS v1.2.2 Legacy (Windows (64-bit))",
+          "link": "https://lexiconpro.com/en-US/softwares/lxp-native-reverb-plug-in-bundle-aax-vst-rtas-v1-2-2-legacy-windows-64-bit",
+          "publishedAt": "",
+          "version": "1.2.2"
+        },
+        {
+          "title": "LXP Uninstaller v1.0 (Mac OS X)",
+          "link": "https://lexiconpro.com/en-US/softwares/lxp-uninstaller-v1-0-mac-os-x",
+          "publishedAt": "",
+          "version": "1.0"
+        },
+        {
+          "title": "Continue to download MPX Native Reverb Plug-in (in FLUX::Center app) vLatest",
+          "link": "https://www.flux.audio/download",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MPX Native Reverb Plug-in (in FLUX::Center app) vLatest",
+          "link": "https://lexiconpro.com/en/softwares#",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MPX Native Reverb",
+          "link": "https://lexiconpro.com/en-US/products/mpx-native-reverb",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MPX Native Reverb Plug-in AAX, VST, AU, RTAS v1.0.8 Legacy (Mac OS X (Intel))",
+          "link": "https://adn.harmanpro.com/softwares/wares/1999_1639621391/Lexicon_MPX_Native_Reverb_1_0_8.dmg",
+          "publishedAt": "",
+          "version": "1.0.8"
+        },
+        {
+          "title": "MPX Native Reverb Plug-in AAX, VST, RTAS v1.0.6.0 Legacy (Windows (64-bit))",
+          "link": "https://lexiconpro.com/en-US/softwares/mpx-native-reverb-plug-in-aax-vst-rtas-v1-0-6-0-legacy-windows-64-bit",
+          "publishedAt": "",
+          "version": "1.0.6.0"
+        },
+        {
+          "title": "MPX Native Reverb Plug-in AAX, VST, RTAS v1.0.6.0 Legacy (Windows (32-bit))",
+          "link": "https://lexiconpro.com/en-US/softwares/mpx-native-reverb-plug-in-aax-vst-rtas-v1-0-6-0-legacy-windows-32-bit",
+          "publishedAt": "",
+          "version": "1.0.6.0"
+        },
+        {
+          "title": "PCM Control and Plugin v3.5.3.6 (Mac OS X)",
+          "link": "https://lexiconpro.com/en-US/softwares/pcm-control-and-plugin-v3-5-3-6-mac-os-x",
+          "publishedAt": "",
+          "version": "3.5.3.6"
+        },
+        {
+          "title": "PCM Native Effects Plug-in Bundle (VST, AU, RTAS) v1.0.0 Legacy (Mac OS X (PowerPC))",
+          "link": "https://lexiconpro.com/en-US/softwares/pcm-native-effects-plug-in-bundle-vst-au-rtas-v1-0-0-legacy-mac-os-x-powerpc",
+          "publishedAt": "",
+          "version": "1.0.0"
+        },
+        {
+          "title": "PCM Native Effects Plug-in Bundle",
+          "link": "https://lexiconpro.com/en-US/products/pcm-native-effects-plug-in-bundle",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Continue to download PCM Native Effects Plug-in Bundle (in FLUX::Center app) vLatest",
+          "link": "https://www.flux.audio/download",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "PCM Native Effects Plug-in Bundle (in FLUX::Center app) vLatest",
+          "link": "https://lexiconpro.com/en/softwares#",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "PCM Native Effects Plug-in Bundle AAX, VST, AU, RTAS v1.2.10 Legacy (Mac OS X (Intel))",
+          "link": "https://lexiconpro.com/en-US/softwares/pcm-native-effects-plug-in-bundle-aax-vst-au-rtas-v1-2-10-legacy-mac-os-x-intel",
+          "publishedAt": "",
+          "version": "1.2.10"
+        },
+        {
+          "title": "PCM Native Effects Plug-in Bundle AAX, VST, RTAS v1.2.6 Legacy (Windows (32-bit))",
+          "link": "https://lexiconpro.com/en-US/softwares/pcm-native-effects-plug-in-bundle-aax-vst-rtas-v1-2-6-legacy-windows-32-bit",
+          "publishedAt": "",
+          "version": "1.2.6"
+        },
+        {
+          "title": "PCM Native Effects Plug-in Bundle AAX, VST, RTAS v1.2.6 Legacy (Windows (64-bit))",
+          "link": "https://lexiconpro.com/en-US/softwares/pcm-native-effects-plug-in-bundle-aax-vst-rtas-v1-2-6-legacy-windows-64-bit",
+          "publishedAt": "",
+          "version": "1.2.6"
+        },
+        {
+          "title": "PCM Native Effects Plug-in Bundle Uninstaller (Mac OS X)",
+          "link": "https://lexiconpro.com/en-US/softwares/pcm-native-effects-plug-in-bundle-uninstaller-mac-os-x",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "PCM Native Reverb Bundle (VST, AU, RTAS) v1.1.3 Legacy (Mac OS X (PowerPC))",
+          "link": "https://lexiconpro.com/en-US/softwares/pcm-native-reverb-bundle-vst-au-rtas-v1-1-3-legacy-mac-os-x-powerpc",
+          "publishedAt": "",
+          "version": "1.1.3"
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-phasecvlt",
+      "vendorName": "PhaseCvlt",
+      "vendorMatch": "phasecvlt",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.phasecvlt.com/",
+      "sourceUrl": "https://www.phasecvlt.com/",
+      "checkedAt": "2026-12-29T21:38:14.798Z",
+      "fingerprint": "4ddb5ba5237bd17df6ef6e1c60f2dc266a8168eb",
+      "items": [
+        {
+          "title": "Testimonials",
+          "link": "https://www.phasecvlt.com/#testimonials",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Get Plugins",
+          "link": "https://www.phasecvlt.com/products",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "PHASECVLT: Crafting Sonic Excellence. Audio plugins for the modern producer.",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "EXECVTIONER II · v2.0.0 · Nov 2026",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": "2.0.0"
+        },
+        {
+          "title": "Real-time audio analysis and visualization, in your DAW or standalone.",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "2.0 is out: a mini strip of meters for the edge of your screen, your own shaders, Workspaces. What's new&nbsp;&rarr;",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": "2.0"
+        },
+        {
+          "title": "Get AUGVR Free EXECVTIONER II",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Push the saturation hard, choose what survives, hear what was added.",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "II is out: a new engine, Protect, MATCH and DELTA. Your 1.x license key unlocks it. What's new&nbsp;&rarr;",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Try 7 Days macOS",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "AUGVR Analysis Free",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "EXECVTIONER II Saturation $79",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "All plugins",
+          "link": "https://www.phasecvlt.com/products",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Leonidas Ghione",
+          "link": "https://leonidasghione.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Dave Mak",
+          "link": "https://www.instagram.com/davemakmusic?igsh=cTk4MG84c2pmOGoy",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Alejandro Merodio",
+          "link": "https://alejandromerodio.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "phasecvlt.com/ augvr/ guide",
+          "link": "https://www.phasecvlt.com/augvr/guide",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "$ 79 Lifetime updates · VST3 / AU · macOS · Windows Purchase",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Try Free for 7 Days macOS",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "View Details",
+          "link": "https://www.phasecvlt.com/products/execvtioner",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Sales are final. See terms",
+          "link": "https://www.phasecvlt.com/terms#payment-and-refunds",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Ready to transform your sound?",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Join the Cvlt. Elevate your music production with PHASECVLT plugins.",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Get AUGVR Free",
+          "link": "https://www.phasecvlt.com/products/augvr",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Explore Plugins",
+          "link": "https://www.phasecvlt.com/products",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Your EXECVTIONER II trial is downloading",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Install in 60 seconds",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "1 Run the installer.",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "2 Rescan plugins in your DAW.",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "3 Put EXECVTIONER II on a bus you know well and push it.",
+          "link": "https://www.phasecvlt.com/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-frieve",
+      "vendorName": "Frieve",
+      "vendorMatch": "frieve",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.frieve.com/",
+      "sourceUrl": "https://www.frieve.com/",
+      "checkedAt": "2026-12-29T21:38:14.888Z",
+      "fingerprint": "bd10aaa66a1add68546ed40e28ea5db81901058d",
+      "items": [
+        {
+          "title": "\");justify-content:flex-end;align-items:center}.RCu3LN.DFVuxB{color:var(--wst-links-and-actions-color,rgb(var(--txt,var(--color_18,color_18))))}:root:active-view-transition .RCu3LN",
+          "link": "https://static.wixstatic.com/ficons/8bc26f_d0ae4ff87b7c4e828ce5561e33e7a235%7Emv2.ico",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "frieve.com",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Frieveについて",
+          "link": "https://www.frieve.com/about",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "サービス・ソフトウェア、音楽、動画作品など。",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Frieve Games",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Web、スマートフォン、タブレットなどで遊べる、Frieveのリメイク・移植版クラシックゲームのカタログサイト。",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "DeusLibri",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Frieveによる無料のオンライン書籍サイト。AIやオーディオに関する書籍を公開。",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Frieve - AudioSpecs",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "スペックによるオーディオ製品の選択を助けるオーディオ機器データベース。散布図や表形式を用いて様々な製品を分析・比較。",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "EffeTune",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "オーディオ愛好家のために設計されたリアルタイムオーディオエフェクトプロセッサ。高品質なエフェクトでリスニング体験を自由にカスタマイズ。",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Audio Review",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "オーディオ関連企業・製品のレビューサイト。一切の主観や好みを排除し、科学的・論理的視点から純粋な機能・測定性能のみに着目。徹底したWeb調査に基づくレビューを掲載。",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Software",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "オーディオ愛好家のための、無料のリアルタイム・エフェクトプロセッサー",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "DiP-Bench",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "電子ピアノの音質解析ツール",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Music Studio",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "音楽製作過程におけるあらゆる作業に必要な機能を提供するDAW",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Frieve Editor",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "複雑な思考や斬新なアイデアの発想を支援するアイデアプロセッサ",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "SolfeSinger",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "階名唱で歌うsfzインストゥルメント",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Frieve Audio",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "リビングPCでの音楽再生用途などに最適なWav、MP3対応高音質オーディオファイルプレイヤー",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Harmony Visualizer",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MIDI入力を元にした仮想的な倍音を用いながら音のハーモニーを可視化するツール",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "YouTube Channels",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Frieve-A",
+          "link": "https://www.frieve.com/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-ikjb",
+      "vendorName": "ikjb",
+      "vendorMatch": "\bikjb\b",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://ikjb.bandcamp.com/",
+      "sourceUrl": "https://ikjb.bandcamp.com/",
+      "checkedAt": "2026-12-29T21:38:14.933Z",
+      "fingerprint": "4228467b79d49431f2b0a840a9239922928fd40b",
+      "items": []
+    },
+    {
+      "vendorId": "ve-meat-beats",
+      "vendorName": "Meat Beats",
+      "vendorMatch": "meat beats",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://meatbeats.com/",
+      "sourceUrl": "https://meatbeats.com/",
+      "checkedAt": "2026-12-29T21:38:15.022Z",
+      "fingerprint": "e1d1ebd2fc46f1289bd2483b0ce6b3e4277213a7",
+      "items": [
+        {
+          "title": "You&rsquo;re on the guest list! 👊",
+          "link": "https://meatbeats.com/assets/images/favicon.png",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Friends of are friends of mine. 👊",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Studio Tools for the Underground",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Small, focused plugin instruments and sample packs, built from the sound of real 90s hardware.",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "New release - free download",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Get Sublime",
+          "link": "https://meatbeats.com/p/sublime",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "All Products",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "125 Underground Bass Presets",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "FEM-BASO",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Classic hardware FM bass sounds.",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Vinyl House Drums",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "70 Authentic Vinyl Drum Kits",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "90s HOUSE STABS",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "150 synth chords with 7 variations (1,000+ samples)",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Chord Snacks SHA",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "222 synth chord pads & stabs",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Chord Snacks JVD",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "200 vintage JV chord samples",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "HERA-ONE",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Vintage Analog Preset Synth",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "ORBHITS PLUS",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "210 Retro Bass, Stabs, Chords & Pad Presets",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "MICRO PIANO PLUS",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Piano + Pads + NEW Chord Mode",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "CLOUD PADS",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "100 dreamy synth pads (700 samples)",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "FEM-RODO",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "50 classic FM electric pianos",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "HOUSE ORIGINS FOR DELUGE",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "65 House Origins Presets for Synthstrom Deluge",
+          "link": "https://meatbeats.com/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
+    },
+    {
+      "vendorId": "ve-agushardiman",
+      "vendorName": "AgusHardiman.TV",
+      "vendorMatch": "agushardiman",
+      "isGlobalFeed": false,
+      "method": "web",
+      "homepageUrl": "https://www.agushardiman.tv/",
+      "sourceUrl": "https://www.agushardiman.tv/",
+      "checkedAt": "2026-12-29T21:38:15.031Z",
+      "fingerprint": "c78d0bb6846141ffc76d4f1fbc0b6488a8a4c21b",
+      "items": [
+        {
+          "title": "AgusHardiman.TV — Free Monster VST Plugins Explore plugins",
+          "link": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo_monsterdaw_com_-_dragon_head_-_transparent_square_100px%20copy-tKwSO1JpcqrK3qICew6ICgnXNnWe6y.png",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Make music. Use monsters.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Free MONSTER Virtual Instrument plugins by Agus Hardiman. Colourful instruments, unusual sounds, and serious inspiration for producers everywhere.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Explore plugins",
+          "link": "https://www.agushardiman.tv/#plugins",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Donate on Ko-Fi",
+          "link": "https://ko-fi.com/agushardimantv",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "The collection",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Pick your monster.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "17 free instruments and creative tools to help you find the sound hiding in your next idea.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "01 MONSTER Grand",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "An 88-key sampled grand piano with multiple velocity layers, FX and adjustable velocity curves.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "02 MONSTER Drums",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "A genre-spanning drum ROMpler packed with Pop, Rock, Metal, Jazz, Cajon, 8-bit and more.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "03 MONSTER Ethnica",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Authentic instruments and textures from around the globe for instantly evocative productions.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "04 MONSTER Strings",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Lush acoustic string sections for orchestral arrangements and cinematic moments.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "05 MONSTER Synth",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Hundreds of leads, pads, basses, plucks, brass and retro keys in one playful synth.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "06 MONSTER Bass",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Electric, acoustic, synth and distorted sub-basses ready to lock into your mix.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "07 MONSTER Guitar",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Acoustic and electric tones with dedicated chord and strumming modes.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "08 MONSTER Keyz",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Mix acoustic pianos, electric pianos, organs and synth keys into hybrid voices.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "09 MONSTER OctaChord",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "An instant chord progression generator and library. KVR Developer Challenge 2023 winner.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "10 MONSTER Piano",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Characterful acoustic pianos, from concert grands to warm uprights and felt pianos.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "11 Golden Piano",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        },
+        {
+          "title": "Warm, chorus-laden digital and acoustic piano sounds inspired by the 80s and 90s.",
+          "link": "https://www.agushardiman.tv/",
+          "publishedAt": "",
+          "version": ""
+        }
+      ]
     }
   ],
   "products": [
@@ -17639,7 +20942,7 @@
       "releaseNotesUrl": "https://github.com/asb2m10/dexed/releases/tag/v1.1.1",
       "source": "github-release",
       "matchedTitle": "Release v1.1.1",
-      "checkedAt": "2026-12-29T01:45:33.477Z"
+      "checkedAt": "2026-12-29T21:38:18.736Z"
     },
     {
       "productKey": "dragonflyreverb",
@@ -17651,7 +20954,7 @@
       "releaseNotesUrl": "https://github.com/michaelwillis/dragonfly-reverb/releases/tag/3.2.10",
       "source": "github-release",
       "matchedTitle": "3.2.10",
-      "checkedAt": "2026-12-29T01:45:33.717Z"
+      "checkedAt": "2026-12-29T21:38:18.913Z"
     },
     {
       "productKey": "dune3",
@@ -17759,7 +21062,7 @@
       "releaseNotesUrl": "https://github.com/surge-synthesizer/releases-xt/releases/tag/1.3.4",
       "source": "github-release",
       "matchedTitle": "1.3.4",
-      "checkedAt": "2026-12-29T01:45:33.191Z"
+      "checkedAt": "2026-12-29T21:38:18.542Z"
     },
     {
       "productKey": "taichi",
