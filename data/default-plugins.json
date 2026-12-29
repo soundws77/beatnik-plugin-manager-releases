@@ -4044,7 +4044,7 @@
     ]
   },
   {
-    "name": "UVI Player (旧UVI Workstation)",
+    "name": "UVI Player (formerly UVI Workstation)",
     "vendor": "UVI",
     "type": "VST3",
     "category": "Sampler",
@@ -4338,7 +4338,7 @@
     "tags": []
   },
   {
-    "name": "AmpliTube 5 (通常版)",
+    "name": "AmpliTube 5 (Standard)",
     "vendor": "IK Multimedia",
     "type": "VST3",
     "category": "Amp Sim",
