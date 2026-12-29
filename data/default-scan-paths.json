@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "standardPluginPaths": {
+    "win32": [
+      {
+        "id": "pp-win-vst3",
+        "label": "VST3 共通フォルダ",
+        "path": "%ProgramFiles%\\Common Files\\VST3",
+        "note": "Windows VST3 standard folder"
+      },
+      {
+        "id": "pp-win-clap",
+        "label": "CLAP 共通フォルダ",
+        "path": "%ProgramFiles%\\Common Files\\CLAP",
+        "note": "Windows CLAP standard folder"
+      },
+      {
+        "id": "pp-win-vst2-common",
+        "label": "VST2 共通フォルダ",
+        "path": "%ProgramFiles%\\Common Files\\VST2",
+        "note": "Windows VST2 common folder"
+      },
+      {
+        "id": "pp-win-vst2",
+        "label": "VST2 フォルダ",
+        "path": "%ProgramFiles%\\VSTPlugins",
+        "note": "Windows VST2 folder"
+      },
+      {
+        "id": "pp-win-vst2-steinberg",
+        "label": "Steinberg VST2 フォルダ",
+        "path": "%ProgramFiles%\\Steinberg\\VSTPlugins",
+        "note": "Steinberg / Cubase default VST2 folder"
+      },
+      {
+        "id": "pp-win-vst2-steinberg-cubase",
+        "label": "Cubase VSTPlugins フォルダ",
+        "path": "%ProgramFiles%\\Steinberg\\Cubase\\VSTPlugins",
+        "note": "Cubase default VST2 subfolder"
+      },
+      {
+        "id": "pp-win-vst2-x86",
+        "label": "VST2 フォルダ (x86)",
+        "path": "%ProgramFiles(x86)%\\VSTPlugins",
+        "note": "Windows 32-bit VST2 folder"
+      },
+      {
+        "id": "pp-win-vst2-steinberg-x86",
+        "label": "Steinberg VST2 フォルダ (x86)",
+        "path": "%ProgramFiles(x86)%\\Steinberg\\VSTPlugins",
+        "note": "Steinberg 32-bit VST2 folder"
+      },
+      {
+        "id": "pp-win-vst2-cakewalk",
+        "label": "Cakewalk VSTplugins フォルダ",
+        "path": "%ProgramFiles%\\Cakewalk\\Vstplugins",
+        "note": "Cakewalk default VST2 folder"
+      },
+      {
+        "id": "pp-win-vst2-imageline",
+        "label": "Image-Line VST フォルダ",
+        "path": "%ProgramFiles%\\Image-Line\\FL Studio\\Plugins\\VST",
+        "note": "FL Studio default VST folder"
+      },
+      {
+        "id": "pp-win-vst2-presonus",
+        "label": "PreSonus VSTPlugins フォルダ",
+        "path": "%ProgramFiles%\\PreSonus\\VSTPlugins",
+        "note": "Studio One default VST2 folder"
+      },
+      {
+        "id": "pp-win-aax",
+        "label": "AAX フォルダ",
+        "path": "%ProgramFiles%\\Common Files\\Avid\\Audio\\Plug-Ins",
+        "note": "Pro Tools AAX folder"
+      },
+      {
+        "id": "pp-win-vst3-user",
+        "label": "VST3 ユーザーフォルダ",
+        "path": "%LOCALAPPDATA%\\Programs\\Common\\VST3",
+        "note": "Windows user-level VST3 folder"
+      },
+      {
+        "id": "pp-win-clap-user",
+        "label": "CLAP ユーザーフォルダ",
+        "path": "%LOCALAPPDATA%\\Programs\\Common\\CLAP",
+        "note": "Windows user-level CLAP folder"
+      }
+    ],
+    "darwin": [
+      {
+        "id": "pp-mac-vst3-sys",
+        "label": "VST3 (System)",
+        "path": "/Library/Audio/Plug-Ins/VST3",
+        "note": "macOS system VST3 folder"
+      },
+      {
+        "id": "pp-mac-au-sys",
+        "label": "Audio Units (System)",
+        "path": "/Library/Audio/Plug-Ins/Components",
+        "note": "macOS system AU folder"
+      },
+      {
+        "id": "pp-mac-clap-sys",
+        "label": "CLAP (System)",
+        "path": "/Library/Audio/Plug-Ins/CLAP",
+        "note": "macOS system CLAP folder"
+      },
+      {
+        "id": "pp-mac-vst-sys",
+        "label": "VST2 (System)",
+        "path": "/Library/Audio/Plug-Ins/VST",
+        "note": "macOS system VST2 folder"
+      },
+      {
+        "id": "pp-mac-aax-sys",
+        "label": "AAX (System)",
+        "path": "/Library/Application Support/Avid/Audio/Plug-Ins",
+        "note": "Pro Tools AAX folder"
+      },
+      {
+        "id": "pp-mac-vst3-usr",
+        "label": "VST3 (User)",
+        "path": "%USERPROFILE%/Library/Audio/Plug-Ins/VST3",
+        "note": "macOS user VST3 folder"
+      },
+      {
+        "id": "pp-mac-au-usr",
+        "label": "Audio Units (User)",
+        "path": "%USERPROFILE%/Library/Audio/Plug-Ins/Components",
+        "note": "macOS user AU folder"
+      },
+      {
+        "id": "pp-mac-clap-usr",
+        "label": "CLAP (User)",
+        "path": "%USERPROFILE%/Library/Audio/Plug-Ins/CLAP",
+        "note": "macOS user CLAP folder"
+      },
+      {
+        "id": "pp-mac-vst-usr",
+        "label": "VST2 (User)",
+        "path": "%USERPROFILE%/Library/Audio/Plug-Ins/VST",
+        "note": "macOS user VST2 folder"
+      }
+    ]
+  },
+  "dawConfigSources": [
+    {
+      "id": "dawcfg-reaper-win",
+      "daw": "REAPER",
+      "platform": "win32",
+      "format": "reaper-ini",
+      "filePath": "%APPDATA%\\REAPER\\reaper.ini"
+    },
+    {
+      "id": "dawcfg-reaper-mac",
+      "daw": "REAPER",
+      "platform": "darwin",
+      "format": "reaper-ini",
+      "filePath": "%USERPROFILE%/Library/Application Support/REAPER/reaper.ini"
+    },
+    {
+      "id": "dawcfg-studioone-win",
+      "daw": "Studio One / Fender Studio Pro",
+      "platform": "win32",
+      "format": "studioone-settings",
+      "baseDir": "%APPDATA%\\PreSonus",
+      "dirPattern": "^(Studio One|Fender Studio Pro)",
+      "relFiles": [
+        "UserData\\Plugins.settings",
+        "x64\\Plugins-en.settings",
+        "x64\\Plugins-ja.settings"
+      ]
+    },
+    {
+      "id": "dawcfg-cubase-win",
+      "daw": "Cubase / Nuendo",
+      "platform": "win32",
+      "format": "steinberg-xml",
+      "baseDir": "%APPDATA%\\Steinberg",
+      "dirPattern": "^(Cubase|Nuendo)",
+      "filePattern": "^Vst2xPlugin SearchPaths.*\\.xml$"
+    },
+    {
+      "id": "dawcfg-cubase-mac",
+      "daw": "Cubase / Nuendo",
+      "platform": "darwin",
+      "format": "steinberg-xml",
+      "baseDir": "%USERPROFILE%/Library/Preferences",
+      "dirPattern": "^(Cubase|Nuendo)",
+      "filePattern": "^Vst2xPlugin SearchPaths.*\\.xml$"
+    }
+  ]
+}

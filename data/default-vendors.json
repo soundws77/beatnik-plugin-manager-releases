@@ -1560,5 +1560,343 @@
       "releaseNotesUrl": "https://github.com/Sonic-Anomaly/Sonic-Anomaly-JSFX",
       "gmailQuery": ""
     }
+  },
+  {
+    "id": "ve-yamaha",
+    "vendor": "Yamaha",
+    "vendorMatch": "yamaha",
+    "enabled": true,
+    "homepageUrl": "https://jp.yamaha.com/",
+    "note": "電子楽器・シンセ・オーディオ機器",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://jp.yamaha.com/support/updates/index.html",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-casio",
+    "vendor": "CASIO",
+    "vendorMatch": "casio",
+    "enabled": true,
+    "homepageUrl": "https://www.casio.com/jp/electronic-musical-instruments/",
+    "note": "電子楽器・電子ピアノ・キーボード",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://support.casio.jp/download.php?cid=008",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-boss",
+    "vendor": "BOSS",
+    "vendorMatch": "\bboss\b",
+    "enabled": true,
+    "homepageUrl": "https://www.boss.info/",
+    "note": "ギターエフェクター・アンプ・専用アプリ",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.boss.info/global/support/updates_drivers/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-zoom",
+    "vendor": "ZOOM",
+    "vendorMatch": "\bzoom\b",
+    "enabled": true,
+    "homepageUrl": "https://zoomcorp.com/",
+    "note": "マルチエフェクター・レコーダー・オーディオ機器",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://zoomcorp.com/ja/jp/software-product-page/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-kawai",
+    "vendor": "KAWAI",
+    "vendorMatch": "kawai",
+    "enabled": true,
+    "homepageUrl": "https://www.kawai.jp/",
+    "note": "電子ピアノ・デジタル楽器",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.kawai.jp/support/download/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-nord",
+    "vendor": "Nord (Clavia)",
+    "vendorMatch": "nord|clavia",
+    "enabled": true,
+    "homepageUrl": "https://www.nordkeyboards.com/",
+    "note": "ステージキーボード・シンセサイザー",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.nordkeyboards.com/downloads/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-akai",
+    "vendor": "Akai Professional",
+    "vendorMatch": "akai",
+    "enabled": true,
+    "homepageUrl": "https://www.akaipro.com/",
+    "note": "MPC・MIDIコントローラー・電子楽器",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.akaipro.com/downloads",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-novation",
+    "vendor": "Novation",
+    "vendorMatch": "novation",
+    "enabled": true,
+    "homepageUrl": "https://novationmusic.com/",
+    "note": "MIDIコントローラー・シンセサイザー",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://downloads.novationmusic.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-elektron",
+    "vendor": "Elektron",
+    "vendorMatch": "elektron",
+    "enabled": true,
+    "homepageUrl": "https://www.elektron.se/",
+    "note": "グルーヴボックス・シンセサイザー",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.elektron.se/support-downloads/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-kemper",
+    "vendor": "KEMPER",
+    "vendorMatch": "kemper",
+    "enabled": true,
+    "homepageUrl": "https://www.kemper-amps.com/",
+    "note": "ギターアンプ・プロファイラー",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.kemper-amps.com/downloads",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-fractal-audio",
+    "vendor": "Fractal Audio",
+    "vendorMatch": "fractal audio",
+    "enabled": true,
+    "homepageUrl": "https://www.fractalaudio.com/",
+    "note": "ギタープロセッサー・エディタ",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.fractalaudio.com/downloads/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-moog",
+    "vendor": "Moog Music",
+    "vendorMatch": "moog",
+    "enabled": true,
+    "homepageUrl": "https://www.moogmusic.com/",
+    "note": "シンセサイザー・電子楽器",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.moogmusic.com/downloads",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-focusrite",
+    "vendor": "Focusrite",
+    "vendorMatch": "focusrite",
+    "enabled": true,
+    "homepageUrl": "https://focusrite.com/",
+    "note": "オーディオインターフェース",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://downloads.focusrite.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-rme",
+    "vendor": "RME",
+    "vendorMatch": "\brme\b",
+    "enabled": true,
+    "homepageUrl": "https://www.rme-audio.de/",
+    "note": "オーディオインターフェース・TotalMix FX",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.rme-audio.de/downloads.html",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-motu",
+    "vendor": "MOTU",
+    "vendorMatch": "\bmotu\b",
+    "enabled": true,
+    "homepageUrl": "https://motu.com/",
+    "note": "オーディオインターフェース・DAW周辺機器",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://motu.com/en-us/download/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-tascam",
+    "vendor": "TASCAM",
+    "vendorMatch": "tascam",
+    "enabled": true,
+    "homepageUrl": "https://tascam.jp/",
+    "note": "オーディオインターフェース・レコーダー",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://tascam.jp/jp/support/downloads",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-audient",
+    "vendor": "Audient",
+    "vendorMatch": "audient",
+    "enabled": true,
+    "homepageUrl": "https://audient.com/",
+    "note": "オーディオインターフェース",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://audient.com/support/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-behringer",
+    "vendor": "Behringer",
+    "vendorMatch": "behringer",
+    "enabled": true,
+    "homepageUrl": "https://www.behringer.com/",
+    "note": "シンセサイザー・オーディオ機器",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.behringer.com/downloads.html",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-soundtheory",
+    "vendor": "Soundtheory",
+    "vendorMatch": "soundtheory",
+    "enabled": true,
+    "homepageUrl": "https://www.soundtheory.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.soundtheory.com/gullfoss",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-karanyi-sounds",
+    "vendor": "Karanyi Sounds",
+    "vendorMatch": "karanyi",
+    "enabled": true,
+    "homepageUrl": "https://karanyisounds.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://karanyisounds.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-lexicon",
+    "vendor": "Lexicon",
+    "vendorMatch": "lexicon",
+    "enabled": true,
+    "homepageUrl": "https://lexiconpro.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://lexiconpro.com/en/softwares",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-phasecvlt",
+    "vendor": "PhaseCvlt",
+    "vendorMatch": "phasecvlt",
+    "enabled": true,
+    "homepageUrl": "https://www.phasecvlt.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.phasecvlt.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-frieve",
+    "vendor": "Frieve",
+    "vendorMatch": "frieve",
+    "enabled": true,
+    "homepageUrl": "https://www.frieve.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.frieve.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-ikjb",
+    "vendor": "ikjb",
+    "vendorMatch": "\bikjb\b",
+    "enabled": true,
+    "homepageUrl": "https://ikjb.bandcamp.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://ikjb.bandcamp.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-meat-beats",
+    "vendor": "Meat Beats",
+    "vendorMatch": "meat beats",
+    "enabled": true,
+    "homepageUrl": "https://meatbeats.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://meatbeats.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-agushardiman",
+    "vendor": "AgusHardiman.TV",
+    "vendorMatch": "agushardiman",
+    "enabled": true,
+    "homepageUrl": "https://www.agushardiman.tv/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.agushardiman.tv/",
+      "gmailQuery": ""
+    }
   }
 ]
