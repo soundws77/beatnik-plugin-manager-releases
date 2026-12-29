@@ -1,0 +1,6539 @@
+[
+  {
+    "name": "Tonalic",
+    "vendor": "Celemony",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-7",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Youlean Loudness Meter 2",
+    "vendor": "",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://youlean.co/youlean-loudness-meter/",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Waves StudioRack for OBS",
+    "vendor": "Waves",
+    "type": "VST2",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "ValhallaSupermassive",
+    "vendor": "Valhalla DSP",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-valhalla",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "TR5 White Channel",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 White 2A",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 VC-670",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 The Farm Stone Room",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 TEAC A-6100 MKII",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 TEAC A-3340S",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 TASCAM PORTA ONE",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 TASCAM 388",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Tape Machine 440",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Tape Machine 99",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Tape Machine 80",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Tape Machine 24",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Tape Echo",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Tape"
+    ]
+  },
+  {
+    "name": "TR5 Sunset Sound Studio Reverb",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Room"
+    ]
+  },
+  {
+    "name": "TR5 Suite",
+    "vendor": "",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "TR5 Stealth Limiter",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "TR5 Space Delay",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Saturator X",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Quad Limiter",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "TR5 Quad Image",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Precision Comp-Limiter",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "TR5 Opto Comp",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Compressor",
+      "Opto"
+    ]
+  },
+  {
+    "name": "TR5 One",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Mic Room",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Metering",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Master Match",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Master EQ-432",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Linear Phase EQ",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Leslie",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Rotary"
+    ]
+  },
+  {
+    "name": "TR5 Joe Chiccarelli Vocal Strip",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Fame Studio Reverb",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Room"
+    ]
+  },
+  {
+    "name": "TR5 EQual",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 EQP-1A",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 EQ-PG",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 EQ-PB",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 EQ-PA",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 EQ-81",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 EQ-73",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Dyna-Mu",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 CSR Room",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 CSR Plate",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Plate"
+    ]
+  },
+  {
+    "name": "TR5 CSR Inverse",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 CSR Hall",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Comprexxor",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Classic Multi Band Limiter",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "TR5 Classic EQ",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Classic Comp",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "TR5 Classic Clipper",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 British Channel",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "TR5 Brickwall Limiter",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "TR5 Black 76",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "synthv-studio-plugin-x64",
+    "vendor": "Dreamtonics",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-8",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "synthv-studio-araplugin-x64",
+    "vendor": "Dreamtonics",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-8",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Studio One 7",
+    "vendor": "PreSonus",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Studio One 6",
+    "vendor": "PreSonus",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Reaktor 6 FX",
+    "vendor": "",
+    "type": "VST2",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.native-instruments.com/en/products/komplete/synths/reaktor-6/",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Reaktor 6",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.native-instruments.com/en/products/komplete/synths/reaktor-6/",
+    "downloadUrl": "",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "Raum",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "NA Clon Minotaur",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "NA Cali Reverb",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MWaveShaper",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MWaveFolder",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MVibrato",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MUtility",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MTuner",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MTremolo",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MSpectralPan",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MSaturator",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MRingModulator",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MRecorder",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MRatioMB",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MRatio",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MPXiNativeReverb",
+    "vendor": "Harman International",
+    "type": "VST2",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MPhaser",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MOscillator",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MNotepad",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MNoiseGenerator",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MMetronome",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MLoudnessAnalyzer",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MFreqShifter",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MFreeformPhase",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MFlanger",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MEqualizer",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MDelay",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MConvolutionEZ",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MComb",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MCharmVerb",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MChannelMatrix",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MCenter",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MCCGenerator",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MBitFun",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MBandPass",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MAutoPitch",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "Pitch",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": [
+      "Vocal"
+    ]
+  },
+  {
+    "name": "MAnalyzer",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MAGC",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "iZOzoneImager2",
+    "vendor": "iZotope",
+    "type": "VST2",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.izotope.com/en/products/ozone.html",
+    "downloadUrl": "",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "iZNeutron4Elements",
+    "vendor": "iZotope",
+    "type": "VST2",
+    "category": "",
+    "managerName": "",
+    "productUrl": "https://www.izotope.com/en/products/neutron.html",
+    "downloadUrl": "",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Dub Stage Piano",
+    "vendor": "SoundFingers",
+    "type": "VST3",
+    "category": "Piano & Keys",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Crystalline",
+    "vendor": "Baby Audio",
+    "type": "VST3",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-baby-audio",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Bass Professor MK2.x64",
+    "vendor": "",
+    "type": "VST2",
+    "category": "",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "AMATERAS Transformer Saturator Free",
+    "vendor": "AMATERAS JAPAN",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-13",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "AMATERAS Transformer Saturator",
+    "vendor": "AMATERAS JAPAN",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-13",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Acon Digital Limit",
+    "vendor": "Acon Digital",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-9",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Addictive Keys",
+    "vendor": "XLN Audio",
+    "type": "VST2",
+    "category": "Piano & Keys",
+    "managerName": "",
+    "productUrl": "https://www.xlnaudio.com/products/addictive_keys",
+    "downloadUrl": "",
+    "vendorId": "vm-9",
+    "managerId": "pm-vm-9",
+    "tags": []
+  },
+  {
+    "name": "Ampire",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Guitar"
+    ]
+  },
+  {
+    "name": "AmpliTube 5",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/amplitube5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Guitar",
+      "Multi-FX",
+      "Tube"
+    ]
+  },
+  {
+    "name": "Analog Delay",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "AUGVR",
+    "vendor": "PhaseCvlt",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Autofilter",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "BACKS EQ",
+    "vendor": "NoiseAsh",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-noiseash",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Bassline",
+    "vendor": "AIR Music Technology",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "BASSROOM",
+    "vendor": "Mastering the Mix",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.masteringthemix.com/products/bassroom",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "BBC Symphony Orchestra",
+    "vendor": "Spitfire Audio",
+    "type": "VST3",
+    "category": "Orchestra & Brass",
+    "managerName": "",
+    "productUrl": "https://www.spitfireaudio.com/bbc-symphony-orchestra-discover",
+    "downloadUrl": "",
+    "vendorId": "vm-7",
+    "managerId": "pm-vm-7",
+    "tags": []
+  },
+  {
+    "name": "Beat Delay",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "BFD Player",
+    "vendor": "BFD Drums",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "",
+    "productUrl": "https://www.bfddrums.com/drum-software/bfd-player.html",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "BFD3",
+    "vendor": "BFD Drums",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "",
+    "productUrl": "https://www.bfddrums.com/drum-software/bfd3.html",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Binaural Pan",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Mixing",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Bitcrusher",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "BoomBlender Lite",
+    "vendor": "Quagliardi Pro Audio",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Busy Works Beats EQ 2",
+    "vendor": "Busy Works Beats",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "bx_blackdist2",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_bluechorus2",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_boom",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_cleansweep V2",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_distorange",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_greenscreamer",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_masterdesk Classic",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_megasingle",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_metal2",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_meter",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_opto",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_opto Pedal",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_rockrack V3",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_rockrack V3 Player",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_shredspread",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_solo",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_subfilter",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_tuner",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "bx_yellowdrive",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "Channel Strip",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Preamp"
+    ]
+  },
+  {
+    "name": "Chorus",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Cinematic Lights",
+    "vendor": "Fender",
+    "type": "PreSonus",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-fender",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "CLA 3A",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.waves.com/plugins/cla-3a-compressor-limiter",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "CLA Bass",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Mixing",
+    "managerName": "",
+    "productUrl": "https://www.waves.com/plugins/cla-bass",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Compressor",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "Console Shaper",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Mixing",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Curves Resolve",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "De-Esser",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "DeeSpeaker",
+    "vendor": "DOTEC-AUDIO",
+    "type": "VST3",
+    "category": "Spatial",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-15",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Digital Synsations Vol. 1",
+    "vendor": "UVI",
+    "type": "UVI Player",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-6",
+    "managerId": "pm-vm-6",
+    "tags": []
+  },
+  {
+    "name": "Dual Pan",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Mixing",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Dub Stage Plano",
+    "vendor": "SoundFingers",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Dub-SPL4",
+    "vendor": "SoundFingers",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "ECHO LAYER",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "EffeTune Mixwright",
+    "vendor": "Frieve",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": [
+      "Mixing"
+    ]
+  },
+  {
+    "name": "elysia niveau filter",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "Expander",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Mixing"
+    ]
+  },
+  {
+    "name": "Fat Channel",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Mixing"
+    ]
+  },
+  {
+    "name": "Flanger",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Mixing"
+    ]
+  },
+  {
+    "name": "Frontier",
+    "vendor": "D16 Group",
+    "type": "VST3 / VST2",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-d16",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Gate",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Dynamics",
+      "Delay"
+    ]
+  },
+  {
+    "name": "Groove Delay",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "H-Comp",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.waves.com/plugins/h-comp-hybrid-compressor",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "H-Delay",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.waves.com/plugins/h-delay-hybrid-delay",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Holding Hands",
+    "vendor": "Tumt Plugins",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "IDX Intelligent Dynamics",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "LIVE Intelligent Dynamics",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Impact",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Drums",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "IR Maker",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Utility"
+    ]
+  },
+  {
+    "name": "Jeesonic EQ Pro",
+    "vendor": "Jeesonic",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "kjb_Luftikus_x64",
+    "vendor": "ikjb",
+    "type": "VST2",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://github.com/lkjb/Luftikus",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Kontakt 7",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "https://www.native-instruments.com/en/products/komplete/samplers/kontakt-8/",
+    "downloadUrl": "",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "Kontakt 8",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "https://www.native-instruments.com/en/products/komplete/samplers/kontakt-8/",
+    "downloadUrl": "",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "Kramer HLS",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "L4 Ultramaximizer",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.waves.com/plugins/l4-ultramaximizer",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "LDC2 Compander",
+    "vendor": "Audiority",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Lead Architect",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Level Meter",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Analysis"
+    ]
+  },
+  {
+    "name": "Limiter",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "Maag EQ2",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "Mai Tai",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Master Keys",
+    "vendor": "Boz Digital Labs",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MaxxVolume",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Melodyne",
+    "vendor": "Celemony",
+    "type": "VST3",
+    "category": "Pitch",
+    "managerName": "",
+    "productUrl": "https://www.celemony.com/en/melodyne/what-is-melodyne",
+    "downloadUrl": "",
+    "vendorId": "ov-7",
+    "managerId": "",
+    "tags": [
+      "Vocal"
+    ]
+  },
+  {
+    "name": "Metering Cockpit",
+    "vendor": "Jeesonic",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Micro Keys",
+    "vendor": "Meat Beats",
+    "type": "VST2",
+    "category": "Piano & Keys",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Micro Piano",
+    "vendor": "Meat Beats",
+    "type": "VST2",
+    "category": "Piano & Keys",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Mixtool",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Mixverb",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Mojito",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Model D",
+    "vendor": "UVI",
+    "type": "UVI Player",
+    "category": "Piano & Keys",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-6",
+    "managerId": "pm-vm-6",
+    "tags": []
+  },
+  {
+    "name": "Model N Channel",
+    "vendor": "VoosteQ",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-14",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MODO DRUM",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/mododrum/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "MONSTER Sax v1",
+    "vendor": "AgusHardiman.TV",
+    "type": "VST3",
+    "category": "Orchestra & Brass",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Motion Harmonic",
+    "vendor": "Excite Audio",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Movement",
+    "vendor": "Output",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-output",
+    "managerId": "pm-ve-output",
+    "tags": [
+      "Rhythm"
+    ]
+  },
+  {
+    "name": "MPXNativeReverb",
+    "vendor": "Lexicon",
+    "type": "VST2",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MT-PowerDrumKit",
+    "vendor": "MANDA AUDIO",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "NA 808",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": [
+      "Distortion",
+      "Dynamics",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "NA Analog Pack",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": [
+      "Distortion",
+      "Dynamics",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "NA Big Stuff",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": [
+      "Distortion",
+      "Dynamics",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "NA Black",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": [
+      "Distortion",
+      "Dynamics",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "NA Call Reverb",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "NA Cleri Minotaur",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": [
+      "Distortion",
+      "Dynamics",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "NA Crunck V2",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": [
+      "Distortion",
+      "Dynamics",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "NA Tuner",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": [
+      "Distortion",
+      "Dynamics",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "NA Wah",
+    "vendor": "Nembrini Audio",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-nembrini",
+    "managerId": "",
+    "tags": [
+      "Distortion",
+      "Dynamics",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "Natural Winds",
+    "vendor": "Lijas Virtual Sampler",
+    "type": "VST3",
+    "category": "Orchestra & Brass",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Nectar 3 Elements",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Mastering",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": [
+      "Mixing",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Neutron 4 Elements",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Mastering",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": [
+      "Mixing",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Ozone 11 Equalizer",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Ozone Imager 2",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Mastering",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": [
+      "Mixing",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Noctua by Venus Theory",
+    "vendor": "UVI",
+    "type": "UVI Player",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-6",
+    "managerId": "pm-vm-6",
+    "tags": [
+      "Synth"
+    ]
+  },
+  {
+    "name": "Open AIR",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Pedalboard",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Phase Meter",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Phaser",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Pipeline",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Presence",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Pro EQ",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RedlightDist",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "EQ"
+    ]
+  },
+  {
+    "name": "PuigTec EQP1A",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "PuigTec MEQ5",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "REmatrix Player",
+    "vendor": "Overloud",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-overloud",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Replika",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "RF-2A",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-1B",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-16VU",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-76",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-67",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-DISS",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-BUS",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-73",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-55A",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-56",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-EQ1-A",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-MQ-5",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-750",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-E",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-738",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-A80",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-AT12",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-201",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-224",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RF-480R",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Room Reverb",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Room"
+    ]
+  },
+  {
+    "name": "Rotor",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "SampleOne",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Reverb",
+      "Modulation"
+    ]
+  },
+  {
+    "name": "SampleTank 4",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "Saturation Knob",
+    "vendor": "Softube",
+    "type": "VST3 / VST2",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-8",
+    "managerId": "pm-vm-8",
+    "tags": [
+      "Saturation"
+    ]
+  },
+  {
+    "name": "Scaler 2",
+    "vendor": "Plugin Boutique",
+    "type": "VST3",
+    "category": "Utility",
+    "managerName": "",
+    "productUrl": "https://www.scalermusic.com/",
+    "downloadUrl": "",
+    "vendorId": "ov-5",
+    "managerId": "",
+    "tags": [
+      "Generator"
+    ]
+  },
+  {
+    "name": "Scaler Audio 2",
+    "vendor": "Plugin Boutique",
+    "type": "VST3",
+    "category": "Utility",
+    "managerName": "",
+    "productUrl": "https://www.scalermusic.com/",
+    "downloadUrl": "",
+    "vendorId": "ov-5",
+    "managerId": "",
+    "tags": [
+      "Generator"
+    ]
+  },
+  {
+    "name": "Scaler Detector",
+    "vendor": "Scaler Music",
+    "type": "VST3",
+    "category": "Utility",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-4",
+    "managerId": "",
+    "tags": [
+      "Generator"
+    ]
+  },
+  {
+    "name": "Scaler Detector Audio",
+    "vendor": "Scaler Music",
+    "type": "VST3",
+    "category": "Utility",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-4",
+    "managerId": "",
+    "tags": [
+      "Generator"
+    ]
+  },
+  {
+    "name": "Schoeps Double MS",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Spatial",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": []
+  },
+  {
+    "name": "Scope",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Utility"
+    ]
+  },
+  {
+    "name": "Spectrum Meter",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Utility"
+    ]
+  },
+  {
+    "name": "Splitter",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Utility"
+    ]
+  },
+  {
+    "name": "SDRR2tube",
+    "vendor": "Klanghelm",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-11",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "sforzando",
+    "vendor": "Plogue Art et Technologie, Inc",
+    "type": "VST3 / CLAP / VST2",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Sibilance",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Silk Vocal",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "SSLComp",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "SparkVerb",
+    "vendor": "UVI",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-6",
+    "managerId": "pm-vm-6",
+    "tags": []
+  },
+  {
+    "name": "SPL Attacker Plus",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": [
+      "Dynamics",
+      "EQ"
+    ]
+  },
+  {
+    "name": "SPL Free Ranger",
+    "vendor": "Plugin Alliance",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-5",
+    "managerId": "pm-vm-5",
+    "tags": [
+      "Dynamics",
+      "EQ"
+    ]
+  },
+  {
+    "name": "StudioVerse Audio Effects",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Sub Zero Bass",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Synth",
+      "Delay"
+    ]
+  },
+  {
+    "name": "Surround Delay",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Tone Generator",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Synth",
+      "Delay"
+    ]
+  },
+  {
+    "name": "Vocoder",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Synth",
+      "Delay"
+    ]
+  },
+  {
+    "name": "VU Meter",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Synth",
+      "Delay"
+    ]
+  },
+  {
+    "name": "X-Trem",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Synth",
+      "Delay"
+    ]
+  },
+  {
+    "name": "Synthesizer V Studio ARA Plugin",
+    "vendor": "Dreamtonics",
+    "type": "VST3",
+    "category": "Vocal Synth",
+    "managerName": "",
+    "productUrl": "https://dreamtonics.com/synthesizerv/",
+    "downloadUrl": "",
+    "vendorId": "ov-8",
+    "managerId": "",
+    "tags": [
+      "Vocal"
+    ]
+  },
+  {
+    "name": "Synthesizer V Studio Plugin",
+    "vendor": "Dreamtonics",
+    "type": "VST3",
+    "category": "Vocal Synth",
+    "managerName": "",
+    "productUrl": "https://dreamtonics.com/synthesizerv/",
+    "downloadUrl": "",
+    "vendorId": "ov-8",
+    "managerId": "",
+    "tags": [
+      "Vocal"
+    ]
+  },
+  {
+    "name": "Tape Chorus",
+    "vendor": "UVI",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-6",
+    "managerId": "pm-vm-6",
+    "tags": []
+  },
+  {
+    "name": "Tape Color",
+    "vendor": "UVI",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-6",
+    "managerId": "pm-vm-6",
+    "tags": []
+  },
+  {
+    "name": "Tape Delay",
+    "vendor": "UVI",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-6",
+    "managerId": "pm-vm-6",
+    "tags": [
+      "Tape"
+    ]
+  },
+  {
+    "name": "Tape Flanger",
+    "vendor": "UVI",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-6",
+    "managerId": "pm-vm-6",
+    "tags": []
+  },
+  {
+    "name": "Tilt EQ",
+    "vendor": "Techivation",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Tonalis ARA",
+    "vendor": "Celemony",
+    "type": "VST3",
+    "category": "Pitch",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-7",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Tonalis Instrument",
+    "vendor": "Celemony",
+    "type": "VST3",
+    "category": "Pitch",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-7",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "TONEX",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tonex/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Guitar",
+      "Multi-FX"
+    ]
+  },
+  {
+    "name": "TR5 Bus Compressor",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Compressor",
+      "Bus"
+    ]
+  },
+  {
+    "name": "TR5 De Esser",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Dynamics",
+      "EQ",
+      "Reverb",
+      "Delay"
+    ]
+  },
+  {
+    "name": "TR5 Quad Compressor",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "Transformer Saturator - AMATERAS",
+    "vendor": "AMATERAS JAPAN",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-13",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Transformer Saturator Free - AMATERAS",
+    "vendor": "AMATERAS JAPAN",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-13",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Tricomp",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Analysis"
+    ]
+  },
+  {
+    "name": "Tuner",
+    "vendor": "PreSonus",
+    "type": "PreSonus",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.presonus.com/pages/studio-one-pro",
+    "downloadUrl": "",
+    "vendorId": "ov-1",
+    "managerId": "",
+    "tags": [
+      "Analysis"
+    ]
+  },
+  {
+    "name": "UADx 1176 LN",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Compressor",
+      "FET"
+    ]
+  },
+  {
+    "name": "UADx 610-A",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Preamp",
+      "Tube"
+    ]
+  },
+  {
+    "name": "UADx 610-B",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Preamp",
+      "Tube"
+    ]
+  },
+  {
+    "name": "UADx Capitol Mastering Compressor",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Compressor",
+      "Bus"
+    ]
+  },
+  {
+    "name": "UADx Century Tube Channel Strip",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Preamp",
+      "Tube"
+    ]
+  },
+  {
+    "name": "UADx Dream 65",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Guitar",
+      "Tube"
+    ]
+  },
+  {
+    "name": "UADx Fairchild 660",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Compressor",
+      "Tube"
+    ]
+  },
+  {
+    "name": "UADx Fairchild 670",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Compressor",
+      "Tube"
+    ]
+  },
+  {
+    "name": "UADx Galaxy Tape Echo",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Tape"
+    ]
+  },
+  {
+    "name": "UADx Helios Type 69",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Preamp"
+    ]
+  },
+  {
+    "name": "UADx Hitsville Reverb",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": []
+  },
+  {
+    "name": "UADx LA-2A",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Compressor",
+      "Opto"
+    ]
+  },
+  {
+    "name": "UADx Lexicon 224",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Analog Modeling"
+    ]
+  },
+  {
+    "name": "UADx Manley Massive Passive EQ",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Tube"
+    ]
+  },
+  {
+    "name": "UADx Manley Massive Passive Mastering",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Mastering",
+      "Tube"
+    ]
+  },
+  {
+    "name": "UADx Oxide Tape Recorder",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Tape"
+    ]
+  },
+  {
+    "name": "UADx PolyMAX Synth",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": []
+  },
+  {
+    "name": "UADx Pure Plate Reverb",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Plate"
+    ]
+  },
+  {
+    "name": "UADx Showtime 64 Tube Amp",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Guitar",
+      "Tube"
+    ]
+  },
+  {
+    "name": "UADx Sound City Studios",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Room"
+    ]
+  },
+  {
+    "name": "UADx SSL G Bus Compressor",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Compressor",
+      "Bus"
+    ]
+  },
+  {
+    "name": "UADx Vibe Analog Machines Essentials",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Saturation"
+    ]
+  },
+  {
+    "name": "UVI Player (旧UVI Workstation)",
+    "vendor": "UVI",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-6",
+    "managerId": "pm-vm-6",
+    "tags": []
+  },
+  {
+    "name": "VCA Compressor",
+    "vendor": "Softube",
+    "type": "VST3 / VST2",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-8",
+    "managerId": "pm-vm-8",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "VComp",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": [
+      "Dynamics",
+      "EQ"
+    ]
+  },
+  {
+    "name": "VEQ4",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": [
+      "Dynamics",
+      "EQ"
+    ]
+  },
+  {
+    "name": "Vital",
+    "vendor": "Vital Audio",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-12",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Vocal Doubler",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Vocal Rider",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Mixing",
+    "managerName": "",
+    "productUrl": "https://www.waves.com/plugins/vocal-rider",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Paradise Guitar Studio",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://www.uaudio.com/uad-plugins.html",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Guitar",
+      "Multi-FX"
+    ]
+  },
+  {
+    "name": "Cooper Time Cube Delay",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.uaudio.com/uad-plugins/delay-modulation/cooper-time-cube.html",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": []
+  },
+  {
+    "name": "Rogue Pre Focus",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Miroslav Philharmonik 2",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Orchestra & Brass",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/philharmonik2/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "LA-6176 Signature Channel Strip",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "",
+    "productUrl": "https://www.uaudio.com/uad-plugins/channel-strips/la-6176-signature-channel-strip.html",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Preamp"
+    ]
+  },
+  {
+    "name": "Brigade",
+    "vendor": "Karanyi Sounds",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Curves AQ",
+    "vendor": "Waves",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-1",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Paradise Guitar Studio 2",
+    "vendor": "Universal Audio",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://www.uaudio.com/uad-plugins.html",
+    "downloadUrl": "",
+    "vendorId": "vm-4",
+    "managerId": "pm-vm-4",
+    "tags": [
+      "Guitar",
+      "Multi-FX"
+    ]
+  },
+  {
+    "name": "Phixer",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "Mixing",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Spatial EQ",
+    "vendor": "RiverFlux Audio",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-3",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Fender Studio Pro 8",
+    "vendor": "Fender",
+    "type": "(Native) / DAW",
+    "category": "DAW",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-fender",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Session Horns",
+    "vendor": "Native Instruments",
+    "type": "Kontakt 8",
+    "category": "Orchestra & Brass",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "MAutopanMB",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "ReSing SE",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Vocal Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Vocal"
+    ]
+  },
+  {
+    "name": "MResonanceKiller",
+    "vendor": "MeldaProduction",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-10",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "QUASAR-106",
+    "vendor": "MNTRA Instruments",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ve-mntra",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "AmpliTube 5 (通常版)",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/amplitube5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Guitar",
+      "Multi-FX",
+      "Tube"
+    ]
+  },
+  {
+    "name": "TOTAL VI MAX 2",
+    "vendor": "IK Multimedia",
+    "type": "",
+    "category": "Orchestra & Brass",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "MODO BASS 2",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Bass",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/modobass2/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Physical Modeling"
+    ]
+  },
+  {
+    "name": "MODO DRUM 1.5",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/mododrum/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "Pianoverse MAX",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Piano & Keys",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "Hammond B-3X",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Piano & Keys",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "SampleTank 4 MAX",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "Syntronik 2 CS",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": []
+  },
+  {
+    "name": "AmpliTube Leslie",
+    "vendor": "IK Multimedia",
+    "type": "AmpliTube 5",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Rotary"
+    ]
+  },
+  {
+    "name": "T-RackS Leslie",
+    "vendor": "IK Multimedia",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "https://www.ikmultimedia.com/products/tr5/",
+    "downloadUrl": "",
+    "vendorId": "vm-2",
+    "managerId": "pm-vm-2",
+    "tags": [
+      "Rotary"
+    ]
+  },
+  {
+    "name": "Reaktor Prism",
+    "vendor": "Native Instruments",
+    "type": "Reaktor 6",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "JUNO-60 CHORUS",
+    "vendor": "Cherry Audio",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "",
+    "downloadUrl": "",
+    "vendorId": "ov-6",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "FabFilter Pro-Q 3",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/pro-q-3-equalizer-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "FabFilter Pro-Q 4",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/pro-q-4-equalizer-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "FabFilter Pro-L 2",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/pro-l-2-limiter-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "FabFilter Pro-C 2",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/pro-c-2-compressor-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "FabFilter Pro-MB",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/pro-mb-multiband-compressor-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "FabFilter Pro-R 2",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/pro-r-2-reverb-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "FabFilter Pro-DS",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/pro-ds-de-esser-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": [
+      "De-Esser",
+      "Vocal"
+    ]
+  },
+  {
+    "name": "FabFilter Pro-G",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/pro-g-gate-expander-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": [
+      "Gate"
+    ]
+  },
+  {
+    "name": "FabFilter Saturn 2",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/saturn-2-saturation-distortion-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": [
+      "Saturation"
+    ]
+  },
+  {
+    "name": "FabFilter Timeless 3",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/timeless-3-delay-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "FabFilter Volcano 3",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Filter",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/volcano-3-filter-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "FabFilter Twin 3",
+    "vendor": "FabFilter",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.fabfilter.com/products/twin-3-synthesizer-plug-in",
+    "downloadUrl": "https://www.fabfilter.com/download",
+    "vendorId": "ve-fabfilter",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "ValhallaVintageVerb",
+    "vendor": "Valhalla DSP",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/",
+    "downloadUrl": "https://valhalladsp.com/my-account/",
+    "vendorId": "ve-valhalla",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "ValhallaRoom",
+    "vendor": "Valhalla DSP",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://valhalladsp.com/shop/reverb/valhalla-room/",
+    "downloadUrl": "https://valhalladsp.com/my-account/",
+    "vendorId": "ve-valhalla",
+    "managerId": "",
+    "tags": [
+      "Room"
+    ]
+  },
+  {
+    "name": "ValhallaPlate",
+    "vendor": "Valhalla DSP",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://valhalladsp.com/shop/reverb/valhalla-plate/",
+    "downloadUrl": "https://valhalladsp.com/my-account/",
+    "vendorId": "ve-valhalla",
+    "managerId": "",
+    "tags": [
+      "Plate"
+    ]
+  },
+  {
+    "name": "ValhallaShimmer",
+    "vendor": "Valhalla DSP",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://valhalladsp.com/shop/reverb/valhalla-shimmer/",
+    "downloadUrl": "https://valhalladsp.com/my-account/",
+    "vendorId": "ve-valhalla",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "ValhallaDelay",
+    "vendor": "Valhalla DSP",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://valhalladsp.com/shop/delay/valhalladelay/",
+    "downloadUrl": "https://valhalladsp.com/my-account/",
+    "vendorId": "ve-valhalla",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "ValhallaFreqEcho",
+    "vendor": "Valhalla DSP",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://valhalladsp.com/shop/delay/valhalla-freq-echo/",
+    "downloadUrl": "https://valhalladsp.com/shop/delay/valhalla-freq-echo/",
+    "vendorId": "ve-valhalla",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Decapitator",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/decapitator/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": [
+      "Saturation"
+    ]
+  },
+  {
+    "name": "EchoBoy",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/echoboy/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Little AlterBoy",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Vocal",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/little-alterboy/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "MicroShift",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/microshift/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Effect Rack",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/effect-rack/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "SuperPlate",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/superplate/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": [
+      "Plate"
+    ]
+  },
+  {
+    "name": "Little Plate",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/little-plate/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": [
+      "Plate"
+    ]
+  },
+  {
+    "name": "Radiator",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/radiator/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": [
+      "Saturation"
+    ]
+  },
+  {
+    "name": "PanMan",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/panman/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Crystallizer",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/crystallizer/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": [
+      "Pitch",
+      "Delay"
+    ]
+  },
+  {
+    "name": "FilterFreak",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Filter",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/filterfreak/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Devil-Loc Deluxe",
+    "vendor": "Soundtoys",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.soundtoys.com/product/devil-loc-deluxe/",
+    "downloadUrl": "https://www.soundtoys.com/downloads/",
+    "vendorId": "ve-soundtoys",
+    "managerId": "",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "Serum",
+    "vendor": "Xfer Records",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://xferrecords.com/products/serum",
+    "downloadUrl": "https://xferrecords.com/my_account",
+    "vendorId": "ve-xfer",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Serum 2",
+    "vendor": "Xfer Records",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://xferrecords.com/products/serum-2",
+    "downloadUrl": "https://xferrecords.com/my_account",
+    "vendorId": "ve-xfer",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "OTT",
+    "vendor": "Xfer Records",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://xferrecords.com/freeware",
+    "downloadUrl": "https://xferrecords.com/freeware",
+    "vendorId": "ve-xfer",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "LFOTool",
+    "vendor": "Xfer Records",
+    "type": "VST3",
+    "category": "Modulation",
+    "managerName": "",
+    "productUrl": "https://xferrecords.com/products/lfo-tool",
+    "downloadUrl": "https://xferrecords.com/my_account",
+    "vendorId": "ve-xfer",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Cthulhu",
+    "vendor": "Xfer Records",
+    "type": "VST3",
+    "category": "MIDI",
+    "managerName": "",
+    "productUrl": "https://xferrecords.com/products/cthulhu",
+    "downloadUrl": "https://xferrecords.com/my_account",
+    "vendorId": "ve-xfer",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "soothe2",
+    "vendor": "oeksound",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://oeksound.com/plugins/soothe2/",
+    "downloadUrl": "https://oeksound.com/downloads/",
+    "vendorId": "ve-oeksound",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "spiff",
+    "vendor": "oeksound",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://oeksound.com/plugins/spiff/",
+    "downloadUrl": "https://oeksound.com/downloads/",
+    "vendorId": "ve-oeksound",
+    "managerId": "",
+    "tags": [
+      "Transient"
+    ]
+  },
+  {
+    "name": "bloom",
+    "vendor": "oeksound",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://oeksound.com/plugins/bloom/",
+    "downloadUrl": "https://oeksound.com/downloads/",
+    "vendorId": "ve-oeksound",
+    "managerId": "",
+    "tags": [
+      "Tone Shaper"
+    ]
+  },
+  {
+    "name": "Diva",
+    "vendor": "u-he",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://u-he.com/products/diva/",
+    "downloadUrl": "https://u-he.com/downloads/",
+    "vendorId": "ve-uhe",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Repro-1",
+    "vendor": "u-he",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://u-he.com/products/repro/",
+    "downloadUrl": "https://u-he.com/downloads/",
+    "vendorId": "ve-uhe",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Repro-5",
+    "vendor": "u-he",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://u-he.com/products/repro/",
+    "downloadUrl": "https://u-he.com/downloads/",
+    "vendorId": "ve-uhe",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Hive 2",
+    "vendor": "u-he",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://u-he.com/products/hive/",
+    "downloadUrl": "https://u-he.com/downloads/",
+    "vendorId": "ve-uhe",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Zebra2",
+    "vendor": "u-he",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://u-he.com/products/zebra-legacy/",
+    "downloadUrl": "https://u-he.com/downloads/",
+    "vendorId": "ve-uhe",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "TyrellN6",
+    "vendor": "u-he",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://u-he.com/products/tyrelln6/",
+    "downloadUrl": "https://u-he.com/downloads/",
+    "vendorId": "ve-uhe",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Satin",
+    "vendor": "u-he",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://u-he.com/products/satin/",
+    "downloadUrl": "https://u-he.com/downloads/",
+    "vendorId": "ve-uhe",
+    "managerId": "",
+    "tags": [
+      "Tape"
+    ]
+  },
+  {
+    "name": "Presswerk",
+    "vendor": "u-he",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://u-he.com/products/presswerk/",
+    "downloadUrl": "https://u-he.com/downloads/",
+    "vendorId": "ve-uhe",
+    "managerId": "",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "Omnisphere",
+    "vendor": "Spectrasonics",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.spectrasonics.net/products/omnisphere/",
+    "downloadUrl": "https://auth.spectrasonics.net/",
+    "vendorId": "ve-spectrasonics",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Keyscape",
+    "vendor": "Spectrasonics",
+    "type": "VST3",
+    "category": "Piano & Keys",
+    "managerName": "",
+    "productUrl": "https://www.spectrasonics.net/products/keyscape/",
+    "downloadUrl": "https://auth.spectrasonics.net/",
+    "vendorId": "ve-spectrasonics",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Trilian",
+    "vendor": "Spectrasonics",
+    "type": "VST3",
+    "category": "Bass",
+    "managerName": "",
+    "productUrl": "https://www.spectrasonics.net/products/trilian/",
+    "downloadUrl": "https://auth.spectrasonics.net/",
+    "vendorId": "ve-spectrasonics",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Stylus RMX",
+    "vendor": "Spectrasonics",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "",
+    "productUrl": "https://www.spectrasonics.net/products/stylusrmx.php",
+    "downloadUrl": "https://auth.spectrasonics.net/",
+    "vendorId": "ve-spectrasonics",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Superior Drummer 3",
+    "vendor": "Toontrack",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "Toontrack Product Manager",
+    "productUrl": "https://www.toontrack.com/product/superior-drummer-3/",
+    "downloadUrl": "https://www.toontrack.com/product-manager/",
+    "vendorId": "ve-toontrack",
+    "managerId": "pm-ve-toontrack",
+    "tags": []
+  },
+  {
+    "name": "EZdrummer 3",
+    "vendor": "Toontrack",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "Toontrack Product Manager",
+    "productUrl": "https://www.toontrack.com/product/ezdrummer-3/",
+    "downloadUrl": "https://www.toontrack.com/product-manager/",
+    "vendorId": "ve-toontrack",
+    "managerId": "pm-ve-toontrack",
+    "tags": []
+  },
+  {
+    "name": "EZbass",
+    "vendor": "Toontrack",
+    "type": "VST3",
+    "category": "Bass",
+    "managerName": "Toontrack Product Manager",
+    "productUrl": "https://www.toontrack.com/product/ezbass/",
+    "downloadUrl": "https://www.toontrack.com/product-manager/",
+    "vendorId": "ve-toontrack",
+    "managerId": "pm-ve-toontrack",
+    "tags": []
+  },
+  {
+    "name": "EZkeys 2",
+    "vendor": "Toontrack",
+    "type": "VST3",
+    "category": "Piano & Keys",
+    "managerName": "Toontrack Product Manager",
+    "productUrl": "https://www.toontrack.com/product/ezkeys-2/",
+    "downloadUrl": "https://www.toontrack.com/product-manager/",
+    "vendorId": "ve-toontrack",
+    "managerId": "pm-ve-toontrack",
+    "tags": []
+  },
+  {
+    "name": "EZmix 3",
+    "vendor": "Toontrack",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "Toontrack Product Manager",
+    "productUrl": "https://www.toontrack.com/product/ezmix-3/",
+    "downloadUrl": "https://www.toontrack.com/product-manager/",
+    "vendorId": "ve-toontrack",
+    "managerId": "pm-ve-toontrack",
+    "tags": []
+  },
+  {
+    "name": "Pigments",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-instruments/pigments/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": []
+  },
+  {
+    "name": "Analog Lab V",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-instruments/analoglab/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": []
+  },
+  {
+    "name": "Analog Lab Pro",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-instruments/analoglab/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": []
+  },
+  {
+    "name": "Rev PLATE-140",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-effects/rev-plate-140/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": [
+      "Plate"
+    ]
+  },
+  {
+    "name": "Delay TAPE-201",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-effects/delay-tape-201/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": [
+      "Tape"
+    ]
+  },
+  {
+    "name": "Dist COLDFIRE",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-effects/dist-coldfire/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": []
+  },
+  {
+    "name": "Tape MELLO-FI",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-effects/tape-mello-fi/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": [
+      "Lo-Fi"
+    ]
+  },
+  {
+    "name": "Mini V4",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-instruments/mini-v/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": []
+  },
+  {
+    "name": "Prophet-5 V",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-instruments/prophet-5-v/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": []
+  },
+  {
+    "name": "Jup-8 V4",
+    "vendor": "Arturia",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "Arturia Software Center",
+    "productUrl": "https://www.arturia.com/products/software-instruments/jup-8-v/overview",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "vendorId": "vm-12",
+    "managerId": "pm-vm-12",
+    "tags": []
+  },
+  {
+    "name": "Archetype Plini X",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/archetype-plini",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Guitar"
+    ]
+  },
+  {
+    "name": "Archetype Nolly X",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/archetype-nolly",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Guitar"
+    ]
+  },
+  {
+    "name": "Archetype Gojira X",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/archetype-gojira",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Guitar"
+    ]
+  },
+  {
+    "name": "Archetype Cory Wong X",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/archetype-cory-wong",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Guitar"
+    ]
+  },
+  {
+    "name": "Archetype Tim Henson X",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/archetype-tim-henson",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Guitar"
+    ]
+  },
+  {
+    "name": "Archetype Petrucci X",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/archetype-petrucci",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Guitar"
+    ]
+  },
+  {
+    "name": "Archetype Mateo Mancuso",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/archetype-mateo-mancuso",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Guitar"
+    ]
+  },
+  {
+    "name": "Parallax X",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/parallax",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Bass"
+    ]
+  },
+  {
+    "name": "Darkglass Ultra",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/darkglass-ultra",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Bass"
+    ]
+  },
+  {
+    "name": "Soldano SLO-100 X",
+    "vendor": "Neural DSP",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "",
+    "productUrl": "https://neuraldsp.com/plugins/soldano-slo-100",
+    "downloadUrl": "https://neuraldsp.com/downloads",
+    "vendorId": "ve-neural-dsp",
+    "managerId": "",
+    "tags": [
+      "Guitar"
+    ]
+  },
+  {
+    "name": "ShaperBox 3",
+    "vendor": "Cableguys",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.cableguys.com/shaperbox",
+    "downloadUrl": "https://www.cableguys.com/login.html",
+    "vendorId": "ve-cableguys",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Kickstart 2",
+    "vendor": "Cableguys",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.cableguys.com/kickstart",
+    "downloadUrl": "https://www.cableguys.com/login.html",
+    "vendorId": "ve-cableguys",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "HalfTime",
+    "vendor": "Cableguys",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.cableguys.com/halftime",
+    "downloadUrl": "https://www.cableguys.com/login.html",
+    "vendorId": "ve-cableguys",
+    "managerId": "",
+    "tags": [
+      "Creative"
+    ]
+  },
+  {
+    "name": "Virtual Mix Rack",
+    "vendor": "Slate Digital",
+    "type": "VST3",
+    "category": "Channel Strip",
+    "managerName": "Slate Digital Connect",
+    "productUrl": "https://slatedigital.com/virtual-mix-rack/",
+    "downloadUrl": "https://slatedigital.com/connect/",
+    "vendorId": "ve-slate-digital",
+    "managerId": "pm-ve-slate-digital",
+    "tags": []
+  },
+  {
+    "name": "Fresh Air",
+    "vendor": "Slate Digital",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "Slate Digital Connect",
+    "productUrl": "https://slatedigital.com/fresh-air/",
+    "downloadUrl": "https://slatedigital.com/connect/",
+    "vendorId": "ve-slate-digital",
+    "managerId": "pm-ve-slate-digital",
+    "tags": [
+      "Exciter"
+    ]
+  },
+  {
+    "name": "Trigger 2",
+    "vendor": "Slate Digital",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "Slate Digital Connect",
+    "productUrl": "https://slatedigital.com/trigger-2-platinum/",
+    "downloadUrl": "https://slatedigital.com/connect/",
+    "vendorId": "ve-slate-digital",
+    "managerId": "pm-ve-slate-digital",
+    "tags": []
+  },
+  {
+    "name": "Virtual Tape Machines",
+    "vendor": "Slate Digital",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "Slate Digital Connect",
+    "productUrl": "https://slatedigital.com/virtual-tape-machines/",
+    "downloadUrl": "https://slatedigital.com/connect/",
+    "vendorId": "ve-slate-digital",
+    "managerId": "pm-ve-slate-digital",
+    "tags": [
+      "Tape"
+    ]
+  },
+  {
+    "name": "Infinity EQ",
+    "vendor": "Slate Digital",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "Slate Digital Connect",
+    "productUrl": "https://slatedigital.com/infinity-eq/",
+    "downloadUrl": "https://slatedigital.com/connect/",
+    "vendorId": "ve-slate-digital",
+    "managerId": "pm-ve-slate-digital",
+    "tags": []
+  },
+  {
+    "name": "TDR Nova",
+    "vendor": "Tokyo Dawn Labs",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.tokyodawn.net/tdr-nova/",
+    "downloadUrl": "https://www.tokyodawn.net/tdr-nova/",
+    "vendorId": "ve-tdr",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "TDR Kotelnikov",
+    "vendor": "Tokyo Dawn Labs",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.tokyodawn.net/tdr-kotelnikov/",
+    "downloadUrl": "https://www.tokyodawn.net/tdr-kotelnikov/",
+    "vendorId": "ve-tdr",
+    "managerId": "",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "TDR Molotok",
+    "vendor": "Tokyo Dawn Labs",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.tokyodawn.net/tdr-molotok/",
+    "downloadUrl": "https://www.tokyodawn.net/tdr-molotok/",
+    "vendorId": "ve-tdr",
+    "managerId": "",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "TDR Prism",
+    "vendor": "Tokyo Dawn Labs",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "https://www.tokyodawn.net/tdr-prism/",
+    "downloadUrl": "https://www.tokyodawn.net/tdr-prism/",
+    "vendorId": "ve-tdr",
+    "managerId": "",
+    "tags": [
+      "Metering"
+    ]
+  },
+  {
+    "name": "TDR Limiter 6 GE",
+    "vendor": "Tokyo Dawn Labs",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.tokyodawn.net/tdr-limiter6-ge/",
+    "downloadUrl": "https://www.tokyodawn.net/tokyo-dawn-labs/",
+    "vendorId": "ve-tdr",
+    "managerId": "",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "SPAN",
+    "vendor": "Voxengo",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "https://www.voxengo.com/product/span/",
+    "downloadUrl": "https://www.voxengo.com/product/span/",
+    "vendorId": "ve-voxengo",
+    "managerId": "",
+    "tags": [
+      "Metering"
+    ]
+  },
+  {
+    "name": "Correlometer",
+    "vendor": "Voxengo",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "https://www.voxengo.com/product/correlometer/",
+    "downloadUrl": "https://www.voxengo.com/product/correlometer/",
+    "vendorId": "ve-voxengo",
+    "managerId": "",
+    "tags": [
+      "Metering"
+    ]
+  },
+  {
+    "name": "MSED",
+    "vendor": "Voxengo",
+    "type": "VST3",
+    "category": "Utility",
+    "managerName": "",
+    "productUrl": "https://www.voxengo.com/product/msed/",
+    "downloadUrl": "https://www.voxengo.com/product/msed/",
+    "vendorId": "ve-voxengo",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Auto-Tune Pro",
+    "vendor": "Antares",
+    "type": "VST3",
+    "category": "Pitch",
+    "managerName": "Antares Central",
+    "productUrl": "https://www.antarestech.com/products/auto-tune/pro",
+    "downloadUrl": "https://www.antarestech.com/software-download",
+    "vendorId": "ve-antares",
+    "managerId": "pm-ve-antares",
+    "tags": [
+      "Vocal"
+    ]
+  },
+  {
+    "name": "Auto-Tune Artist",
+    "vendor": "Antares",
+    "type": "VST3",
+    "category": "Pitch",
+    "managerName": "Antares Central",
+    "productUrl": "https://www.antarestech.com/products/auto-tune/artist",
+    "downloadUrl": "https://www.antarestech.com/software-download",
+    "vendorId": "ve-antares",
+    "managerId": "pm-ve-antares",
+    "tags": [
+      "Vocal"
+    ]
+  },
+  {
+    "name": "Auto-Tune Access",
+    "vendor": "Antares",
+    "type": "VST3",
+    "category": "Pitch",
+    "managerName": "Antares Central",
+    "productUrl": "https://www.antarestech.com/products/auto-tune/access",
+    "downloadUrl": "https://www.antarestech.com/software-download",
+    "vendorId": "ve-antares",
+    "managerId": "pm-ve-antares",
+    "tags": [
+      "Vocal"
+    ]
+  },
+  {
+    "name": "Auto-Tune EFX+",
+    "vendor": "Antares",
+    "type": "VST3",
+    "category": "Pitch",
+    "managerName": "Antares Central",
+    "productUrl": "https://www.antarestech.com/products/auto-tune/efx-plus",
+    "downloadUrl": "https://www.antarestech.com/software-download",
+    "vendorId": "ve-antares",
+    "managerId": "pm-ve-antares",
+    "tags": [
+      "Vocal"
+    ]
+  },
+  {
+    "name": "Phase Plant",
+    "vendor": "Kilohearts",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "Kilohearts Installer",
+    "productUrl": "https://kilohearts.com/products/phase_plant",
+    "downloadUrl": "https://kilohearts.com/download",
+    "vendorId": "ve-kilohearts",
+    "managerId": "pm-ve-kilohearts",
+    "tags": []
+  },
+  {
+    "name": "Multipass",
+    "vendor": "Kilohearts",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "Kilohearts Installer",
+    "productUrl": "https://kilohearts.com/products/multipass",
+    "downloadUrl": "https://kilohearts.com/download",
+    "vendorId": "ve-kilohearts",
+    "managerId": "pm-ve-kilohearts",
+    "tags": []
+  },
+  {
+    "name": "Snap Heap",
+    "vendor": "Kilohearts",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "Kilohearts Installer",
+    "productUrl": "https://kilohearts.com/products/snap_heap",
+    "downloadUrl": "https://kilohearts.com/download",
+    "vendorId": "ve-kilohearts",
+    "managerId": "pm-ve-kilohearts",
+    "tags": []
+  },
+  {
+    "name": "smart:EQ 4",
+    "vendor": "Sonible",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.sonible.com/smarteq4/",
+    "downloadUrl": "https://www.sonible.com/downloads/",
+    "vendorId": "ve-sonible",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "smart:comp 2",
+    "vendor": "Sonible",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.sonible.com/smartcomp2/",
+    "downloadUrl": "https://www.sonible.com/downloads/",
+    "vendorId": "ve-sonible",
+    "managerId": "",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "smart:limit",
+    "vendor": "Sonible",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.sonible.com/smartlimit/",
+    "downloadUrl": "https://www.sonible.com/downloads/",
+    "vendorId": "ve-sonible",
+    "managerId": "",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "smart:reverb 2",
+    "vendor": "Sonible",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.sonible.com/smartreverb2/",
+    "downloadUrl": "https://www.sonible.com/downloads/",
+    "vendorId": "ve-sonible",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "true:balance",
+    "vendor": "Sonible",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "",
+    "productUrl": "https://www.sonible.com/truebalance/",
+    "downloadUrl": "https://www.sonible.com/downloads/",
+    "vendorId": "ve-sonible",
+    "managerId": "",
+    "tags": [
+      "Metering"
+    ]
+  },
+  {
+    "name": "Seventh Heaven",
+    "vendor": "LiquidSonics",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.liquidsonics.com/software/seventh-heaven/",
+    "downloadUrl": "https://www.liquidsonics.com/software/",
+    "vendorId": "ve-liquidsonics",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Lustrous Plates",
+    "vendor": "LiquidSonics",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.liquidsonics.com/software/lustrous-plates/",
+    "downloadUrl": "https://www.liquidsonics.com/software/",
+    "vendorId": "ve-liquidsonics",
+    "managerId": "",
+    "tags": [
+      "Plate"
+    ]
+  },
+  {
+    "name": "Tai Chi",
+    "vendor": "LiquidSonics",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.liquidsonics.com/software/tai-chi/",
+    "downloadUrl": "https://www.liquidsonics.com/software/",
+    "vendorId": "ve-liquidsonics",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Cinematic Rooms",
+    "vendor": "LiquidSonics",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.liquidsonics.com/software/cinematic-rooms/",
+    "downloadUrl": "https://www.liquidsonics.com/software/",
+    "vendorId": "ve-liquidsonics",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "TAIP",
+    "vendor": "Baby Audio",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://babyaud.io/taip-plugin",
+    "downloadUrl": "https://babyaud.io/downloads",
+    "vendorId": "ve-baby-audio",
+    "managerId": "",
+    "tags": [
+      "Tape"
+    ]
+  },
+  {
+    "name": "Super VHS",
+    "vendor": "Baby Audio",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://babyaud.io/super-vhs-multi-fx-plugin",
+    "downloadUrl": "https://babyaud.io/downloads",
+    "vendorId": "ve-baby-audio",
+    "managerId": "",
+    "tags": [
+      "Lo-Fi"
+    ]
+  },
+  {
+    "name": "Smooth Operator",
+    "vendor": "Baby Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://babyaud.io/smooth-operator-plugin",
+    "downloadUrl": "https://babyaud.io/downloads",
+    "vendorId": "ve-baby-audio",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "BA-1",
+    "vendor": "Baby Audio",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://babyaud.io/ba-1",
+    "downloadUrl": "https://babyaud.io/downloads",
+    "vendorId": "ve-baby-audio",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Decimort 2",
+    "vendor": "D16 Group",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://d16.pl/decimort2",
+    "downloadUrl": "https://d16.pl/userarea",
+    "vendorId": "ve-d16",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Repeater",
+    "vendor": "D16 Group",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "",
+    "productUrl": "https://d16.pl/repeater",
+    "downloadUrl": "https://d16.pl/userarea",
+    "vendorId": "ve-d16",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Drumazon 2",
+    "vendor": "D16 Group",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "",
+    "productUrl": "https://d16.pl/drumazon2",
+    "downloadUrl": "https://d16.pl/userarea",
+    "vendorId": "ve-d16",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Nepheton 2",
+    "vendor": "D16 Group",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "",
+    "productUrl": "https://d16.pl/nepheton2",
+    "downloadUrl": "https://d16.pl/userarea",
+    "vendorId": "ve-d16",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Phoscyon 2",
+    "vendor": "D16 Group",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://d16.pl/phoscyon2",
+    "downloadUrl": "https://d16.pl/userarea",
+    "vendorId": "ve-d16",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Trackspacer",
+    "vendor": "Wavesfactory",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.wavesfactory.com/audio-plugins/trackspacer/",
+    "downloadUrl": "https://www.wavesfactory.com/account/",
+    "vendorId": "ve-wavesfactory",
+    "managerId": "pm-vm-1",
+    "tags": []
+  },
+  {
+    "name": "Cassette",
+    "vendor": "Wavesfactory",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://www.wavesfactory.com/audio-plugins/cassette/",
+    "downloadUrl": "https://www.wavesfactory.com/account/",
+    "vendorId": "ve-wavesfactory",
+    "managerId": "pm-vm-1",
+    "tags": [
+      "Lo-Fi"
+    ]
+  },
+  {
+    "name": "Spectre",
+    "vendor": "Wavesfactory",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://www.wavesfactory.com/audio-plugins/spectre/",
+    "downloadUrl": "https://www.wavesfactory.com/account/",
+    "vendorId": "ve-wavesfactory",
+    "managerId": "pm-vm-1",
+    "tags": [
+      "Saturation"
+    ]
+  },
+  {
+    "name": "Pulsar Mu",
+    "vendor": "Pulsar Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://pulsar.audio/mu/",
+    "downloadUrl": "https://pulsar.audio/downloads/",
+    "vendorId": "ve-pulsar-audio",
+    "managerId": "",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "Pulsar 1178",
+    "vendor": "Pulsar Audio",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://pulsar.audio/comp-1178/",
+    "downloadUrl": "https://pulsar.audio/downloads/",
+    "vendorId": "ve-pulsar-audio",
+    "managerId": "",
+    "tags": [
+      "Compressor"
+    ]
+  },
+  {
+    "name": "Pulsar Massive",
+    "vendor": "Pulsar Audio",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://pulsar.audio/massive/",
+    "downloadUrl": "https://pulsar.audio/downloads/",
+    "vendorId": "ve-pulsar-audio",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Oxford Inflator",
+    "vendor": "Sonnox",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.sonnox.com/plugin/oxford-inflator",
+    "downloadUrl": "https://www.sonnox.com/support",
+    "vendorId": "ve-sonnox",
+    "managerId": "",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "Oxford Limiter",
+    "vendor": "Sonnox",
+    "type": "VST3",
+    "category": "Dynamics",
+    "managerName": "",
+    "productUrl": "https://www.sonnox.com/plugin/oxford-limiter-v3",
+    "downloadUrl": "https://www.sonnox.com/support",
+    "vendorId": "ve-sonnox",
+    "managerId": "",
+    "tags": [
+      "Limiter"
+    ]
+  },
+  {
+    "name": "Blackhole",
+    "vendor": "Eventide",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://www.eventideaudio.com/plug-ins/blackhole/",
+    "downloadUrl": "https://www.eventideaudio.com/downloads/",
+    "vendorId": "ve-eventide",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "H3000 Factory Mk II",
+    "vendor": "Eventide",
+    "type": "VST3",
+    "category": "Multi-FX",
+    "managerName": "",
+    "productUrl": "https://www.eventideaudio.com/plug-ins/h3000-factory-mk-ii/",
+    "downloadUrl": "https://www.eventideaudio.com/downloads/",
+    "vendorId": "ve-eventide",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Sylenth1",
+    "vendor": "LennarDigital",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.lennardigital.com/sylenth1/",
+    "downloadUrl": "https://www.lennardigital.com/downloads/",
+    "vendorId": "ve-lennardigital",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Spire",
+    "vendor": "Reveal Sound",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.reveal-sound.com/plug-ins/spire",
+    "downloadUrl": "https://www.reveal-sound.com/downloads",
+    "vendorId": "ve-reveal-sound",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "DUNE 3",
+    "vendor": "Synapse Audio",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://www.synapse-audio.com/dune3.html",
+    "downloadUrl": "https://www.synapse-audio.com/service.html",
+    "vendorId": "ve-synapse",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Surge XT",
+    "vendor": "Surge Synth Team",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "",
+    "productUrl": "https://surge-synthesizer.github.io/",
+    "downloadUrl": "https://surge-synthesizer.github.io/",
+    "vendorId": "ve-surge",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Decent Sampler",
+    "vendor": "Decent Samples",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "",
+    "productUrl": "https://www.decentsamples.com/product/decent-sampler-plugin/",
+    "downloadUrl": "https://www.decentsamples.com/product/decent-sampler-plugin/",
+    "vendorId": "ve-decent-samples",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "LABS",
+    "vendor": "Spitfire Audio",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "Spitfire Audio",
+    "productUrl": "https://labs.spitfireaudio.com/",
+    "downloadUrl": "https://www.spitfireaudio.com/library-manager",
+    "vendorId": "vm-7",
+    "managerId": "pm-vm-7",
+    "tags": []
+  },
+  {
+    "name": "Gullfoss",
+    "vendor": "Soundtheory",
+    "type": "VST3",
+    "category": "EQ",
+    "managerName": "",
+    "productUrl": "https://www.soundtheory.com/gullfoss",
+    "downloadUrl": "https://www.soundtheory.com/downloads",
+    "vendorId": "",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "KClip 3",
+    "vendor": "Kazrog",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://kazrog.com/products/kclip-3",
+    "downloadUrl": "https://kazrog.com/",
+    "vendorId": "ve-kazrog",
+    "managerId": "",
+    "tags": [
+      "Clipper"
+    ]
+  },
+  {
+    "name": "True Iron",
+    "vendor": "Kazrog",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "",
+    "productUrl": "https://kazrog.com/products/true-iron",
+    "downloadUrl": "https://kazrog.com/",
+    "vendorId": "ve-kazrog",
+    "managerId": "",
+    "tags": [
+      "Saturation"
+    ]
+  },
+  {
+    "name": "LX480 Essentials",
+    "vendor": "Relab Development",
+    "type": "VST3",
+    "category": "Reverb",
+    "managerName": "",
+    "productUrl": "https://relabdevelopment.com/lx480-essentials/",
+    "downloadUrl": "https://relabdevelopment.com/",
+    "vendorId": "ve-relab",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RC-20 Retro Color",
+    "vendor": "XLN Audio",
+    "type": "VST3",
+    "category": "Distortion",
+    "managerName": "XLN Online Installer",
+    "productUrl": "https://www.xlnaudio.com/products/addictive_fx/effect/rc-20_retro_color",
+    "downloadUrl": "https://www.xlnaudio.com/install",
+    "vendorId": "vm-9",
+    "managerId": "pm-vm-9",
+    "tags": [
+      "Lo-Fi"
+    ]
+  },
+  {
+    "name": "Addictive Drums 2",
+    "vendor": "XLN Audio",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "XLN Online Installer",
+    "productUrl": "https://www.xlnaudio.com/products/addictive_drums_2",
+    "downloadUrl": "https://www.xlnaudio.com/install",
+    "vendorId": "vm-9",
+    "managerId": "pm-vm-9",
+    "tags": []
+  },
+  {
+    "name": "XO",
+    "vendor": "XLN Audio",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "XLN Online Installer",
+    "productUrl": "https://www.xlnaudio.com/products/xo",
+    "downloadUrl": "https://www.xlnaudio.com/install",
+    "vendorId": "vm-9",
+    "managerId": "pm-vm-9",
+    "tags": []
+  },
+  {
+    "name": "Massive",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "Native Access",
+    "productUrl": "https://www.native-instruments.com/en/products/komplete/synths/massive/",
+    "downloadUrl": "https://www.native-instruments.com/en/specials/native-access-2/",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "Massive X",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Synth",
+    "managerName": "Native Access",
+    "productUrl": "https://www.native-instruments.com/en/products/komplete/synths/massive-x/",
+    "downloadUrl": "https://www.native-instruments.com/en/specials/native-access-2/",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "Battery 4",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "Native Access",
+    "productUrl": "https://www.native-instruments.com/en/products/komplete/drums/battery-4/",
+    "downloadUrl": "https://www.native-instruments.com/en/specials/native-access-2/",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "Guitar Rig 7",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Amp Sim",
+    "managerName": "Native Access",
+    "productUrl": "https://www.native-instruments.com/en/products/komplete/guitar/guitar-rig-7-pro/",
+    "downloadUrl": "https://www.native-instruments.com/en/specials/native-access-2/",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": [
+      "Guitar",
+      "Multi-FX"
+    ]
+  },
+  {
+    "name": "Replika XT",
+    "vendor": "Native Instruments",
+    "type": "VST3",
+    "category": "Delay",
+    "managerName": "Native Access",
+    "productUrl": "https://www.native-instruments.com/en/products/komplete/effects/replika-xt/",
+    "downloadUrl": "https://www.native-instruments.com/en/specials/native-access-2/",
+    "vendorId": "vm-3",
+    "managerId": "pm-vm-3",
+    "tags": []
+  },
+  {
+    "name": "Ozone 11",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Mastering",
+    "managerName": "Product Portal",
+    "productUrl": "https://www.izotope.com/en/products/ozone.html",
+    "downloadUrl": "https://www.izotope.com/en/products/downloads.html",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Neutron 5",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Mixing",
+    "managerName": "Product Portal",
+    "productUrl": "https://www.izotope.com/en/products/neutron.html",
+    "downloadUrl": "https://www.izotope.com/en/products/downloads.html",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Nectar 4",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Vocal",
+    "managerName": "Product Portal",
+    "productUrl": "https://www.izotope.com/en/products/nectar.html",
+    "downloadUrl": "https://www.izotope.com/en/products/downloads.html",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "RX 11",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Restoration",
+    "managerName": "Product Portal",
+    "productUrl": "https://www.izotope.com/en/products/rx.html",
+    "downloadUrl": "https://www.izotope.com/en/products/downloads.html",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Tonal Balance Control 2",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "Product Portal",
+    "productUrl": "https://www.izotope.com/en/products/tonal-balance-control-2.html",
+    "downloadUrl": "https://www.izotope.com/en/products/downloads.html",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": [
+      "Metering"
+    ]
+  },
+  {
+    "name": "Insight 2",
+    "vendor": "iZotope",
+    "type": "VST3",
+    "category": "Analysis",
+    "managerName": "Product Portal",
+    "productUrl": "https://www.izotope.com/en/products/insight.html",
+    "downloadUrl": "https://www.izotope.com/en/products/downloads.html",
+    "vendorId": "ov-2",
+    "managerId": "",
+    "tags": [
+      "Metering"
+    ]
+  },
+  {
+    "name": "Cubase",
+    "vendor": "Steinberg",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "Steinberg Download Assistant",
+    "productUrl": "https://www.steinberg.net/cubase/",
+    "downloadUrl": "https://o.steinberg.net/en/support/content_and_accessories/steinberg_download_assistant.html",
+    "vendorId": "ve-steinberg",
+    "managerId": "pm-ve-steinberg",
+    "tags": []
+  },
+  {
+    "name": "Nuendo",
+    "vendor": "Steinberg",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "Steinberg Download Assistant",
+    "productUrl": "https://www.steinberg.net/nuendo/",
+    "downloadUrl": "https://o.steinberg.net/en/support/content_and_accessories/steinberg_download_assistant.html",
+    "vendorId": "ve-steinberg",
+    "managerId": "pm-ve-steinberg",
+    "tags": []
+  },
+  {
+    "name": "HALion 7",
+    "vendor": "Steinberg",
+    "type": "VST3",
+    "category": "Sampler",
+    "managerName": "Steinberg Download Assistant",
+    "productUrl": "https://www.steinberg.net/vst-instruments/halion/",
+    "downloadUrl": "https://o.steinberg.net/en/support/content_and_accessories/steinberg_download_assistant.html",
+    "vendorId": "ve-steinberg",
+    "managerId": "pm-ve-steinberg",
+    "tags": []
+  },
+  {
+    "name": "Groove Agent 5",
+    "vendor": "Steinberg",
+    "type": "VST3",
+    "category": "Drums",
+    "managerName": "Steinberg Download Assistant",
+    "productUrl": "https://www.steinberg.net/vst-instruments/groove-agent/",
+    "downloadUrl": "https://o.steinberg.net/en/support/content_and_accessories/steinberg_download_assistant.html",
+    "vendorId": "ve-steinberg",
+    "managerId": "pm-ve-steinberg",
+    "tags": []
+  },
+  {
+    "name": "Ableton Live",
+    "vendor": "Ableton",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "",
+    "productUrl": "https://www.ableton.com/en/live/",
+    "downloadUrl": "https://www.ableton.com/en/account/",
+    "vendorId": "ve-ableton",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "FL Studio",
+    "vendor": "Image-Line",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "",
+    "productUrl": "https://www.image-line.com/fl-studio/",
+    "downloadUrl": "https://www.image-line.com/fl-studio-download/",
+    "vendorId": "ve-image-line",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Logic Pro",
+    "vendor": "Apple (Logic Pro)",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "",
+    "productUrl": "https://www.apple.com/logic-pro/",
+    "downloadUrl": "https://www.apple.com/logic-pro/",
+    "vendorId": "ve-apple",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Pro Tools",
+    "vendor": "Avid",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "Avid Link",
+    "productUrl": "https://www.avid.com/pro-tools",
+    "downloadUrl": "https://www.avid.com/products/avid-link",
+    "vendorId": "ve-avid",
+    "managerId": "pm-ve-avid",
+    "tags": []
+  },
+  {
+    "name": "REAPER",
+    "vendor": "Cockos (REAPER)",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "",
+    "productUrl": "https://www.reaper.fm/",
+    "downloadUrl": "https://www.reaper.fm/download.php",
+    "vendorId": "ve-cockos",
+    "managerId": "",
+    "tags": []
+  },
+  {
+    "name": "Bitwig Studio",
+    "vendor": "Bitwig",
+    "type": "DAW",
+    "category": "DAW",
+    "managerName": "",
+    "productUrl": "https://www.bitwig.com/",
+    "downloadUrl": "https://www.bitwig.com/download/",
+    "vendorId": "ve-bitwig",
+    "managerId": "",
+    "tags": []
+  }
+]

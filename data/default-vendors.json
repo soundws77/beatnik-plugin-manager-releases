@@ -1,0 +1,1564 @@
+[
+  {
+    "id": "vnd-kvr-news",
+    "vendor": "KVR Audio (横断RSS)",
+    "vendorMatch": "*",
+    "enabled": true,
+    "isGlobalFeed": true,
+    "homepageUrl": "",
+    "note": "",
+    "sources": {
+      "rssUrl": "https://www.kvraudio.com/rss/kvr_news.rss",
+      "releaseNotesUrl": "",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vnd-kvr-db",
+    "vendor": "KVR Audio DB (横断RSS)",
+    "vendorMatch": "*",
+    "enabled": true,
+    "isGlobalFeed": true,
+    "homepageUrl": "",
+    "note": "",
+    "sources": {
+      "rssUrl": "https://www.kvraudio.com/rss/kvr_latestindb.rss",
+      "releaseNotesUrl": "",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-ilok",
+    "vendor": "PACE (iLok)",
+    "vendorMatch": "pace \\(ilok\\)",
+    "enabled": true,
+    "homepageUrl": "https://www.ilok.com/",
+    "note": "ライセンス管理",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.ilok.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-1",
+    "vendor": "Waves",
+    "vendorMatch": "waves",
+    "enabled": true,
+    "homepageUrl": "https://waves.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.waves.com/downloads/release-notes",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-2",
+    "vendor": "IK Multimedia",
+    "vendorMatch": "ik multimedia",
+    "enabled": true,
+    "homepageUrl": "https://ikmultimedia.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.ikmultimedia.com/news/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-3",
+    "vendor": "Native Instruments",
+    "vendorMatch": "native instruments",
+    "enabled": true,
+    "homepageUrl": "https://native-instruments.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.native-instruments.com/en/support/downloads/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-4",
+    "vendor": "Universal Audio",
+    "vendorMatch": "universal audio|uad",
+    "enabled": true,
+    "homepageUrl": "https://uaudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://help.uaudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-5",
+    "vendor": "Plugin Alliance",
+    "vendorMatch": "plugin alliance",
+    "enabled": true,
+    "homepageUrl": "https://plugin-alliance.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.plugin-alliance.com/en/products.html",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-6",
+    "vendor": "UVI",
+    "vendorMatch": "^uvi$",
+    "enabled": true,
+    "homepageUrl": "https://uvi.net/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.uvi.net/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-7",
+    "vendor": "Spitfire Audio",
+    "vendorMatch": "spitfire",
+    "enabled": true,
+    "homepageUrl": "https://spitfireaudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.spitfireaudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-8",
+    "vendor": "Softube",
+    "vendorMatch": "softube",
+    "enabled": true,
+    "homepageUrl": "https://softube.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.softube.com/release-notes",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-9",
+    "vendor": "XLN Audio",
+    "vendorMatch": "xln audio",
+    "enabled": true,
+    "homepageUrl": "https://xlnaudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://xlnaudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-10",
+    "vendor": "inMusic (BFD / AIR)",
+    "vendorMatch": "bfd|inmusic",
+    "enabled": true,
+    "homepageUrl": "https://bfddrums.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.bfddrums.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-11",
+    "vendor": "SONISTO",
+    "vendorMatch": "sonisto",
+    "enabled": true,
+    "homepageUrl": "https://sonisto.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://sonisto.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "vm-12",
+    "vendor": "Arturia",
+    "vendorMatch": "arturia",
+    "enabled": true,
+    "homepageUrl": "https://arturia.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://arturia.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-1",
+    "vendor": "PreSonus",
+    "vendorMatch": "presonus",
+    "enabled": true,
+    "homepageUrl": "https://presonus.com/",
+    "note": "presonus.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.presonus.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-fender",
+    "vendor": "Fender",
+    "vendorMatch": "fender",
+    "enabled": true,
+    "homepageUrl": "https://www.fender.com/",
+    "note": "Fender Studio Pro 等",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.fender.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-2",
+    "vendor": "iZotope",
+    "vendorMatch": "izotope",
+    "enabled": true,
+    "homepageUrl": "https://izotope.com/",
+    "note": "izotope.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.izotope.com/en/support/product-downloads.html",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-3",
+    "vendor": "RiverFlux Audio",
+    "vendorMatch": "riverflux",
+    "enabled": true,
+    "homepageUrl": "https://riverfluxaudio.com/",
+    "note": "riverfluxaudio.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.riverfluxaudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-4",
+    "vendor": "Scaler Music",
+    "vendorMatch": "scaler",
+    "enabled": true,
+    "homepageUrl": "https://scalermusic.com/",
+    "note": "scalermusic.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.scalermusic.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-5",
+    "vendor": "Plugin Boutique",
+    "vendorMatch": "plugin\\s*boutique",
+    "enabled": true,
+    "homepageUrl": "https://pluginboutique.com/",
+    "note": "pluginboutique.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://pluginboutique.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-6",
+    "vendor": "Cherry Audio",
+    "vendorMatch": "cherry\\s*audio",
+    "enabled": true,
+    "homepageUrl": "https://cherryaudio.com/",
+    "note": "cherryaudio.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://cherryaudio.com/news",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-7",
+    "vendor": "Celemony",
+    "vendorMatch": "celemony",
+    "enabled": true,
+    "homepageUrl": "https://celemony.com/",
+    "note": "celemony.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.celemony.com/en/service1/about-celemony/news",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-8",
+    "vendor": "Dreamtonics",
+    "vendorMatch": "dreamtonics",
+    "enabled": true,
+    "homepageUrl": "https://dreamtonics.com/",
+    "note": "dreamtonics.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://dreamtonics.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-9",
+    "vendor": "Acon Digital",
+    "vendorMatch": "acon\\s*digital",
+    "enabled": true,
+    "homepageUrl": "https://acondigital.com/",
+    "note": "acondigital.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://acondigital.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-10",
+    "vendor": "MeldaProduction",
+    "vendorMatch": "melda",
+    "enabled": true,
+    "homepageUrl": "https://meldaproduction.com/",
+    "note": "meldaproduction.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.meldaproduction.com/changes/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-11",
+    "vendor": "Klanghelm",
+    "vendorMatch": "klanghelm",
+    "enabled": true,
+    "homepageUrl": "https://klanghelm.com/",
+    "note": "klanghelm.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://klanghelm.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-12",
+    "vendor": "Vital Audio",
+    "vendorMatch": "vital",
+    "enabled": true,
+    "homepageUrl": "https://vital.audio/",
+    "note": "vital.audio",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://vital.audio/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-13",
+    "vendor": "AMATERAS JAPAN",
+    "vendorMatch": "amateras japan",
+    "enabled": true,
+    "homepageUrl": "https://amateras.shop/",
+    "note": "amateras.shop",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://amateras.shop/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-14",
+    "vendor": "VoosteQ",
+    "vendorMatch": "voosteq",
+    "enabled": true,
+    "homepageUrl": "https://voosteq.com/",
+    "note": "voosteq.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://voosteq.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ov-15",
+    "vendor": "DOTEC-AUDIO",
+    "vendorMatch": "dotec-audio",
+    "enabled": true,
+    "homepageUrl": "https://dotec-audio.com/",
+    "note": "dotec-audio.com",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://dotec-audio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-steinberg",
+    "vendor": "Steinberg",
+    "vendorMatch": "steinberg",
+    "enabled": true,
+    "homepageUrl": "https://www.steinberg.net/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.steinberg.net/news/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-toontrack",
+    "vendor": "Toontrack",
+    "vendorMatch": "toontrack",
+    "enabled": true,
+    "homepageUrl": "https://www.toontrack.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.toontrack.com/news/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-ssl",
+    "vendor": "Solid State Logic (SSL)",
+    "vendorMatch": "solid state logic|\\bssl\\b",
+    "enabled": true,
+    "homepageUrl": "https://solidstatelogic.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://solidstatelogic.com/media",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-roland",
+    "vendor": "Roland",
+    "vendorMatch": "roland",
+    "enabled": true,
+    "homepageUrl": "https://www.roland.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.roland.com/global/news/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-korg",
+    "vendor": "KORG",
+    "vendorMatch": "korg",
+    "enabled": true,
+    "homepageUrl": "https://www.korg.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.korg.com/us/news/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-eastwest",
+    "vendor": "EastWest",
+    "vendorMatch": "eastwest|soundsonline",
+    "enabled": true,
+    "homepageUrl": "https://www.soundsonline.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.soundsonline.com/support/updates",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-spectrasonics",
+    "vendor": "Spectrasonics",
+    "vendorMatch": "spectrasonics",
+    "enabled": true,
+    "homepageUrl": "https://www.spectrasonics.net/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.spectrasonics.net/news/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-slate-digital",
+    "vendor": "Slate Digital",
+    "vendorMatch": "slate digital",
+    "enabled": true,
+    "homepageUrl": "https://slatedigital.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://slatedigital.com/blog/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-output",
+    "vendor": "Output",
+    "vendorMatch": "^output$|output inc",
+    "enabled": true,
+    "homepageUrl": "https://output.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://output.com/blog",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-antares",
+    "vendor": "Antares",
+    "vendorMatch": "antares|auto-tune",
+    "enabled": true,
+    "homepageUrl": "https://www.antarestech.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.antarestech.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-neural-dsp",
+    "vendor": "Neural DSP",
+    "vendorMatch": "neural dsp",
+    "enabled": true,
+    "homepageUrl": "https://neuraldsp.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://neuraldsp.com/news",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-positive-grid",
+    "vendor": "Positive Grid",
+    "vendorMatch": "positive grid",
+    "enabled": true,
+    "homepageUrl": "https://www.positivegrid.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.positivegrid.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-line6",
+    "vendor": "Line 6",
+    "vendorMatch": "line 6|line6",
+    "enabled": true,
+    "homepageUrl": "https://line6.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://line6.com/software/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-eventide",
+    "vendor": "Eventide",
+    "vendorMatch": "eventide",
+    "enabled": true,
+    "homepageUrl": "https://www.eventideaudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.eventideaudio.com/news/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-mcdsp",
+    "vendor": "McDSP",
+    "vendorMatch": "mcdsp",
+    "enabled": true,
+    "homepageUrl": "https://www.mcdsp.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.mcdsp.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-kilohearts",
+    "vendor": "Kilohearts",
+    "vendorMatch": "kilohearts",
+    "enabled": true,
+    "homepageUrl": "https://kilohearts.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://kilohearts.com/blog",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-orchestral-tools",
+    "vendor": "Orchestral Tools",
+    "vendorMatch": "orchestral tools",
+    "enabled": true,
+    "homepageUrl": "https://www.orchestraltools.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.orchestraltools.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-vsl",
+    "vendor": "Vienna Symphonic Library",
+    "vendorMatch": "vienna symphonic|\\bvsl\\b",
+    "enabled": true,
+    "homepageUrl": "https://www.vsl.co.at/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.vsl.co.at/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-heavyocity",
+    "vendor": "Heavyocity",
+    "vendorMatch": "heavyocity",
+    "enabled": true,
+    "homepageUrl": "https://heavyocity.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://heavyocity.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-sonnox",
+    "vendor": "Sonnox",
+    "vendorMatch": "sonnox",
+    "enabled": true,
+    "homepageUrl": "https://www.sonnox.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.sonnox.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-acustica",
+    "vendor": "Acustica Audio",
+    "vendorMatch": "acustica",
+    "enabled": true,
+    "homepageUrl": "https://www.acustica-audio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.acustica-audio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-overloud",
+    "vendor": "Overloud",
+    "vendorMatch": "overloud",
+    "enabled": true,
+    "homepageUrl": "https://www.overloud.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.overloud.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-reason-studios",
+    "vendor": "Reason Studios",
+    "vendorMatch": "reason studios|propellerhead",
+    "enabled": true,
+    "homepageUrl": "https://www.reasonstudios.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.reasonstudios.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-avid",
+    "vendor": "Avid",
+    "vendorMatch": "avid",
+    "enabled": true,
+    "homepageUrl": "https://www.avid.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.avid.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-ample-sound",
+    "vendor": "Ample Sound",
+    "vendorMatch": "ample sound",
+    "enabled": true,
+    "homepageUrl": "https://www.amplesound.net/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.amplesound.net/en/index.asp",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-impact-soundworks",
+    "vendor": "Impact Soundworks",
+    "vendorMatch": "impact soundworks",
+    "enabled": true,
+    "homepageUrl": "https://impactsoundworks.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://impactsoundworks.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-gforce",
+    "vendor": "GForce Software",
+    "vendorMatch": "gforce",
+    "enabled": true,
+    "homepageUrl": "https://www.gforcesoftware.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.gforcesoftware.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-fabfilter",
+    "vendor": "FabFilter",
+    "vendorMatch": "fabfilter",
+    "enabled": true,
+    "homepageUrl": "https://www.fabfilter.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.fabfilter.com/news",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-valhalla",
+    "vendor": "Valhalla DSP",
+    "vendorMatch": "valhalla",
+    "enabled": true,
+    "homepageUrl": "https://valhalladsp.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://valhalladsp.com/blog/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-soundtoys",
+    "vendor": "Soundtoys",
+    "vendorMatch": "soundtoys",
+    "enabled": true,
+    "homepageUrl": "https://www.soundtoys.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.soundtoys.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-uhe",
+    "vendor": "u-he",
+    "vendorMatch": "u-he|\\buhe\\b",
+    "enabled": true,
+    "homepageUrl": "https://u-he.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://u-he.com/news/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-xfer",
+    "vendor": "Xfer Records",
+    "vendorMatch": "xfer",
+    "enabled": true,
+    "homepageUrl": "https://xferrecords.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://xferrecords.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-oeksound",
+    "vendor": "oeksound",
+    "vendorMatch": "oeksound",
+    "enabled": true,
+    "homepageUrl": "https://oeksound.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://oeksound.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-tdr",
+    "vendor": "Tokyo Dawn Labs",
+    "vendorMatch": "tokyo dawn|\\btdr\\b",
+    "enabled": true,
+    "homepageUrl": "https://www.tokyodawn.net/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.tokyodawn.net/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-voxengo",
+    "vendor": "Voxengo",
+    "vendorMatch": "voxengo",
+    "enabled": true,
+    "homepageUrl": "https://www.voxengo.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.voxengo.com/press/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-youlean",
+    "vendor": "Youlean",
+    "vendorMatch": "youlean",
+    "enabled": true,
+    "homepageUrl": "https://youlean.co/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://youlean.co/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-cableguys",
+    "vendor": "Cableguys",
+    "vendorMatch": "cableguys",
+    "enabled": true,
+    "homepageUrl": "https://www.cableguys.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.cableguys.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-baby-audio",
+    "vendor": "Baby Audio",
+    "vendorMatch": "baby audio",
+    "enabled": true,
+    "homepageUrl": "https://babyaud.io/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://babyaud.io/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-d16",
+    "vendor": "D16 Group",
+    "vendorMatch": "d16",
+    "enabled": true,
+    "homepageUrl": "https://d16.pl/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://d16.pl/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-klevgrand",
+    "vendor": "Klevgrand",
+    "vendorMatch": "klevgrand",
+    "enabled": true,
+    "homepageUrl": "https://klevgrand.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://klevgrand.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-liquidsonics",
+    "vendor": "LiquidSonics",
+    "vendorMatch": "liquidsonics",
+    "enabled": true,
+    "homepageUrl": "https://www.liquidsonics.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.liquidsonics.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-sonible",
+    "vendor": "Sonible",
+    "vendorMatch": "sonible",
+    "enabled": true,
+    "homepageUrl": "https://www.sonible.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.sonible.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-dmg-audio",
+    "vendor": "DMG Audio",
+    "vendorMatch": "dmg audio",
+    "enabled": true,
+    "homepageUrl": "https://dmgaudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://dmgaudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-minimal-audio",
+    "vendor": "Minimal Audio",
+    "vendorMatch": "minimal audio",
+    "enabled": true,
+    "homepageUrl": "https://www.minimal.audio/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.minimal.audio/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-goodhertz",
+    "vendor": "Goodhertz",
+    "vendorMatch": "goodhertz",
+    "enabled": true,
+    "homepageUrl": "https://goodhertz.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://goodhertz.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-newfangled",
+    "vendor": "Newfangled Audio",
+    "vendorMatch": "newfangled",
+    "enabled": true,
+    "homepageUrl": "https://www.newfangledaudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.newfangledaudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-audiothing",
+    "vendor": "AudioThing",
+    "vendorMatch": "audiothing",
+    "enabled": true,
+    "homepageUrl": "https://www.audiothing.net/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.audiothing.net/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-nembrini",
+    "vendor": "Nembrini Audio",
+    "vendorMatch": "nembrini",
+    "enabled": true,
+    "homepageUrl": "https://www.nembriniaudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.nembriniaudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-bluecat",
+    "vendor": "Blue Cat Audio",
+    "vendorMatch": "blue cat",
+    "enabled": true,
+    "homepageUrl": "https://www.bluecataudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.bluecataudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-synapse",
+    "vendor": "Synapse Audio",
+    "vendorMatch": "synapse audio",
+    "enabled": true,
+    "homepageUrl": "https://www.synapse-audio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.synapse-audio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-lennardigital",
+    "vendor": "LennarDigital",
+    "vendorMatch": "lennardigital|sylenth",
+    "enabled": true,
+    "homepageUrl": "https://www.lennardigital.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.lennardigital.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-reveal-sound",
+    "vendor": "Reveal Sound",
+    "vendorMatch": "reveal sound|spire",
+    "enabled": true,
+    "homepageUrl": "https://www.reveal-sound.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.reveal-sound.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-sugar-bytes",
+    "vendor": "Sugar Bytes",
+    "vendorMatch": "sugar bytes",
+    "enabled": true,
+    "homepageUrl": "https://sugar-bytes.de/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://sugar-bytes.de/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-wavesfactory",
+    "vendor": "Wavesfactory",
+    "vendorMatch": "wavesfactory",
+    "enabled": true,
+    "homepageUrl": "https://www.wavesfactory.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.wavesfactory.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-pulsar-audio",
+    "vendor": "Pulsar Audio",
+    "vendorMatch": "pulsar audio",
+    "enabled": true,
+    "homepageUrl": "https://pulsar.audio/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://pulsar.audio/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-fuse-audio",
+    "vendor": "Fuse Audio Labs",
+    "vendorMatch": "fuse audio",
+    "enabled": true,
+    "homepageUrl": "https://fuseaudiolabs.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://fuseaudiolabs.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-black-rooster",
+    "vendor": "Black Rooster Audio",
+    "vendorMatch": "black rooster",
+    "enabled": true,
+    "homepageUrl": "https://blackroosteraudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://blackroosteraudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-kazrog",
+    "vendor": "Kazrog",
+    "vendorMatch": "kazrog",
+    "enabled": true,
+    "homepageUrl": "https://kazrog.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://kazrog.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-toneboosters",
+    "vendor": "ToneBoosters",
+    "vendorMatch": "toneboosters",
+    "enabled": true,
+    "homepageUrl": "https://www.toneboosters.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.toneboosters.com/changelog.html",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-devious-machines",
+    "vendor": "Devious Machines",
+    "vendorMatch": "devious machines",
+    "enabled": true,
+    "homepageUrl": "https://deviousmachines.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://deviousmachines.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-noiseash",
+    "vendor": "NoiseAsh",
+    "vendorMatch": "noiseash",
+    "enabled": true,
+    "homepageUrl": "https://noiseash.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://noiseash.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-relab",
+    "vendor": "Relab Development",
+    "vendorMatch": "relab",
+    "enabled": true,
+    "homepageUrl": "https://relabdevelopment.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://relabdevelopment.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-leapwing",
+    "vendor": "Leapwing Audio",
+    "vendorMatch": "leapwing",
+    "enabled": true,
+    "homepageUrl": "https://www.leapwingaudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.leapwingaudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-surge",
+    "vendor": "Surge Synth Team",
+    "vendorMatch": "surge synth",
+    "enabled": true,
+    "homepageUrl": "https://surge-synthesizer.github.io/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://surge-synthesizer.github.io/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-decent-samples",
+    "vendor": "Decent Samples",
+    "vendorMatch": "decent samples|decent sampler",
+    "enabled": true,
+    "homepageUrl": "https://www.decentsamples.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.decentsamples.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-mntra",
+    "vendor": "MNTRA Instruments",
+    "vendorMatch": "mntra",
+    "enabled": true,
+    "homepageUrl": "https://mntra.io/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://mntra.io/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-ableton",
+    "vendor": "Ableton",
+    "vendorMatch": "ableton",
+    "enabled": true,
+    "homepageUrl": "https://www.ableton.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.ableton.com/en/release-notes/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-image-line",
+    "vendor": "Image-Line",
+    "vendorMatch": "image-line|fl studio",
+    "enabled": true,
+    "homepageUrl": "https://www.image-line.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.image-line.com/fl-studio-news/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-cockos",
+    "vendor": "Cockos (REAPER)",
+    "vendorMatch": "cockos|reaper",
+    "enabled": true,
+    "homepageUrl": "https://www.reaper.fm/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.reaper.fm/whatsnew.txt",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-bitwig",
+    "vendor": "Bitwig",
+    "vendorMatch": "bitwig",
+    "enabled": true,
+    "homepageUrl": "https://www.bitwig.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.bitwig.com/whats-new/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-apple",
+    "vendor": "Apple (Logic Pro)",
+    "vendorMatch": "apple|logic pro",
+    "enabled": true,
+    "homepageUrl": "https://www.apple.com/logic-pro/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.apple.com/logic-pro/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-audiority",
+    "vendor": "Audiority",
+    "vendorMatch": "audiority",
+    "enabled": true,
+    "homepageUrl": "https://www.audiority.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.audiority.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-air-music",
+    "vendor": "AIR Music Technology",
+    "vendorMatch": "air\\s*music",
+    "enabled": true,
+    "homepageUrl": "https://www.airmusictech.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.airmusictech.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-mastering-the-mix",
+    "vendor": "Mastering The Mix",
+    "vendorMatch": "mastering\\s*the\\s*mix",
+    "enabled": true,
+    "homepageUrl": "https://www.masteringthemix.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.masteringthemix.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-boz-digital",
+    "vendor": "Boz Digital Labs",
+    "vendorMatch": "boz\\s*digital",
+    "enabled": true,
+    "homepageUrl": "https://www.bozdigitallabs.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.bozdigitallabs.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-excite-audio",
+    "vendor": "Excite Audio",
+    "vendorMatch": "excite\\s*audio",
+    "enabled": true,
+    "homepageUrl": "https://www.excite-audio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.excite-audio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-plogue",
+    "vendor": "Plogue",
+    "vendorMatch": "plogue",
+    "enabled": true,
+    "homepageUrl": "https://www.plogue.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.plogue.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-techivation",
+    "vendor": "Techivation",
+    "vendorMatch": "techivation",
+    "enabled": true,
+    "homepageUrl": "https://techivation.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://techivation.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-soundfingers",
+    "vendor": "SoundFingers",
+    "vendorMatch": "soundfingers",
+    "enabled": true,
+    "homepageUrl": "https://soundfingers.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://soundfingers.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-maizesoft",
+    "vendor": "Maizesoft",
+    "vendorMatch": "maizesoft",
+    "enabled": true,
+    "homepageUrl": "https://www.maizesoft.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.maizesoft.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-manda-audio",
+    "vendor": "MANDA AUDIO",
+    "vendorMatch": "manda\\s*audio",
+    "enabled": true,
+    "homepageUrl": "https://www.powerdrumkit.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.powerdrumkit.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-busy-works-beats",
+    "vendor": "Busy Works Beats",
+    "vendorMatch": "busy\\s*works\\s*beats",
+    "enabled": true,
+    "homepageUrl": "https://busyworksbeats.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://busyworksbeats.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-harman",
+    "vendor": "Harman International",
+    "vendorMatch": "harman",
+    "enabled": true,
+    "homepageUrl": "https://www.harman.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.harman.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-evertone",
+    "vendor": "EVERTONE PROJECT",
+    "vendorMatch": "evertone",
+    "enabled": true,
+    "homepageUrl": "https://evertone.jp/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://evertone.jp/plugins.html",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-turnt-plugins",
+    "vendor": "Turnt Plugins",
+    "vendorMatch": "turnt\\s*plugins",
+    "enabled": true,
+    "homepageUrl": "https://www.turntplugins.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://www.turntplugins.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-jeesonic",
+    "vendor": "jeesonic",
+    "vendorMatch": "jeesonic",
+    "enabled": true,
+    "homepageUrl": "https://jeesonic.de/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://jeesonic.de/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-lijas-virtual-sampler",
+    "vendor": "Lijas Virtual Sampler",
+    "vendorMatch": "lijas",
+    "enabled": true,
+    "homepageUrl": "https://lijasvirtualsampler.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://lijasvirtualsampler.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-quagliardi-pro-audio",
+    "vendor": "Quagliardi Pro Audio",
+    "vendorMatch": "quagliardi",
+    "enabled": true,
+    "homepageUrl": "https://quagliardiaudio.com/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://quagliardiaudio.com/",
+      "gmailQuery": ""
+    }
+  },
+  {
+    "id": "ve-sonic-anomaly",
+    "vendor": "Sonic Anomaly",
+    "vendorMatch": "sonic\\s*anomaly",
+    "enabled": true,
+    "homepageUrl": "https://github.com/Sonic-Anomaly/Sonic-Anomaly-JSFX",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://github.com/Sonic-Anomaly/Sonic-Anomaly-JSFX",
+      "gmailQuery": ""
+    }
+  }
+]
