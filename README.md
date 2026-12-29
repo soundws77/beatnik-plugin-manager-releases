@@ -1,150 +1,149 @@
-# Beatnik Plugin Manager ユーザーズガイド
+**English** | [日本語](./README.ja.md)
+
+# Beatnik Plugin Manager User Guide
 
 Ver. 0.2.0　updated: 2026-12-29
 
 ---
 
-## Beatnik Plugin Managerとは
+## About Beatnik Plugin Manager
 
-Beatnik Plugin Manager は、パソコンを使った音楽制作（DTM）に用いるプラグイン・DAW・プラグインマネージャー・ベンダー情報をまとめて管理するデスクトップアプリです。  
-  
-関連ソフトウェアの管理に使う時間がもったいない！そのリソースを全て作編曲に回したい！そんな思いから自分PCに自動化の仕組みを構築していました。ふと、デスクトップアプリにしてしまえば自分以外のDTMerさんの手助けが出来るのではないかと考え、デスクトップアプリ化、配布することに致しました。音楽家として私自信が使いたい機能とインターフェイスを盛り込みました。  
+Beatnik Plugin Manager is a desktop application for centrally managing plugins, DAWs, plugin managers, and vendor information used in computer-based music production (DTM).
 
-現在 **β（ベータ）版** です。  
-今後のアップデートにより、機能や画面構成が変更される場合があります。  
- 
-個別のサポートはいたしておりませんが、**無償**でお使い頂けます。  
+Spending time managing music software takes away from making music—I wanted to devote all that time to composing and arranging. That led me to build an automated setup on my own PC, and I realized turning it into a desktop app could help other music producers as well. It brings together the features and interface I personally want as a musician.
 
-ご意見・ご感想など頂けますと大変励みになります。  
-現在、決まった窓口がございませんので、noteのへ頂けますと助かります。
+This app is currently in **β (beta)**.  
+Features and screen layouts may change in future updates.
+
+While individual support is not provided, the app is **free** to use.
+
+Feedback and impressions are always encouraging.  
+There is no dedicated support channel at this time, so please feel free to leave a comment on note:
 
 note/soundws/βリリース｜Beatnik Plugin Manager  
 https://note.com/soundws/n/nd129078ac206
 
-このアプリを通じ、皆様のDTMライがいっそう楽しいものとなることをお祈りしています。
+I hope this app helps make your music production life even more enjoyable.
 
 2026-12-27 @soundws
 
+---
 
+## 1. What This App Can and Cannot Do
+
+### What it can do
+- **Auto-detect plugins and applications**: Scans your PC to detect installed plugins and music applications.
+- **Check for updates**: Retrieves update information for your registered products.
+- **Organize missing plugins**: Automatically detects plugins whose files are no longer found due to uninstallation or moving, and automatically restores them when reinstalled.
+- **Check storage space and PC specs**: View your PC's specifications and remaining storage capacity.
+- **Launch apps and open URLs**: Launch DAWs and plugin managers, open product web pages, and open installation folders.
+
+### What it cannot do
+- **Install, update, or uninstall plugins and applications**  
+This app handles information only. It never modifies or deletes your actual files or folders.  
+Even if you delete a plugin inside this app, only the managed record is deleted—the actual plugin on your PC is never removed.
+
+Please perform installations, updates, and uninstallations yourself.  
+The app provides quick buttons to open the relevant managers, websites, and folders to make that process easy.
 
 ---
 
-## 1. このアプリでできること・できないこと
+## 2. System Requirements, Installation, Launch & Uninstallation
 
-### できること
-- **プラグインやアプリの自動検出**: PC 内をスキャンし、プラグインやアプリケーションを検出します。
-- **アップデートの確認**: 登録した製品のアップデート情報を獲得します。
-- **未検出プラグインの整理**: アンインストールや移動で実ファイルが見つからなくなったプラグインを自動検出し、再インストール時は自動で復帰します。
-- **ストレージ残量やPCスペックの確認**: お使いのPCのスペックとストレージの残量を確認できます。
-- **アプリの起動とURLを開く**: DAWやプラグインマネージャの起動、製品のURLを開く、インストールされたフォルダを開くことができます。
-
-### できないこと
-- **プラグインやアプリケーションのインストール、アップデート、アンインストール**  
-このアプリが扱うのは情報だけです。ファイルやフォルダを直接操作することはありません。
-このアプリ上でプラグインを削除しても削除されるのは管理している情報のみで、実際のプラグインが削除されることは一切ありません。  
-
-インストール、アップデート、アンインストールはご自身で行ってください。  
-そのために必要な、アプリやフォルダーに簡単にアクセスできるボタンを備えています。
-
----
-
-## 2. 動作環境・インストール・起動・アンインストール手順
-
-### 動作環境
+### System Requirements
 - Windows 10 / 11 (64-bit)
 
-### インストール・起動
-1. [ダウンロードページ（最新版）](https://github.com/soundws77/beatnik-plugin-manager-releases/releases/latest) から実行ファイル（`.exe`）をダウンロードします。
-2. 任意のフォルダに配置し、ダブルクリックして起動します。
+### Installation & Launch
+1. Download the executable file (`.exe`) from the [Downloads page (Latest)](https://github.com/soundws77/beatnik-plugin-manager-releases/releases/latest).
+2. Place it in any folder and double-click to launch.
 
-> Windows で初回起動時に「Windows によって PC が保護されました」と表示された場合は、内容を確認のうえ **「詳細情報」→「実行」** をクリックしてください。
+> If Windows displays "Windows protected your PC" on first launch, review the details and click **"More info" → "Run anyway"**.
 
-### アンインストール
-このアプリの実行に必要なのは、実行ファイル（`.exe`）とデータフォルダの２つだけです。  
-この２つを削除するだけでアンインストールは完了します。
+### Uninstallation
+This app only requires two things to run: the executable file (`.exe`) and the data folder.  
+Simply deleting both completes uninstallation.
 
-- デフォルトのデータフォルダ: `%APPDATA%\beatnik-plugin-manager\data`
-
----
-
-## 3. 起動したら始めにやること
-
-アプリ右下にあるボタンを押します。
-
-1. **PC スキャンを実行する**: PC 内のプラグインや DAW を自動検出し、管理対象を選んで登録します。
-2. **更新チェックを実行する**: 登録したプラグイン・ベンダーの最新情報を獲得し、アップデートの有無を確認します。
-3. **アップデートを整理**: アップデートページに表示された候補を確認し、必要に応じて公式ページやマネージャーからインストールやアップデートを行います。
-  
-これがこのアプリの  **最も簡単** で、**日常的** な使い方です。  
-ユーザーが覚えておく必要はありません。
+- Default data folder: `%APPDATA%\beatnik-plugin-manager\data`
 
 ---
 
-## 4. 各画面と機能の使い方
+## 3. Getting Started
 
-### 画面構成
-- **ダッシュボード**: 概要 / 全体の件数、ピン留めしたプラグイン・アプリの表示、アップデートや履歴の抜粋、ストレージ残量の表示
-- **プラグイン**: 登録済みプラグインの一覧 / 未検出・非表示・削除による状態管理 / 」タブの管理
-- **アプリケーション**: 登録済みDAW・プラグインマネージャー・ユーティリティ・その他アプリの一覧 / 未検出・非表示・削除による状態管理
-- **ベンダー**: 登録済みベンダーの一覧 / 公式サイト・ URL の管理 / 未検出・非表示・削除による状態管理
-- **アップデート**: 検出されたアップデート候補の一覧 / 確認・完了処理
-- **更新履歴**: 実際に更新されたアップデート履歴一覧（自動更新）
-- **PC**: PC スペック・ストレージ空き容量表示
-- **環境設定**: バックグラウンド定期実行・起動時自動実行・プラグイン保存先・保存期間・データ管理・初期化
-- **ユーザーズガイド**: このドキュメントを表示します。
+Click the buttons at the bottom-left of the app:
 
-### 登録済み・未検出・非表示・削除タブ
-- **登録済み**: 現在管理対象にしている製品がここに含まれます。
-- **未検出**: 前回スキャン時に存在した実ファイルが見つからなくなったプラグインが自動で移動します。再インストール後に再スキャンすると自動で「登録済み」に復帰します。
-- **非表示**: 一時的に隠したい（対象から外したい）製品を退避できます（いつでも元に戻せます）。
-- **削除**: ゴミ箱です。管理データが削除されるわけではありません。将来的に削除したい製品置き場と考えてください。復元したり、完全削除することもできます。
+1. **Run "Scan PC"**: Automatically detects plugins and DAWs on your PC so you can choose which items to register.
+2. **Run "Check Updates"**: Fetches the latest information for your registered plugins and vendors to check for available updates.
+3. **Review updates**: Check the candidates listed on the Updates screen, and install or update via the official website or plugin manager as needed.
 
-### 検索ボックス
-一覧で表示されている製品をキーワードで絞り込みます。１文字入力する毎に絞り込みを行うため、名前の一部や関係ののありそうな言葉で絞り込むことができます。
-
-### 一覧表示とツリー表示
-プラグイン画面（「登録済み」タブ）の右上セレクトから **「一覧表示」** と **「ツリー表示」** を切り替えられます。プラグインと追加ライブラリの様な、親子関係を持つ製品をまとめて表示させたい時に便利です。
-
-### ベンダー追加と公式サイト情報の自動取得
-ベンダーの登録・編集画面でベンダー名と公式サイト URL を入力し、**「公式サイトから情報を取得」** を押すと、関連するプラグインマネージャーやダウンロードページ URL を自動で補完します。
-
-### スキャン対象フォルダの追加
-スキャンはストレージ内を全て走査するため基本的に追加の必要はありませんが、拡張ライブラリーなどの認識されにくい製品の場合は、「環境設定」画面のスキャン対象フォルダ設定から、対象が保存されているフォルダを追加してください。
-
-### データの保存先変更とバックアップ
-- 登録したデータはすべて自分の PC 内のデータフォルダに保存されます。
-- 「環境設定」画面から現在の保存先を確認・変更できます。
-  - デフォルトのデータフォルダ: `%APPDATA%\beatnik-plugin-manager\data`（`C:\Users\<ユーザー名>\AppData\Roaming\beatnik-plugin-manager\data`）
+This is the **simplest** and most **everyday** workflow—nothing you need to memorize.
 
 ---
 
-## 5. プライバシーとインターネット通信について
+## 4. Screens and Features
 
-- **データはすべて自分の PC 内で完結します**
-  - 所持プラグイン一覧、シリアル番号、メモ、評価、PC 環境情報などのユーザーデータは、すべて自分の PC 内にのみ保存され、開発者や外部へ送信されることは一切ありません。
-  - アクセス解析や利用状況の自動送信も行いません。
-- **通信が発生するタイミング**
-  - インターネット通信は、ユーザーが **「更新チェック」** や **「公式サイトから情報を取得」** を実行した時、および **「製品ページ」等のリンクを開いた時** にのみ発生します。
-  - 主要ベンダーの更新情報は 1 日 1 回独自にまとめた公開データから取得するため、各ベンダーサイトへの余計な負荷を抑えつつ高速に確認できます。
+### Screen Overview
+- **Dashboard**: Overview / total counts, pinned plugins & apps, recent updates and history, and remaining storage space.
+- **Plugins**: List of registered plugins / status management via Registered, Missing, Hidden, and Deleted tabs.
+- **Applications**: List of registered DAWs, plugin managers, and other applications / status management via Registered, Missing, Hidden, and Deleted tabs.
+- **Vendors**: List of registered vendors / official websites and URLs / status management via Registered, Hidden, and Deleted tabs.
+- **Updates**: List of detected update candidates / review and completion actions.
+- **History**: Automatic log of detected installations and completed updates.
+- **PC**: PC specifications and free storage space.
+- **Settings**: Background scheduled checks, startup automation, plugin folders, retention period, data management, and reset.
+- **User Guide**: Displays this guide.
+
+### Registered / Missing / Hidden / Deleted Tabs
+- **Registered**: Products currently being managed.
+- **Missing**: Plugins whose files were not found during the latest scan are automatically moved here. Once reinstalled and rescanned, they automatically return to "Registered".
+- **Hidden**: Temporarily hide items you want excluded from the main list (you can show them again anytime).
+- **Deleted**: Acts as a trash bin—records are kept here until you restore them or permanently delete them.
+
+### Search Box
+Filters the displayed list by keyword in real time as you type each character, so you can quickly narrow down by partial name or related terms.
+
+### Flat List and Tree View
+Use the selector at the top-right of the Plugins ("Registered" tab) screen to switch between **Flat List** and **Tree View**. Tree View is helpful for grouping parent products together with their expansion libraries or bundle children.
+
+### Adding Vendors & Auto-Fetching Official Site Info
+When adding or editing a vendor, enter the vendor name and official website URL, then click **"Fetch Info"** to automatically fill in related plugin manager and download page URLs.
+
+### Adding Scan Folders
+Standard plugin folders and major DAW custom VST folders are detected automatically. If expansion libraries or plugins in non-standard folders are not detected, add those folders under **Settings → Plugin Folders**.
+
+### Changing Data Folder & Backups
+- All registered data is stored locally in the data folder on your PC.
+- You can view or change the storage location in **Settings**.
+  - Default data folder: `%APPDATA%\beatnik-plugin-manager\data` (`C:\Users\<username>\AppData\Roaming\beatnik-plugin-manager\data`)
 
 ---
 
-## 6. よくある質問（FAQ）
+## 5. Privacy and Internet Communication
 
-### Q. 一部のベンダーの更新が自動検出されません
-ベンダーによっては、セキュリティ設定（アクセス制限）等により自動取得できない場合があります。該当するベンダーは、プラグインカードの「製品ページ」またはプラグインマネージャーの起動ボタンから直接ご確認ください。
-
-### Q. インストールしたはずのプラグインがスキャンに果結に出てきません
-1. 「非表示」タブや「削除」タブに振り分けられていないか確認してください。
-2. DAW 内蔵プラグインや単体ファイルを持たない音源ライブラリ、プラグインの拡張ライブラリ等は、検出できない場合があります。手動登録（または親プラグインの設定）から追加してください。
-
-### Q. PC を買い替えるとき、データを引き継げますか？
-新しい PC のデータ保存先へコピーすることで引き継ぐことができます。ただ、新しい PC に乗り換えた場合その必要はなく、全てのソフトのインストールが済んだ時点で PC をスキャンすれば、現状に沿ったデータで管理を始めることが出来ます。
+- **All data stays on your PC**
+  - Your plugin list, serial numbers, notes, ratings, and PC environment details are stored exclusively on your own PC and are never sent to the developer or external servers.
+  - No analytics or usage telemetry is collected.
+- **When internet access occurs**
+  - Internet connections occur only when you run **"Check Updates"** or **"Fetch Info"**, or when you open links such as **"Product Page"**.
+  - Update information for major vendors is retrieved from a daily-updated public feed to keep checks fast while minimizing unnecessary load on vendor websites.
 
 ---
 
-## 7. ご利用にあたって（免責事項・商標）
+## 6. Frequently Asked Questions (FAQ)
 
-- 本アプリは現状のまま提供されており、動作の完全性・正確性について保証するものではありません。本アプリの利用により生じた損害について、開発者は責任を負いません。
-- 本アプリは各プラグインベンダー・DAW メーカーとは無関係の非公式ツールです。記載されている製品名・会社名・サービス名（VST, Audio Units, AAX, Studio One, Waves, Native Instruments, Universal Audio 等）は各社の商標または登録商標です。
-- プラグインのアップデート実行・ダウンロード・ライセンス認証は、各ベンダー公式のアップデーターまたは公式サイトの規約に従って行ってください。
+### Q. Updates for some vendors are not detected automatically
+Depending on a vendor's security settings or access restrictions, automatic retrieval may not be possible. For those vendors, please check directly via the **"Product Page"** button or by launching the vendor's plugin manager.
+
+### Q. A plugin I installed does not appear in scan results
+1. Check whether it has been moved to the **"Hidden"** or **"Deleted"** tab.
+2. Built-in DAW plugins, sample libraries without standalone plugin files, or expansion packs may not be automatically detected. Please add them manually (or link them under a parent plugin).
+
+### Q. Can I migrate my data when switching to a new PC?
+Yes, you can copy your data folder to the new PC. Alternatively, once you finish installing your software on the new PC, simply running **Scan PC** lets you start fresh with your current environment.
+
+---
+
+## 7. Disclaimer & Trademarks
+
+- This software is provided "as is", without warranty of completeness or accuracy. The developer assumes no responsibility for any damages arising from the use of this software.
+- This app is an unofficial tool unrelated to any plugin vendor or DAW manufacturer. All product names, company names, and service names mentioned (VST, Audio Units, AAX, Studio One, Waves, Native Instruments, Universal Audio, etc.) are trademarks or registered trademarks of their respective owners.
+- Please follow each vendor's official terms and tools when downloading, updating, or authorizing plugins.

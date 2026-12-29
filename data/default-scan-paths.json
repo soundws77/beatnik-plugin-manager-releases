@@ -4,87 +4,87 @@
     "win32": [
       {
         "id": "pp-win-vst3",
-        "label": "VST3 共通フォルダ",
+        "label": "VST3 Common Folder",
         "path": "%ProgramFiles%\\Common Files\\VST3",
-        "note": "Windows VST3 standard folder"
+        "note": ""
       },
       {
         "id": "pp-win-clap",
-        "label": "CLAP 共通フォルダ",
+        "label": "CLAP Common Folder",
         "path": "%ProgramFiles%\\Common Files\\CLAP",
-        "note": "Windows CLAP standard folder"
+        "note": ""
       },
       {
         "id": "pp-win-vst2-common",
-        "label": "VST2 共通フォルダ",
+        "label": "VST2 Common Folder",
         "path": "%ProgramFiles%\\Common Files\\VST2",
-        "note": "Windows VST2 common folder"
+        "note": ""
       },
       {
         "id": "pp-win-vst2",
-        "label": "VST2 フォルダ",
+        "label": "VST2 Folder",
         "path": "%ProgramFiles%\\VSTPlugins",
-        "note": "Windows VST2 folder"
+        "note": ""
       },
       {
         "id": "pp-win-vst2-steinberg",
-        "label": "Steinberg VST2 フォルダ",
+        "label": "Steinberg VST2 Folder",
         "path": "%ProgramFiles%\\Steinberg\\VSTPlugins",
-        "note": "Steinberg / Cubase default VST2 folder"
+        "note": ""
       },
       {
         "id": "pp-win-vst2-steinberg-cubase",
-        "label": "Cubase VSTPlugins フォルダ",
+        "label": "Cubase VSTPlugins Folder",
         "path": "%ProgramFiles%\\Steinberg\\Cubase\\VSTPlugins",
-        "note": "Cubase default VST2 subfolder"
+        "note": ""
       },
       {
         "id": "pp-win-vst2-x86",
-        "label": "VST2 フォルダ (x86)",
+        "label": "VST2 Folder (x86)",
         "path": "%ProgramFiles(x86)%\\VSTPlugins",
-        "note": "Windows 32-bit VST2 folder"
+        "note": ""
       },
       {
         "id": "pp-win-vst2-steinberg-x86",
-        "label": "Steinberg VST2 フォルダ (x86)",
+        "label": "Steinberg VST2 Folder (x86)",
         "path": "%ProgramFiles(x86)%\\Steinberg\\VSTPlugins",
-        "note": "Steinberg 32-bit VST2 folder"
+        "note": ""
       },
       {
         "id": "pp-win-vst2-cakewalk",
-        "label": "Cakewalk VSTplugins フォルダ",
+        "label": "Cakewalk VSTplugins Folder",
         "path": "%ProgramFiles%\\Cakewalk\\Vstplugins",
-        "note": "Cakewalk default VST2 folder"
+        "note": ""
       },
       {
         "id": "pp-win-vst2-imageline",
-        "label": "Image-Line VST フォルダ",
+        "label": "Image-Line VST Folder",
         "path": "%ProgramFiles%\\Image-Line\\FL Studio\\Plugins\\VST",
-        "note": "FL Studio default VST folder"
+        "note": ""
       },
       {
         "id": "pp-win-vst2-presonus",
-        "label": "PreSonus VSTPlugins フォルダ",
+        "label": "PreSonus VSTPlugins Folder",
         "path": "%ProgramFiles%\\PreSonus\\VSTPlugins",
-        "note": "Studio One default VST2 folder"
+        "note": ""
       },
       {
         "id": "pp-win-aax",
-        "label": "AAX フォルダ",
+        "label": "AAX Folder",
         "path": "%ProgramFiles%\\Common Files\\Avid\\Audio\\Plug-Ins",
-        "note": "Pro Tools AAX folder"
+        "note": ""
       },
       {
         "id": "pp-win-vst3-user",
-        "label": "VST3 ユーザーフォルダ",
+        "label": "VST3 User Folder",
         "path": "%LOCALAPPDATA%\\Programs\\Common\\VST3",
-        "note": "Windows user-level VST3 folder"
+        "note": ""
       },
       {
         "id": "pp-win-clap-user",
-        "label": "CLAP ユーザーフォルダ",
+        "label": "CLAP User Folder",
         "path": "%LOCALAPPDATA%\\Programs\\Common\\CLAP",
-        "note": "Windows user-level CLAP folder"
+        "note": ""
       }
     ],
     "darwin": [
@@ -92,55 +92,55 @@
         "id": "pp-mac-vst3-sys",
         "label": "VST3 (System)",
         "path": "/Library/Audio/Plug-Ins/VST3",
-        "note": "macOS system VST3 folder"
+        "note": ""
       },
       {
         "id": "pp-mac-au-sys",
         "label": "Audio Units (System)",
         "path": "/Library/Audio/Plug-Ins/Components",
-        "note": "macOS system AU folder"
+        "note": ""
       },
       {
         "id": "pp-mac-clap-sys",
         "label": "CLAP (System)",
         "path": "/Library/Audio/Plug-Ins/CLAP",
-        "note": "macOS system CLAP folder"
+        "note": ""
       },
       {
         "id": "pp-mac-vst-sys",
         "label": "VST2 (System)",
         "path": "/Library/Audio/Plug-Ins/VST",
-        "note": "macOS system VST2 folder"
+        "note": ""
       },
       {
         "id": "pp-mac-aax-sys",
         "label": "AAX (System)",
         "path": "/Library/Application Support/Avid/Audio/Plug-Ins",
-        "note": "Pro Tools AAX folder"
+        "note": ""
       },
       {
         "id": "pp-mac-vst3-usr",
         "label": "VST3 (User)",
         "path": "%USERPROFILE%/Library/Audio/Plug-Ins/VST3",
-        "note": "macOS user VST3 folder"
+        "note": ""
       },
       {
         "id": "pp-mac-au-usr",
         "label": "Audio Units (User)",
         "path": "%USERPROFILE%/Library/Audio/Plug-Ins/Components",
-        "note": "macOS user AU folder"
+        "note": ""
       },
       {
         "id": "pp-mac-clap-usr",
         "label": "CLAP (User)",
         "path": "%USERPROFILE%/Library/Audio/Plug-Ins/CLAP",
-        "note": "macOS user CLAP folder"
+        "note": ""
       },
       {
         "id": "pp-mac-vst-usr",
         "label": "VST2 (User)",
         "path": "%USERPROFILE%/Library/Audio/Plug-Ins/VST",
-        "note": "macOS user VST2 folder"
+        "note": ""
       }
     ]
   },
