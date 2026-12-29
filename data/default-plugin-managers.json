@@ -1,0 +1,250 @@
+[
+  {
+    "id": "pm-vm-ilok",
+    "vendorId": "vm-ilok",
+    "name": "iLok License Manager",
+    "path": "C:\\Program Files\\iLok License Manager\\iLok License Manager.exe",
+    "downloadUrl": "https://www.ilok.com/#!license-manager",
+    "note": "ライセンス管理"
+  },
+  {
+    "id": "pm-vm-1",
+    "vendorId": "vm-1",
+    "name": "Waves Central",
+    "path": "C:\\Program Files\\Waves Central\\Waves Central.exe",
+    "downloadUrl": "https://www.waves.com/",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-2",
+    "vendorId": "vm-2",
+    "name": "IK Product Manager",
+    "path": "C:\\Program Files\\IK Multimedia\\IK Product Manager\\IK Product Manager.exe",
+    "downloadUrl": "https://www.ikmultimedia.com/userarea/",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-3",
+    "vendorId": "vm-3",
+    "name": "Native Access",
+    "path": "C:\\Program Files\\Native Instruments\\Native Access\\Native Access.exe",
+    "downloadUrl": "https://www.native-instruments.com/en/specials/native-access-2/",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-4",
+    "vendorId": "vm-4",
+    "name": "UA Connect",
+    "path": "C:\\Program Files\\UA Connect\\UA Connect.exe",
+    "downloadUrl": "https://www.uaudio.com/my/products/",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-5",
+    "vendorId": "vm-5",
+    "name": "PA Installation Manager",
+    "path": "C:\\Program Files\\Plugin Alliance\\Installation Manager\\PA-InstallationManager.exe",
+    "downloadUrl": "https://www.plugin-alliance.com/en/installation-manager.html",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-6",
+    "vendorId": "vm-6",
+    "name": "UVI Portal",
+    "path": "C:\\Program Files (x86)\\UVI Portal\\UVI Portal.exe",
+    "downloadUrl": "https://www.uvi.net/uvi-portal",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-7",
+    "vendorId": "vm-7",
+    "name": "Spitfire Audio",
+    "path": "C:\\Program Files\\Spitfire Audio\\Spitfire Audio.exe",
+    "downloadUrl": "https://www.spitfireaudio.com/library-manager",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-8",
+    "vendorId": "vm-8",
+    "name": "Softube Central",
+    "path": "C:\\Program Files\\Softube Central\\Softube Central.exe",
+    "downloadUrl": "https://www.softube.com/softube-central",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-9",
+    "vendorId": "vm-9",
+    "name": "XLN Online Installer",
+    "path": "C:\\Program Files\\XLN Audio\\XLN Online Installer\\XLN Online Installer.exe",
+    "downloadUrl": "https://www.xlnaudio.com/myaccount",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-10",
+    "vendorId": "vm-10",
+    "name": "inMusic Software Center",
+    "path": "C:\\Users\\rb580\\AppData\\Local\\inmusic_software_center\\inMusic Software Center.exe",
+    "downloadUrl": "https://www.bfddrums.com/downloads/",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-11",
+    "vendorId": "vm-11",
+    "name": "Sonisto",
+    "path": "C:\\Users\\rb580\\AppData\\Local\\Programs\\Sonisto\\Sonisto.exe",
+    "downloadUrl": "https://sonisto.com/",
+    "note": ""
+  },
+  {
+    "id": "pm-vm-12",
+    "vendorId": "vm-12",
+    "name": "Arturia Software Center",
+    "path": "C:\\Program Files (x86)\\Arturia\\Arturia Software Center\\Arturia Software Center.exe",
+    "downloadUrl": "https://www.arturia.com/support/downloads&manuals",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-steinberg",
+    "vendorId": "ve-steinberg",
+    "name": "Steinberg Download Assistant",
+    "path": "C:\\Program Files (x86)\\Steinberg\\Download Assistant\\Steinberg Download Assistant.exe",
+    "downloadUrl": "https://o.steinberg.net/en/support/content_and_accessories/steinberg_download_assistant.html",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-toontrack",
+    "vendorId": "ve-toontrack",
+    "name": "Toontrack Product Manager",
+    "path": "C:\\Program Files\\Toontrack\\Product Manager\\Toontrack Product Manager.exe",
+    "downloadUrl": "https://www.toontrack.com/product-manager/",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-ssl",
+    "vendorId": "ve-ssl",
+    "name": "SSL Download Manager",
+    "path": "",
+    "downloadUrl": "https://solidstatelogic.com/get-started/ssl-download-manager",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-roland",
+    "vendorId": "ve-roland",
+    "name": "Roland Cloud Manager",
+    "path": "",
+    "downloadUrl": "https://www.roland.com/global/products/rc_roland_cloud_manager/",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-korg",
+    "vendorId": "ve-korg",
+    "name": "KORG Software Pass",
+    "path": "",
+    "downloadUrl": "https://www.korg.com/us/products/software/korg_software_pass/",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-eastwest",
+    "vendorId": "ve-eastwest",
+    "name": "EastWest Installation Center",
+    "path": "",
+    "downloadUrl": "https://www.soundsonline.com/support/updates",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-slate-digital",
+    "vendorId": "ve-slate-digital",
+    "name": "Slate Digital Connect",
+    "path": "",
+    "downloadUrl": "https://slatedigital.com/connect/",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-output",
+    "vendorId": "ve-output",
+    "name": "Output Hub",
+    "path": "C:\\Program Files\\Output Hub\\Output Hub.exe",
+    "downloadUrl": "https://output.com/hub",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-antares",
+    "vendorId": "ve-antares",
+    "name": "Antares Central",
+    "path": "",
+    "downloadUrl": "https://www.antarestech.com/software-download",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-line6",
+    "vendorId": "ve-line6",
+    "name": "Line 6 Central",
+    "path": "",
+    "downloadUrl": "https://line6.com/software/",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-kilohearts",
+    "vendorId": "ve-kilohearts",
+    "name": "Kilohearts Installer",
+    "path": "",
+    "downloadUrl": "https://kilohearts.com/download",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-orchestral-tools",
+    "vendorId": "ve-orchestral-tools",
+    "name": "SINE Player",
+    "path": "",
+    "downloadUrl": "https://www.orchestraltools.com/sinefactory",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-vsl",
+    "vendorId": "ve-vsl",
+    "name": "Vienna Assistant",
+    "path": "",
+    "downloadUrl": "https://www.vsl.co.at/en/MyVSL",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-heavyocity",
+    "vendorId": "ve-heavyocity",
+    "name": "Heavyocity Portal",
+    "path": "",
+    "downloadUrl": "https://heavyocity.com/downloads/",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-acustica",
+    "vendorId": "ve-acustica",
+    "name": "Aquarius",
+    "path": "",
+    "downloadUrl": "https://www.acustica-audio.com/pages/aquarius",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-reason-studios",
+    "vendorId": "ve-reason-studios",
+    "name": "Reason Companion",
+    "path": "",
+    "downloadUrl": "https://www.reasonstudios.com/download",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-avid",
+    "vendorId": "ve-avid",
+    "name": "Avid Link",
+    "path": "",
+    "downloadUrl": "https://www.avid.com/products/avid-link",
+    "note": ""
+  },
+  {
+    "id": "pm-ve-impact-soundworks",
+    "vendorId": "ve-impact-soundworks",
+    "name": "Pulse Downloader",
+    "path": "",
+    "downloadUrl": "https://pulsedownloader.com/",
+    "note": ""
+  }
+]
