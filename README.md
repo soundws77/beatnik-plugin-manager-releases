@@ -2,7 +2,7 @@
 
 # Beatnik Plugin Manager User Guide
 
-Ver. 0.2.0　updated: 2026-12-29
+Ver. 0.2.0　updated: 2026-12-30
 
 ---
 
@@ -71,8 +71,8 @@ Simply deleting both completes uninstallation.
 
 Click the buttons at the bottom-left of the app:
 
-1. **Run "Scan PC"**: Automatically detects plugins and DAWs on your PC so you can choose which items to register.
-2. **Run "Check Updates"**: Fetches the latest information for your registered plugins and vendors to check for available updates.
+1. **Run "PC Scan"**: Automatically detects plugins and DAWs on your PC so you can choose which items to register.
+2. **Run "Update Check"**: Fetches the latest information for your registered plugins and vendors to check for available updates.
 3. **Review updates**: Check the candidates listed on the Updates screen, and install or update via the official website or plugin manager as needed.
 
 This is the **simplest** and most **everyday** workflow—nothing you need to memorize.
@@ -82,20 +82,20 @@ This is the **simplest** and most **everyday** workflow—nothing you need to me
 ## 4. Screens and Features
 
 ### Screen Overview
-- **Dashboard**: Overview / total counts, pinned plugins & apps, recent updates and history, and remaining storage space.
+- **Dashboard**: Overview / total counts, pinned plugins & apps, recent updates and scan history, and remaining storage space.
 - **Plugins**: List of registered plugins / status management via Registered, Missing, Hidden, and Deleted tabs.
 - **Applications**: List of registered DAWs, plugin managers, and other applications / status management via Registered, Missing, Hidden, and Deleted tabs.
 - **Vendors**: List of registered vendors / official websites and URLs / status management via Registered, Hidden, and Deleted tabs.
-- **Updates**: List of detected update candidates / review and completion actions.
-- **History**: Automatic log of detected installations and completed updates.
-- **PC**: PC specifications and free storage space.
+- **Updates**: List of external update information retrieved for registered products / review and completion actions.
+- **Scan History**: History of local PC changes detected by PC Scan (installations, version updates, missing files, etc.).
+- **PC**: PC specifications (including system language) and free storage space.
 - **Settings**: Background scheduled checks, startup automation, plugin folders, retention period, data management, and reset.
 - **User Guide**: Displays this guide.
 
 ### Registered / Missing / Hidden / Deleted Tabs
 - **Registered**: Products currently being managed.
 - **Missing**: Plugins whose files were not found during the latest scan are automatically moved here. Once reinstalled and rescanned, they automatically return to "Registered".
-- **Hidden**: Temporarily hide items you want excluded from the main list (you can show them again anytime).
+- **Hidden**: Temporarily hide items you want excluded from the main list (click "Show" anytime to return them). Items unchecked and hidden in the PC Scan detection modal are also placed here and excluded from future scans.
 - **Deleted**: Acts as a trash bin—records are kept here until you restore them or permanently delete them.
 
 ### Search Box
@@ -108,7 +108,7 @@ Use the selector at the top-right of the Plugins ("Registered" tab) screen to sw
 When adding or editing a vendor, enter the vendor name and official website URL, then click **"Fetch Info"** to automatically fill in related plugin manager and download page URLs.
 
 ### Adding Scan Folders
-Standard plugin folders and major DAW custom VST folders are detected automatically. If expansion libraries or plugins in non-standard folders are not detected, add those folders under **Settings → Plugin Folders**.
+Standard OS plugin folders and major DAW configuration folders (REAPER / Studio One・Fender Studio Pro / Cubase・Nuendo) are detected and scanned automatically. If products in custom folders or expansion libraries are not detected, add those folders under **Settings → Plugin Folders**.
 
 ### Changing Data Folder & Backups
 - All registered data is stored locally in the data folder on your PC.
@@ -123,7 +123,7 @@ Standard plugin folders and major DAW custom VST folders are detected automatica
   - Your plugin list, serial numbers, notes, ratings, and PC environment details are stored exclusively on your own PC and are never sent to the developer or external servers.
   - No analytics or usage telemetry is collected.
 - **When internet access occurs**
-  - Internet connections occur only when you run **"Check Updates"** or **"Fetch Info"**, or when you open links such as **"Product Page"**.
+  - Internet connections occur only when you run **"Update Check"** or **"Fetch Info"**, during scheduled background runs when enabled, or when you open links such as **"Product Page"**.
   - Update information for major vendors is retrieved from a daily-updated public feed to keep checks fast while minimizing unnecessary load on vendor websites.
 
 ---
@@ -138,7 +138,7 @@ Depending on a vendor's security settings or access restrictions, automatic retr
 2. Built-in DAW plugins, sample libraries without standalone plugin files, or expansion packs may not be automatically detected. Please add them manually (or link them under a parent plugin).
 
 ### Q. Can I migrate my data when switching to a new PC?
-Yes, you can copy your data folder to the new PC. Alternatively, once you finish installing your software on the new PC, simply running **Scan PC** lets you start fresh with your current environment.
+Yes, you can copy your data folder to the new PC. Alternatively, once you finish installing your software on the new PC, simply running **PC Scan** lets you start fresh with your current environment.
 
 ---
 
