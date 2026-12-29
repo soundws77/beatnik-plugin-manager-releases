@@ -1,7 +1,7 @@
 [
   {
     "id": "vnd-kvr-news",
-    "vendor": "KVR Audio (横断RSS)",
+    "vendor": "KVR Audio (Global RSS)",
     "vendorMatch": "*",
     "enabled": true,
     "isGlobalFeed": true,
@@ -15,7 +15,7 @@
   },
   {
     "id": "vnd-kvr-db",
-    "vendor": "KVR Audio DB (横断RSS)",
+    "vendor": "KVR Audio DB (Global RSS)",
     "vendorMatch": "*",
     "enabled": true,
     "isGlobalFeed": true,
@@ -33,7 +33,7 @@
     "vendorMatch": "pace \\(ilok\\)",
     "enabled": true,
     "homepageUrl": "https://www.ilok.com/",
-    "note": "ライセンス管理",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.ilok.com/",
@@ -202,7 +202,7 @@
     "vendorMatch": "presonus",
     "enabled": true,
     "homepageUrl": "https://presonus.com/",
-    "note": "presonus.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.presonus.com/",
@@ -215,7 +215,7 @@
     "vendorMatch": "fender",
     "enabled": true,
     "homepageUrl": "https://www.fender.com/",
-    "note": "Fender Studio Pro 等",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.fender.com/",
@@ -228,7 +228,7 @@
     "vendorMatch": "izotope",
     "enabled": true,
     "homepageUrl": "https://izotope.com/",
-    "note": "izotope.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.izotope.com/en/support/product-downloads.html",
@@ -241,7 +241,7 @@
     "vendorMatch": "riverflux",
     "enabled": true,
     "homepageUrl": "https://riverfluxaudio.com/",
-    "note": "riverfluxaudio.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.riverfluxaudio.com/",
@@ -254,7 +254,7 @@
     "vendorMatch": "scaler",
     "enabled": true,
     "homepageUrl": "https://scalermusic.com/",
-    "note": "scalermusic.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.scalermusic.com/",
@@ -267,7 +267,7 @@
     "vendorMatch": "plugin\\s*boutique",
     "enabled": true,
     "homepageUrl": "https://pluginboutique.com/",
-    "note": "pluginboutique.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://pluginboutique.com/",
@@ -280,7 +280,7 @@
     "vendorMatch": "cherry\\s*audio",
     "enabled": true,
     "homepageUrl": "https://cherryaudio.com/",
-    "note": "cherryaudio.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://cherryaudio.com/news",
@@ -293,7 +293,7 @@
     "vendorMatch": "celemony",
     "enabled": true,
     "homepageUrl": "https://celemony.com/",
-    "note": "celemony.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.celemony.com/en/service1/about-celemony/news",
@@ -306,7 +306,7 @@
     "vendorMatch": "dreamtonics",
     "enabled": true,
     "homepageUrl": "https://dreamtonics.com/",
-    "note": "dreamtonics.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://dreamtonics.com/",
@@ -319,7 +319,7 @@
     "vendorMatch": "acon\\s*digital",
     "enabled": true,
     "homepageUrl": "https://acondigital.com/",
-    "note": "acondigital.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://acondigital.com/",
@@ -332,7 +332,7 @@
     "vendorMatch": "melda",
     "enabled": true,
     "homepageUrl": "https://meldaproduction.com/",
-    "note": "meldaproduction.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.meldaproduction.com/changes/",
@@ -345,7 +345,7 @@
     "vendorMatch": "klanghelm",
     "enabled": true,
     "homepageUrl": "https://klanghelm.com/",
-    "note": "klanghelm.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://klanghelm.com/",
@@ -358,7 +358,7 @@
     "vendorMatch": "vital",
     "enabled": true,
     "homepageUrl": "https://vital.audio/",
-    "note": "vital.audio",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://vital.audio/",
@@ -371,7 +371,7 @@
     "vendorMatch": "amateras japan",
     "enabled": true,
     "homepageUrl": "https://amateras.shop/",
-    "note": "amateras.shop",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://amateras.shop/",
@@ -384,7 +384,7 @@
     "vendorMatch": "voosteq",
     "enabled": true,
     "homepageUrl": "https://voosteq.com/",
-    "note": "voosteq.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://voosteq.com/",
@@ -397,7 +397,7 @@
     "vendorMatch": "dotec-audio",
     "enabled": true,
     "homepageUrl": "https://dotec-audio.com/",
-    "note": "dotec-audio.com",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://dotec-audio.com/",
@@ -1567,7 +1567,7 @@
     "vendorMatch": "yamaha",
     "enabled": true,
     "homepageUrl": "https://jp.yamaha.com/",
-    "note": "電子楽器・シンセ・オーディオ機器",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://jp.yamaha.com/support/updates/index.html",
@@ -1580,7 +1580,7 @@
     "vendorMatch": "casio",
     "enabled": true,
     "homepageUrl": "https://www.casio.com/jp/electronic-musical-instruments/",
-    "note": "電子楽器・電子ピアノ・キーボード",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://support.casio.jp/download.php?cid=008",
@@ -1593,7 +1593,7 @@
     "vendorMatch": "\bboss\b",
     "enabled": true,
     "homepageUrl": "https://www.boss.info/",
-    "note": "ギターエフェクター・アンプ・専用アプリ",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.boss.info/global/support/updates_drivers/",
@@ -1606,7 +1606,7 @@
     "vendorMatch": "\bzoom\b",
     "enabled": true,
     "homepageUrl": "https://zoomcorp.com/",
-    "note": "マルチエフェクター・レコーダー・オーディオ機器",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://zoomcorp.com/ja/jp/software-product-page/",
@@ -1619,7 +1619,7 @@
     "vendorMatch": "kawai",
     "enabled": true,
     "homepageUrl": "https://www.kawai.jp/",
-    "note": "電子ピアノ・デジタル楽器",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.kawai.jp/support/download/",
@@ -1632,7 +1632,7 @@
     "vendorMatch": "nord|clavia",
     "enabled": true,
     "homepageUrl": "https://www.nordkeyboards.com/",
-    "note": "ステージキーボード・シンセサイザー",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.nordkeyboards.com/downloads/",
@@ -1645,7 +1645,7 @@
     "vendorMatch": "akai",
     "enabled": true,
     "homepageUrl": "https://www.akaipro.com/",
-    "note": "MPC・MIDIコントローラー・電子楽器",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.akaipro.com/downloads",
@@ -1658,7 +1658,7 @@
     "vendorMatch": "novation",
     "enabled": true,
     "homepageUrl": "https://novationmusic.com/",
-    "note": "MIDIコントローラー・シンセサイザー",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://downloads.novationmusic.com/",
@@ -1671,7 +1671,7 @@
     "vendorMatch": "elektron",
     "enabled": true,
     "homepageUrl": "https://www.elektron.se/",
-    "note": "グルーヴボックス・シンセサイザー",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.elektron.se/support-downloads/",
@@ -1684,7 +1684,7 @@
     "vendorMatch": "kemper",
     "enabled": true,
     "homepageUrl": "https://www.kemper-amps.com/",
-    "note": "ギターアンプ・プロファイラー",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.kemper-amps.com/downloads",
@@ -1697,7 +1697,7 @@
     "vendorMatch": "fractal audio",
     "enabled": true,
     "homepageUrl": "https://www.fractalaudio.com/",
-    "note": "ギタープロセッサー・エディタ",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.fractalaudio.com/downloads/",
@@ -1710,7 +1710,7 @@
     "vendorMatch": "moog",
     "enabled": true,
     "homepageUrl": "https://www.moogmusic.com/",
-    "note": "シンセサイザー・電子楽器",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.moogmusic.com/downloads",
@@ -1723,7 +1723,7 @@
     "vendorMatch": "focusrite",
     "enabled": true,
     "homepageUrl": "https://focusrite.com/",
-    "note": "オーディオインターフェース",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://downloads.focusrite.com/",
@@ -1736,7 +1736,7 @@
     "vendorMatch": "\brme\b",
     "enabled": true,
     "homepageUrl": "https://www.rme-audio.de/",
-    "note": "オーディオインターフェース・TotalMix FX",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.rme-audio.de/downloads.html",
@@ -1749,7 +1749,7 @@
     "vendorMatch": "\bmotu\b",
     "enabled": true,
     "homepageUrl": "https://motu.com/",
-    "note": "オーディオインターフェース・DAW周辺機器",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://motu.com/en-us/download/",
@@ -1762,7 +1762,7 @@
     "vendorMatch": "tascam",
     "enabled": true,
     "homepageUrl": "https://tascam.jp/",
-    "note": "オーディオインターフェース・レコーダー",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://tascam.jp/jp/support/downloads",
@@ -1775,7 +1775,7 @@
     "vendorMatch": "audient",
     "enabled": true,
     "homepageUrl": "https://audient.com/",
-    "note": "オーディオインターフェース",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://audient.com/support/",
@@ -1788,7 +1788,7 @@
     "vendorMatch": "behringer",
     "enabled": true,
     "homepageUrl": "https://www.behringer.com/",
-    "note": "シンセサイザー・オーディオ機器",
+    "note": "",
     "sources": {
       "rssUrl": "",
       "releaseNotesUrl": "https://www.behringer.com/downloads.html",
