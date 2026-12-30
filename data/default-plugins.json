@@ -6915,5 +6915,40 @@
       "Spectral",
       "Restoration"
     ]
+  },
+  {
+    "name": "SoundEngine Free",
+    "vendor": "soundengine",
+    "type": "App",
+    "appType": "utility",
+    "category": "Recording",
+    "managerName": "",
+    "productUrl": "https://soundengine.jp/software/soundengine/",
+    "downloadUrl": "https://soundengine.jp/software/",
+    "lastModified": "2021-12-06",
+    "vendorId": "ve-soundengine",
+    "managerId": "",
+    "tags": [
+      "Recording",
+      "Waveform Editing",
+      "Free"
+    ]
+  },
+  {
+    "name": "SoundEngine Pro",
+    "vendor": "soundengine",
+    "type": "App",
+    "appType": "utility",
+    "category": "Recording",
+    "managerName": "",
+    "productUrl": "https://soundengine.jp/software/soundengine/",
+    "downloadUrl": "https://soundengine.jp/software/",
+    "lastModified": "2018-08-20",
+    "vendorId": "ve-soundengine",
+    "managerId": "",
+    "tags": [
+      "Recording",
+      "Waveform Editing"
+    ]
   }
 ]

@@ -1898,5 +1898,17 @@
       "releaseNotesUrl": "https://www.agushardiman.tv/",
       "gmailQuery": ""
     }
+  },
+  {
+    "id": "ve-soundengine",
+    "vendor": "soundengine",
+    "vendorMatch": "soundengine",
+    "enabled": true,
+    "homepageUrl": "https://soundengine.jp/",
+    "note": "",
+    "sources": {
+      "rssUrl": "",
+      "releaseNotesUrl": "https://soundengine.jp/software/soundengine/"
+    }
   }
 ]

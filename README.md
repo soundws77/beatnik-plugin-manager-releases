@@ -2,7 +2,7 @@
 
 # Beatnik Plugin Manager User Guide
 
-Ver. 0.2.0　updated: 2026-12-30
+Ver. 0.2.1　updated: 2026-12-31
 
 ---
 
@@ -37,11 +37,12 @@ I hope this app helps make your music production life even more enjoyable.
 - **Organize missing plugins**: Automatically detects plugins whose files are no longer found due to uninstallation or moving, and automatically restores them when reinstalled.
 - **Check storage space and PC specs**: View your PC's specifications and remaining storage capacity.
 - **Launch apps and open URLs**: Launch DAWs and plugin managers, open product web pages, and open installation folders.
+- **Background scheduled execution**: Even when the app is closed, automatically runs "Update Check" and "PC Scan" on your chosen schedule and notifies you only when changes are found.
 
 ### What it cannot do
 - **Install, update, or uninstall plugins and applications**  
 This app handles information only. It never modifies or deletes your actual files or folders.  
-Even if you delete a plugin inside this app, only the managed record is deleted—the actual plugin on your PC is never removed.
+Even if you erase a record inside this app, only the managed record is erased—the actual plugin on your PC is never removed.
 
 Please perform installations, updates, and uninstallations yourself.  
 The app provides quick buttons to open the relevant managers, websites, and folders to make that process easy.
@@ -75,7 +76,9 @@ Click the buttons at the bottom-left of the app:
 2. **Run "Update Check"**: Fetches the latest information for your registered plugins and vendors to check for available updates.
 3. **Review updates**: Check the candidates listed on the Updates screen, and install or update via the official website or plugin manager as needed.
 
-This is the **simplest** and most **everyday** workflow—nothing you need to memorize.
+This is the **simplest** and most **everyday** workflow.  
+If you enable background scheduled execution, you don't even need to run steps 1 and 2 manually.  
+Whenever you receive a notification, after installing or removing software, or whenever it crosses your mind, simply open the app to jump straight into what needs doing—nothing you need to memorize.
 
 ---
 
@@ -83,26 +86,30 @@ This is the **simplest** and most **everyday** workflow—nothing you need to me
 
 ### Screen Overview
 - **Dashboard**: Overview / total counts, pinned plugins & apps, recent updates and scan history, and remaining storage space.
-- **Plugins**: List of registered plugins / status management via Registered, Missing, Hidden, and Deleted tabs.
-- **Applications**: List of registered DAWs, plugin managers, and other applications / status management via Registered, Missing, Hidden, and Deleted tabs.
-- **Vendors**: List of registered vendors / official websites and URLs / status management via Registered, Hidden, and Deleted tabs.
-- **Updates**: List of external update information retrieved for registered products / review and completion actions.
-- **Scan History**: History of local PC changes detected by PC Scan (installations, version updates, missing files, etc.).
+- **Plugins**: Plugin list / status management via Main (with Show hidden toggle, Planned badge, and Trial tag), Trash, and Missing tabs.
+- **Applications**: DAWs, plugin managers, and other applications / status management via Main (with Show hidden toggle and Planned badge), Trash, and Missing tabs.
+- **Vendors**: Vendor list / official websites and URLs / status management via Main (with Show hidden toggle) and Trash tabs.
+- **Updates**: List of external update information retrieved for products in Main / review and completion actions.
+- **Scan History**: History of local PC changes detected by PC Scan (installations, version updates, missing files, automatic erasure from Trash, etc.).
 - **PC**: PC specifications (including system language) and free storage space.
 - **Settings**: Background scheduled checks, startup automation, plugin folders, retention period, data management, and reset.
 - **User Guide**: Displays this guide.
 
-### Registered / Missing / Hidden / Deleted Tabs
-- **Registered**: Products currently being managed.
-- **Missing**: Plugins whose files were not found during the latest scan are automatically moved here. Once reinstalled and rescanned, they automatically return to "Registered".
-- **Hidden**: Temporarily hide items you want excluded from the main list (click "Show" anytime to return them). Items unchecked and hidden in the PC Scan detection modal are also placed here and excluded from future scans.
-- **Deleted**: Acts as a trash bin—records are kept here until you restore them or permanently delete them.
+### Main / Trash / Missing Tabs (and Show Hidden Toggle)
+- **Main**: Contains all products you currently manage (including hidden items, manually added "Planned" items, and items tagged "Trial"). Update checks run for all items in Main.
+  - **Show hidden (toggle)**: Hide legacy or rarely used items from the Main list without dropping them from scans or update checks. Turn on **"Show hidden"** in the sort bar to view them and click **"Show"** to return them anytime.
+  - **Planned badge**: Shown on manually registered items that are not yet installed. Once PC Scan detects the actual file, they automatically switch to "Installed".
+  - **Trial tag**: A preset tag is available to identify trial or evaluation products.
+- **Missing**: Products whose actual files were not found during the latest scan automatically move here. Once reinstalled and rescanned, they automatically return to "Main". In the confirmation dialog, check only the items whose data may be erased—unchecked items stay in "Missing" for continued tracking (plugin managers with remaining linked plugins cannot be erased and remain in "Missing").
+- **Trash**: Place for items you no longer want to use or want to exclude from management while leaving files on your PC. Items unchecked in the PC Scan detection modal also go here and are excluded from re-detection and update checks.
+  - **Auto-erase vs. manual erase**: Items with local files are automatically erased after uninstallation is detected. Only standalone items that never had a local file or child items can be erased manually.
+  - **Parent-child rules**: Vendors, plugin managers, and bundle parents with remaining child items cannot be moved to Trash alone (they can be moved together with all children after confirmation). Restoring a child from Trash automatically restores any trashed parent back to Main.
 
-### Search Box
-Filters the displayed list by keyword in real time as you type each character, so you can quickly narrow down by partial name or related terms.
+### Search Box & Sorting
+Filters the displayed list by keyword in real time as you type each character, so you can quickly narrow down by partial name or related terms. Use the selector at the top-right to sort by Updated Date, Registered Date, or Rating.
 
 ### Flat List and Tree View
-Use the selector at the top-right of the Plugins ("Registered" tab) screen to switch between **Flat List** and **Tree View**. Tree View is helpful for grouping parent products together with their expansion libraries or bundle children.
+Use the selector at the top-right of the Plugins ("Main" tab) screen to switch between **Flat List** and **Tree View**. Tree View is helpful for grouping parent products together with their expansion libraries or bundle children.
 
 ### Adding Vendors & Auto-Fetching Official Site Info
 When adding or editing a vendor, enter the vendor name and official website URL, then click **"Fetch Info"** to automatically fill in related plugin manager and download page URLs.
@@ -134,7 +141,7 @@ Standard OS plugin folders and major DAW configuration folders (REAPER / Studio 
 Depending on a vendor's security settings or access restrictions, automatic retrieval may not be possible. For those vendors, please check directly via the **"Product Page"** button or by launching the vendor's plugin manager.
 
 ### Q. A plugin I installed does not appear in scan results
-1. Check whether it has been moved to the **"Hidden"** or **"Deleted"** tab.
+1. Check whether it has been moved to the **"Trash"** tab, or hidden in the **"Main"** tab (enable **"Show hidden"**).
 2. Built-in DAW plugins, sample libraries without standalone plugin files, or expansion packs may not be automatically detected. Please add them manually (or link them under a parent plugin).
 
 ### Q. Can I migrate my data when switching to a new PC?
