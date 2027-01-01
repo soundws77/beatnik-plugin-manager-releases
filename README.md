@@ -2,7 +2,7 @@
 
 # Beatnik Plugin Manager User Guide
 
-Ver. 0.2.1　updated: 2026-12-31
+Ver. 0.3.1　updated: 2027-01-01
 
 ---
 
@@ -42,7 +42,7 @@ I hope this app helps make your music production life even more enjoyable.
 ### What it cannot do
 - **Install, update, or uninstall plugins and applications**  
 This app handles information only. It never modifies or deletes your actual files or folders.  
-Even if you erase a record inside this app, only the managed record is erased—the actual plugin on your PC is never removed.
+Even if you erase data inside this app, only the managed information is erased—the actual plugin on your PC is never deleted.
 
 Please perform installations, updates, and uninstallations yourself.  
 The app provides quick buttons to open the relevant managers, websites, and folders to make that process easy.
@@ -85,7 +85,7 @@ Whenever you receive a notification, after installing or removing software, or w
 ## 4. Screens and Features
 
 ### Screen Overview
-- **Dashboard**: Overview / total counts, pinned plugins & apps, recent updates and scan history, and remaining storage space.
+- **Dashboard**: Top 4 summary cards (Total Plugins, Free Storage, Pending Updates, Missing Files), pinned items (plugins, applications [DAWs, plugin managers, others], vendors, and updates shown independently regardless of status), and recent updates and scan history.
 - **Plugins**: Plugin list / status management via Main (with Show hidden toggle, Planned badge, and Trial tag), Trash, and Missing tabs.
 - **Applications**: DAWs, plugin managers, and other applications / status management via Main (with Show hidden toggle and Planned badge), Trash, and Missing tabs.
 - **Vendors**: Vendor list / official websites and URLs / status management via Main (with Show hidden toggle) and Trash tabs.
@@ -97,22 +97,29 @@ Whenever you receive a notification, after installing or removing software, or w
 
 ### Main / Trash / Missing Tabs (and Show Hidden Toggle)
 - **Main**: Contains all products you currently manage (including hidden items, manually added "Planned" items, and items tagged "Trial"). Update checks run for all items in Main.
-  - **Show hidden (toggle)**: Hide legacy or rarely used items from the Main list without dropping them from scans or update checks. Turn on **"Show hidden"** in the sort bar to view them and click **"Show"** to return them anytime.
+  - **Show hidden (toggle)**: Hide legacy or rarely used items from the Main list without dropping them from scans or update checks. The **"Show hidden"** checkbox is always visible in the Main tab sort bar (disabled when count is 0), and its checked state is preserved when switching tabs. Click **"Show"** to return hidden items anytime.
   - **Planned badge**: Shown on manually registered items that are not yet installed. Once PC Scan detects the actual file, they automatically switch to "Installed".
   - **Trial tag**: A preset tag is available to identify trial or evaluation products.
 - **Missing**: Products whose actual files were not found during the latest scan automatically move here. Once reinstalled and rescanned, they automatically return to "Main". In the confirmation dialog, check only the items whose data may be erased—unchecked items stay in "Missing" for continued tracking (plugin managers with remaining linked plugins cannot be erased and remain in "Missing").
-- **Trash**: Place for items you no longer want to use or want to exclude from management while leaving files on your PC. Items unchecked in the PC Scan detection modal also go here and are excluded from re-detection and update checks.
-  - **Auto-erase vs. manual erase**: Items with local files are automatically erased after uninstallation is detected. Only standalone items that never had a local file or child items can be erased manually.
+- **Trash**: Holding area for products or vendors you plan to remove from your PC. Update checks are not performed here. Items unchecked in the PC Scan detection modal also go here and are excluded from re-detection.
+  - **Auto-erase vs. manual erase**: When removal from your PC is detected, the data is automatically erased as well (for vendors, once all child apps and plugins are removed from your PC). Data with neither local files nor libraries (or vendors with no child products) can be erased manually using **"Erase Data"**.
+  - **Card display & editing in Trash / Missing**: Cards in Trash and Missing share the same layout, clickable path links, and viewing/launch actions as Main. In the edit modal, only **Notes, Tags, and Rating** can be edited; all other fields are protected (grayed out and preserved as-is).
   - **Parent-child rules**: Vendors, plugin managers, and bundle parents with remaining child items cannot be moved to Trash alone (they can be moved together with all children after confirmation). Restoring a child from Trash automatically restores any trashed parent back to Main.
 
 ### Search Box & Sorting
-Filters the displayed list by keyword in real time as you type each character, so you can quickly narrow down by partial name or related terms. Use the selector at the top-right to sort by Updated Date, Registered Date, or Rating.
+Filters the displayed list by keyword in real time as you type each character, so you can quickly narrow down by partial name or related terms. The search query is preserved when switching tabs (Main / Trash / Missing) within the same screen. Use the selector at the top-right to sort by Updated Date, Registered Date, or Rating.
 
 ### Flat List and Tree View
-Use the selector at the top-right of the Plugins ("Main" tab) screen to switch between **Flat List** and **Tree View**. Tree View is helpful for grouping parent products together with their expansion libraries or bundle children.
+Use the selector at the top-right of the Plugins screen to switch between **Flat List** and **Tree View** (available across Main, Trash, and Missing tabs, with the selected mode preserved when switching tabs). Tree View is helpful for grouping parent products together with their expansion libraries or bundle children. If a child item's parent is not in the same tab, it is shown at the top level with a parent name chip.
 
 ### Adding Vendors & Auto-Fetching Official Site Info
-When adding or editing a vendor, enter the vendor name and official website URL, then click **"Fetch Info"** to automatically fill in related plugin manager and download page URLs.
+When adding or editing a vendor, enter the vendor name and official website URL, then click **"Fetch Info"** to automatically fill in related plugin manager and download page URLs. The plugin manager fields in the Vendor edit modal are stored as reference information on the vendor record and are independent from plugin managers (and pins) managed in the Applications screen.
+
+### How Pinning Works
+- You can toggle pins on or off from any card (Main [including hidden], Trash, or Missing) for Plugins, Applications (DAWs, plugin managers, others), Vendors, and Updates.
+- Pins are not automatically cleared when hiding items or moving them to Trash; they stay on the Dashboard until erased or manually unpinned.
+- Vendors and plugin managers are completely independent and can be pinned separately.
+- Dashboard pinned cards do not show status chips (`Hidden`, `Trash`, `Missing`, `Installed`, `Planned`) or status-change buttons—only type chips (plus `Update` when applicable) and quick access/edit actions.
 
 ### Adding Scan Folders
 Standard OS plugin folders and major DAW configuration folders (REAPER / Studio One・Fender Studio Pro / Cubase・Nuendo) are detected and scanned automatically. If products in custom folders or expansion libraries are not detected, add those folders under **Settings → Plugin Folders**.
